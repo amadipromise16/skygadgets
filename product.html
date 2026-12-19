@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — Sky Gadgets Hub</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="sky-header-mount"></div>
+
+  <main class="container" id="pdp-root">
+    <!-- Breadcrumb -->
+    <div style="margin-top:16px;">
+      <nav class="breadcrumb" id="pdp-breadcrumb"></nav>
+    </div>
+
+    <!-- Main 2-Column Product Hero (Multi-Angle Gallery + Variant Picker + CTAs) -->
+    <section class="pdp-grid" id="pdp-main-section"></section>
+
+    <!-- Frequently Bought Together Bundle -->
+    <section class="bundle-section" id="pdp-bundle-section" style="display:none;"></section>
+
+    <!-- Tabbed Description / Specs / Customer Reviews -->
+    <section class="pdp-tabs-card" id="pdp-tabs-section"></section>
+
+    <!-- You May Also Like -->
+    <section class="store-section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <div>
+            <div class="section-eyebrow">RECOMMENDED</div>
+            <h2 class="section-heading">You May Also Like</h2>
+          </div>
+        </div>
+        <a href="shop.html" class="section-view-all">Browse all →</a>
+      </div>
+      <div class="product-grid" id="pdp-related-grid"></div>
+    </section>
+  </main>
+
+  <div id="sky-footer-mount"></div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    (async () => {
+      const params = new URLSearchParams(location.search);
+      const productId = params.get('id') || 'macbook-air-2020-m1';
+      const [product, allProducts] = await Promise.all([
+        SkyAPI.getProductById(productId),
+        SkyAPI.getProducts()
+      ]);
+
+      SkyApp.renderChrome(product.category);
+      document.title = `${product.shortTitle} — Sky Gadgets Hub`;
+
+      // Live variant state
+      let selStorageIdx = 0;
+      let selColorIdx = 0;
+      let selCondIdx = 0;
+      let qty = 1;
+      let activeImgIdx = 0;
+
+      const storages = product.variants?.storage || [{ label: 'Standard', priceDelta: 0 }];
+      const colors = product.variants?.colors || [{ name: 'Default', hex: '#4B5563' }];
+      const conditions = product.variants?.conditions || null;
+
+      function calcCurrentPrice() {
+        const sDelta = storages[selStorageIdx]?.priceDelta || 0;
+        const cDelta = conditions ? (conditions[selCondIdx]?.priceDelta || 0) : 0;
+        return Math.max(10000, product.price + sDelta + cDelta);
+      }
+
+      function calcOldPrice() {
+        const sDelta = storages[selStorageIdx]?.priceDelta || 0;
+        const cDelta = conditions ? (conditions[selCondIdx]?.priceDelta || 0) : 0;
+        return product.oldPrice ? Math.max(calcCurrentPrice(), product.oldPrice + sDelta + cDelta) : 0;
+      }
+
+      function buildOrderMeta() {
+        return {
+          storage: storages[selStorageIdx]?.label || 'Standard',
+          color: colors[selColorIdx]?.name || 'Default',
+          condition: conditions ? conditions[selCondIdx].label : product.condition,
+          price: calcCurrentPrice(),
+          qty
+        };
+      }
+
+      // Breadcrumb
+      document.getElementById('pdp-breadcrumb').innerHTML = `
+        <a href="index.html">🏠 Home</a> <span>›</span>
+        <a href="shop.html?category=${encodeURIComponent(product.category)}">${SkyApp.escapeHtml(product.categoryLabel)}</a> <span>›</span>
+        <span class="current">${SkyApp.escapeHtml(product.shortTitle)}</span>
+      `;
+
+      function renderMainPDP() {
+        const priceNow = calcCurrentPrice();
+        const priceOld = calcOldPrice();
+        const savings = priceOld > priceNow ? priceOld - priceNow : 0;
+        const meta = buildOrderMeta();
+        const waMsg = `Hello Sky Gadgets! I want to order:\n\n• Product: ${product.title}\n• Option: ${meta.storage}\n• Color: ${meta.color}\n• Condition: ${meta.condition}\n• Quantity: ${meta.qty}\n• Total: ${SkyAPI.formatNaira(priceNow * qty)}\n\nPlease confirm availability.`;
+        const stars = '★'.repeat(Math.round(product.rating || 5)) + '☆'.repeat(5 - Math.round(product.rating || 5));
+
+        document.getElementById('pdp-main-section').innerHTML = `
+          <!-- Left: Multi-Angle Interactive Image Gallery -->
+          <div class="pdp-gallery-card">
+            <div class="pdp-main-stage" id="pdp-stage" title="Tap to zoom">
+              ${product.discount ? `<span class="card-badge-discount" style="font-size:0.78rem;padding:5px 10px;">-${product.discount}% OFF</span>` : ''}
+              <img id="pdp-hero-img" src="${product.images[activeImgIdx].src}" alt="${SkyApp.escapeHtml(product.shortTitle)}">
+              <span class="pdp-view-label" id="pdp-view-label">📷 ${SkyApp.escapeHtml(product.images[activeImgIdx].label)} (Tap to zoom)</span>
+            </div>
+
+            ${product.images.length > 1 ? `
+              <div class="pdp-thumbs">
+                ${product.images.map((img, i) => `
+                  <button type="button" class="pdp-thumb ${i === activeImgIdx ? 'active' : ''}" data-img-idx="${i}" aria-label="View ${SkyApp.escapeHtml(img.label)}">
+                    <img src="${img.src}" alt="${SkyApp.escapeHtml(img.label)}">
+                  </button>
+                `).join('')}
+              </div>
+              <p style="font-size:0.75rem;color:#64748B;text-align:center;margin-top:8px;">Tap thumbnails above to inspect different views &amp; angles</p>
+            ` : ''}
+          </div>
+
+          <!-- Right: Specs, Dynamic Price, Variants, Key Features & Action Buttons -->
+          <div class="pdp-info-card">
+            <div class="pdp-meta-pills">
+              <span class="pill-stock">✓ IN STOCK (${product.stockCount} available)</span>
+              <span class="pill-brand">${SkyApp.escapeHtml(product.brand)}</span>
+              <span class="pill-condition">${SkyApp.escapeHtml(meta.condition)}</span>
+            </div>
+
+            <h1 class="pdp-title">${SkyApp.escapeHtml(product.title)}</h1>
+
+            <div class="product-rating" style="font-size:0.82rem;margin-bottom:4px;">
+              <span class="stars" style="font-size:0.95rem;">${stars}</span>
+              <strong>${product.rating.toFixed(1)}</strong>
+              <span>(${product.reviewsCount} verified reviews) • SKU: ${SkyApp.escapeHtml(product.sku)}</span>
+            </div>
+
+            <!-- Live Price Display -->
+            <div class="pdp-price-box">
+              <div class="pdp-price-now">${SkyAPI.formatNaira(priceNow)}</div>
+              ${savings > 0 ? `
+                <div class="pdp-price-meta">
+                  <span style="text-decoration:line-through;color:#64748B;font-size:0.9rem;">${SkyAPI.formatNaira(priceOld)}</span>
+                  <span class="pdp-save-chip">You save ${SkyAPI.formatNaira(savings)}</span>
+                </div>
+              ` : ''}
+            </div>
+
+            <!-- Storage / Configuration Selector -->
+            <div class="variant-group">
+              <div class="variant-label">
+                <span>Configuration / Storage</span>
+                <span style="color:#0284C7;">${SkyApp.escapeHtml(meta.storage)}</span>
+              </div>
+              <div class="variant-options">
+                ${storages.map((s, i) => `
+                  <button type="button" class="variant-pill ${i === selStorageIdx ? 'active' : ''}" data-storage-idx="${i}">
+                    ${SkyApp.escapeHtml(s.label)}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Condition Selector (when both UK Used & Brand New exist) -->
+            ${conditions && conditions.length > 1 ? `
+              <div class="variant-group">
+                <div class="variant-label">
+                  <span>Condition</span>
+                  <span style="color:#0284C7;">${SkyApp.escapeHtml(meta.condition)}</span>
+                </div>
+                <div class="variant-options">
+                  ${conditions.map((c, i) => `
+                    <button type="button" class="variant-pill ${i === selCondIdx ? 'active' : ''}" data-cond-idx="${i}">
+                      ${SkyApp.escapeHtml(c.label)}
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+            ` : ''}
+
+            <!-- Color Swatches -->
+            <div class="variant-group">
+              <div class="variant-label">
+                <span>Finish / Color</span>
+                <span style="color:#0284C7;">${SkyApp.escapeHtml(meta.color)}</span>
+              </div>
+              <div class="variant-options">
+                ${colors.map((c, i) => `
+                  <button type="button" class="color-swatch-btn ${i === selColorIdx ? 'active' : ''}" data-color-idx="${i}">
+                    <span class="color-dot" style="background:${c.hex};"></span>
+                    <span>${SkyApp.escapeHtml(c.name)}</span>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Key Features -->
+            <div class="key-features-box">
+              <h3>Key Features</h3>
+              <ul class="key-features-list">
+                ${(product.keyFeatures || []).map(f => `<li>${SkyApp.escapeHtml(f)}</li>`).join('')}
+              </ul>
+            </div>
+
+            <!-- Quantity Selector -->
+            <div class="pdp-qty-row">
+              <span style="font-size:0.82rem;font-weight:700;color:#475569;">Quantity:</span>
+              <div class="qty-stepper">
+                <button type="button" id="pdp-qty-dec">−</button>
+                <span id="pdp-qty-val">${qty}</span>
+                <button type="button" id="pdp-qty-inc">+</button>
+              </div>
+              <span style="font-size:0.82rem;font-weight:800;color:#0F172A;margin-left:auto;">
+                Subtotal: ${SkyAPI.formatNaira(priceNow * qty)}
+              </span>
+            </div>
+
+            <!-- 3 Signature Action Buttons -->
+            <div class="pdp-actions-stack">
+              <div class="pdp-actions-row">
+                <button type="button" class="btn btn-primary" id="pdp-buy-now-btn" style="padding:13px 16px;">⚡ Buy Now</button>
+                <button type="button" class="btn btn-outline-sky" id="pdp-add-cart-btn" style="padding:13px 16px;">🛒 Add to Cart</button>
+              </div>
+              <a class="btn btn-whatsapp" style="width:100%;padding:13px 16px;" href="${SkyAPI.buildWhatsAppUrl(waMsg)}" target="_blank" rel="noopener">
+                ${SkyApp.WA_SVG} Order via WhatsApp (Instant Response)
+              </a>
+            </div>
+
+            <!-- Delivery & Warranty Info -->
+            <div class="pdp-delivery-cards">
+              <div class="delivery-row-item">
+                <span>🚚</span>
+                <div>
+                  <strong>Port Harcourt Same-Day &amp; Nationwide Waybill</strong>
+                  Pickup at Choba, Port Harcourt or receive within 1–3 hrs in PH (24–48 hrs nationwide).
+                </div>
+              </div>
+              <div class="delivery-row-item">
+                <span>🛡️</span>
+                <div>
+                  <strong>Sky Gadgets Verified Warranty</strong>
+                  100% genuine serial verification, non-boosted battery guarantee &amp; 7-day replacement window.
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+
+        // Bind Gallery & Variant events
+        document.getElementById('pdp-stage')?.addEventListener('click', () => {
+          SkyApp.openLightbox(product.images[activeImgIdx].src, `${product.shortTitle} — ${product.images[activeImgIdx].label}`);
+        });
+
+        document.querySelectorAll('[data-img-idx]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeImgIdx = Number(btn.dataset.imgIdx);
+            renderMainPDP();
+          });
+        });
+
+        document.querySelectorAll('[data-storage-idx]').forEach(btn => {
+          btn.addEventListener('click', () => { selStorageIdx = Number(btn.dataset.storageIdx); renderMainPDP(); renderBundle(); });
+        });
+
+        document.querySelectorAll('[data-cond-idx]').forEach(btn => {
+          btn.addEventListener('click', () => { selCondIdx = Number(btn.dataset.condIdx); renderMainPDP(); renderBundle(); });
+        });
+
+        document.querySelectorAll('[data-color-idx]').forEach(btn => {
+          btn.addEventListener('click', () => { selColorIdx = Number(btn.dataset.colorIdx); renderMainPDP(); });
+        });
+
+        document.getElementById('pdp-qty-dec')?.addEventListener('click', () => { if (qty > 1) { qty--; renderMainPDP(); } });
+        document.getElementById('pdp-qty-inc')?.addEventListener('click', () => { if (qty < 10) { qty++; renderMainPDP(); } });
+
+        document.getElementById('pdp-add-cart-btn')?.addEventListener('click', () => {
+          SkyApp.addToCart(product, { ...buildOrderMeta(), openDrawer: true });
+        });
+
+        document.getElementById('pdp-buy-now-btn')?.addEventListener('click', () => {
+          const m = buildOrderMeta();
+          SkyApp.openCheckoutModal([{
+            key: `${product.id}__buynow`,
+            id: product.id,
+            title: product.shortTitle,
+            image: product.images[0].src,
+            storage: m.storage,
+            color: m.color,
+            condition: m.condition,
+            price: m.price,
+            qty: m.qty
+          }]);
+        });
+      }
+
+      // Frequently Bought Together Bundle Section
+      const bundleProducts = (product.bundleIds || [])
+        .map(bid => allProducts.find(x => x.id === bid))
+        .filter(Boolean);
+      const bundleSelected = new Set(bundleProducts.map(b => b.id));
+
+      function renderBundle() {
+        const el = document.getElementById('pdp-bundle-section');
+        if (!bundleProducts.length) return;
+        el.style.display = 'block';
+        const mainPrice = calcCurrentPrice();
+        const checkedExtras = bundleProducts.filter(b => bundleSelected.has(b.id));
+        const bundleTotal = mainPrice + checkedExtras.reduce((s, b) => s + b.price, 0);
+        const waBundleMsg = `Hello Sky Gadgets! I want to order this bundle:\n• ${product.shortTitle} (${SkyAPI.formatNaira(mainPrice)})\n` +
+          checkedExtras.map(b => `• ${b.shortTitle} (${SkyAPI.formatNaira(b.price)})`).join('\n') +
+          `\n\nBundle Total: ${SkyAPI.formatNaira(bundleTotal)}`;
+
+        el.innerHTML = `
+          <div class="section-title-group">
+            <span class="section-accent-bar"></span>
+            <div>
+              <div class="section-eyebrow">COMPLETE YOUR SETUP</div>
+              <h2 class="section-heading">Frequently Bought Together</h2>
+            </div>
+          </div>
+
+          <div class="bundle-grid">
+            <div class="bundle-items-list">
+              <div class="bundle-item-row" style="border-color:#BAE6FD;background:#F0F9FF;">
+                <input type="checkbox" checked disabled>
+                <img src="${product.images[0].src}" alt="${SkyApp.escapeHtml(product.shortTitle)}">
+                <div style="flex:1;">
+                  <div style="font-size:0.84rem;font-weight:700;">This item: ${SkyApp.escapeHtml(product.shortTitle)}</div>
+                  <div style="font-size:0.85rem;font-weight:800;color:#0369A1;">${SkyAPI.formatNaira(mainPrice)}</div>
+                </div>
+              </div>
+              ${bundleProducts.map(b => `
+                <label class="bundle-item-row" style="cursor:pointer;">
+                  <input type="checkbox" data-bundle-id="${b.id}" ${bundleSelected.has(b.id) ? 'checked' : ''}>
+                  <img src="${b.images[0].src}" alt="${SkyApp.escapeHtml(b.shortTitle)}">
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:700;">${SkyApp.escapeHtml(b.shortTitle)}</div>
+                    <div style="font-size:0.84rem;font-weight:800;color:#0369A1;">${SkyAPI.formatNaira(b.price)}</div>
+                  </div>
+                </label>
+              `).join('')}
+            </div>
+
+            <div class="bundle-summary-box">
+              <div style="font-size:0.8rem;font-weight:700;color:#475569;">Selected Bundle (${1 + checkedExtras.length} items)</div>
+              <div style="font-size:1.5rem;font-weight:900;color:#0B132B;">${SkyAPI.formatNaira(bundleTotal)}</div>
+              <button type="button" class="btn btn-primary" id="add-bundle-btn">🛒 Add All Selected to Cart</button>
+              <a class="btn btn-whatsapp" href="${SkyAPI.buildWhatsAppUrl(waBundleMsg)}" target="_blank" rel="noopener">
+                ${SkyApp.WA_SVG} Order Bundle on WhatsApp
+              </a>
+            </div>
+          </div>
+        `;
+
+        el.querySelectorAll('[data-bundle-id]').forEach(cb => {
+          cb.addEventListener('change', () => {
+            if (cb.checked) bundleSelected.add(cb.dataset.bundleId);
+            else bundleSelected.delete(cb.dataset.bundleId);
+            renderBundle();
+          });
+        });
+
+        document.getElementById('add-bundle-btn')?.addEventListener('click', () => {
+          SkyApp.addToCart(product, buildOrderMeta());
+          checkedExtras.forEach(b => SkyApp.addToCart(b));
+          SkyApp.openCartDrawer();
+        });
+      }
+
+      // Tabs: Description | Specifications | Reviews
+      function renderTabs() {
+        const localReviews = SkyAPI.getLocalReviews(product.id);
+        const allReviews = [...localReviews, ...(product.reviews || [])];
+
+        document.getElementById('pdp-tabs-section').innerHTML = `
+          <div class="pdp-tabs-nav">
+            <button type="button" class="pdp-tab-btn active" data-tab="desc">Description</button>
+            <button type="button" class="pdp-tab-btn" data-tab="specs">Specifications</button>
+            <button type="button" class="pdp-tab-btn" data-tab="reviews">Reviews (${allReviews.length})</button>
+          </div>
+
+          <div class="pdp-tab-panel active" id="tab-desc">
+            <h3 style="font-size:1.05rem;font-weight:800;margin-bottom:10px;">About this Device at Sky Gadgets</h3>
+            <p style="font-size:0.9rem;color:#334155;line-height:1.75;">${SkyApp.escapeHtml(product.description)}</p>
+            <div style="margin-top:16px;padding:14px;border-radius:12px;background:#F0F9FF;border:1px solid #BAE6FD;font-size:0.84rem;color:#0369A1;">
+              <strong>Sky Gadgets Quality Assurance (Port Harcourt, Choba):</strong> Every laptop, iPhone, iPad, AirPods &amp; PS5 is thoroughly checked before pickup or waybill. Need a live video of the exact unit before paying? Tap the WhatsApp icon to chat with us on <strong>0812 080 6046</strong>.
+            </div>
+          </div>
+
+          <div class="pdp-tab-panel" id="tab-specs">
+            <table class="specs-table">
+              <tbody>
+                ${Object.entries(product.specs || {}).map(([k, v]) => `
+                  <tr><th>${SkyApp.escapeHtml(k)}</th><td>${SkyApp.escapeHtml(v)}</td></tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+
+          <div class="pdp-tab-panel" id="tab-reviews">
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;">
+              <div>
+                <h3 style="font-size:1rem;font-weight:800;margin-bottom:12px;">Customer Feedback</h3>
+                ${allReviews.length ? allReviews.map(r => `
+                  <div style="padding:12px 14px;border:1px solid #E2E8F0;border-radius:12px;margin-bottom:10px;background:#F8FAFC;">
+                    <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+                      <strong style="font-size:0.86rem;">${SkyApp.escapeHtml(r.name)}</strong>
+                      <span style="font-size:0.74rem;color:#64748B;">${SkyApp.escapeHtml(r.date || 'Verified Buyer')}</span>
+                    </div>
+                    <div class="stars" style="margin-bottom:4px;">${'★'.repeat(r.rating || 5)}</div>
+                    <p style="font-size:0.83rem;color:#334155;">${SkyApp.escapeHtml(r.comment)}</p>
+                  </div>
+                `).join('') : `<p style="font-size:0.86rem;color:#64748B;">Be the first to review this gadget after buying from Sky Gadgets!</p>`}
+              </div>
+
+              <form id="pdp-review-form" class="form-grid" style="background:#F8FAFC;padding:16px;border-radius:14px;border:1px solid #E2E8F0;">
+                <h3 style="font-size:0.95rem;font-weight:800;">Write a Review</h3>
+                <div class="form-field">
+                  <label>Your Name *</label>
+                  <input name="name" required placeholder="e.g. Joshua (Port Harcourt)">
+                </div>
+                <div class="form-field">
+                  <label>Rating</label>
+                  <select name="rating">
+                    <option value="5">★★★★★ — 5 Stars (Excellent)</option>
+                    <option value="4">★★★★☆ — 4 Stars (Very Good)</option>
+                    <option value="3">★★★☆☆ — 3 Stars (Good)</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label>Your Experience *</label>
+                  <textarea name="comment" rows="3" required placeholder="Share your experience with Sky Gadgets..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Review</button>
+              </form>
+            </div>
+          </div>
+        `;
+
+        document.querySelectorAll('.pdp-tab-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            document.querySelectorAll('.pdp-tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.pdp-tab-panel').forEach(p => p.classList.remove('active'));
+            btn.classList.add('active');
+            document.getElementById('tab-' + btn.dataset.tab)?.classList.add('active');
+          });
+        });
+
+        document.getElementById('pdp-review-form')?.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const fd = new FormData(e.target);
+          await SkyAPI.submitReview(product.id, {
+            name: fd.get('name'),
+            rating: Number(fd.get('rating')),
+            comment: fd.get('comment')
+          });
+          SkyApp.showToast('✓ Thank you! Your review has been posted.');
+          renderTabs();
+          document.querySelector('[data-tab="reviews"]')?.click();
+        });
+      }
+
+      // Related Products
+      const related = allProducts
+        .filter(p => p.id !== product.id && (p.category === product.category || p.brand === product.brand))
+        .slice(0, 4);
+      document.getElementById('pdp-related-grid').innerHTML = related.map(p => SkyApp.renderProductCard(p)).join('');
+
+      renderMainPDP();
+      renderBundle();
+      renderTabs();
+    })();
+  </script>
+</body>
+</html>

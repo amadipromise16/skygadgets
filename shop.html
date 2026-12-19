@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Gadgets — Sky Gadgets Hub</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="sky-header-mount"></div>
+
+  <main class="container">
+    <section class="page-hero-strip">
+      <div class="page-hero-card">
+        <nav class="breadcrumb">
+          <a href="index.html">🏠 Home</a>
+          <span>›</span>
+          <span class="current" id="shop-breadcrumb-label">All Gadgets</span>
+        </nav>
+        <h1 class="page-hero-title" id="shop-page-title">Shop All Gadgets</h1>
+        <div class="page-hero-accent-line"></div>
+        <p class="page-hero-subtitle" id="shop-page-subtitle">Browse verified UK Used &amp; Brand New MacBooks, iPhones, Apple iPads, AirPods, Windows Ultrabooks &amp; PS5 consoles.</p>
+      </div>
+    </section>
+
+    <!-- Category Quick Filter Pills -->
+    <div class="shop-filter-pills" id="shop-category-pills">
+      <button type="button" class="filter-chip" data-cat="all">All Gadgets</button>
+      <button type="button" class="filter-chip" data-cat="apple">🍎 Apple Store</button>
+      <button type="button" class="filter-chip" data-cat="laptops">💻 Laptops &amp; MacBooks</button>
+      <button type="button" class="filter-chip" data-cat="iphones">📱 iPhones &amp; Phones</button>
+      <button type="button" class="filter-chip" data-cat="ipads">📟 Apple iPads</button>
+      <button type="button" class="filter-chip" data-cat="airpods">🎧 AirPods &amp; Audio</button>
+      <button type="button" class="filter-chip" data-cat="gaming">🎮 PS5 &amp; Gaming</button>
+      <button type="button" class="filter-chip" data-cat="accessories">🔌 Accessories</button>
+      <button type="button" class="filter-chip" data-cat="budget">⚡ Under ₦1,000,000</button>
+    </div>
+
+    <!-- Filters & Sort Toolbar (Matching Reference Catalog Filter/Sort Bar) -->
+    <div class="shop-toolbar">
+      <div style="font-size:0.84rem;font-weight:700;color:#475569;">
+        Showing <strong id="shop-result-count" style="color:#0F172A;">0</strong> verified gadgets
+      </div>
+
+      <div class="toolbar-controls">
+        <select class="select-styled" id="filter-brand" aria-label="Filter by brand">
+          <option value="all">All Brands</option>
+          <option value="Apple">Apple</option>
+          <option value="HP">HP</option>
+          <option value="Dell">Dell</option>
+          <option value="Lenovo">Lenovo</option>
+          <option value="Sony">Sony (PS5)</option>
+          <option value="Samsung">Samsung</option>
+          <option value="Anker">Anker</option>
+          <option value="Tomtoc">Tomtoc</option>
+        </select>
+
+        <select class="select-styled" id="filter-condition" aria-label="Filter by condition">
+          <option value="all">All Conditions</option>
+          <option value="uk used">UK Used (Grade A)</option>
+          <option value="brand new">Brand New Sealed</option>
+        </select>
+
+        <select class="select-styled" id="filter-sort" aria-label="Sort products">
+          <option value="">Sort: Default</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="discount">Biggest Discount</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Catalog Product Grid -->
+    <section class="product-grid" id="shop-products-grid"></section>
+  </main>
+
+  <div id="sky-footer-mount"></div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    (async () => {
+      const params = new URLSearchParams(location.search);
+      const state = {
+        category: params.get('category') || 'all',
+        brand: params.get('brand') || 'all',
+        condition: params.get('condition') || 'all',
+        sort: params.get('sort') || '',
+        q: params.get('q') || ''
+      };
+
+      const activeKey = ['apple', 'laptops', 'iphones', 'ipads', 'airpods', 'gaming'].includes(state.category)
+        ? state.category
+        : 'shop';
+      SkyApp.renderChrome(activeKey);
+
+      const titles = {
+        all: ['Shop All Gadgets', 'Verified MacBooks, iPhones, Apple iPads, AirPods, Ultrabooks & PS5 consoles from Sky Gadgets.'],
+        apple: ['Apple Store', 'Authentic Apple MacBooks, iPhones, Apple iPads & AirPods — UK Used Grade A & Brand New Sealed.'],
+        laptops: ['Laptops & MacBooks', 'UK Used & Brand New Apple MacBook Air/Pro, HP EliteBook, Dell XPS & Lenovo ThinkPad.'],
+        macbooks: ['Apple MacBooks', 'UK Used 2020 M1, M2, M3 & Brand New M4 Pro MacBooks — multi-angle inspected with warranty.'],
+        'uk-used-laptops': ['UK Used Business Laptops', 'Grade-A direct foreign HP EliteBook, Dell XPS & ThinkPad ultrabooks.'],
+        iphones: ['iPhones & Flagship Phones', 'Clean UK Used & Brand New Sealed iPhones (11 to 17 Pro Max) & Galaxy S24 Ultra.'],
+        ipads: ['Apple iPads', 'Genuine Apple iPad 10th Gen, iPad 11th Gen (A16) & iPad Air 13" M3.'],
+        airpods: ['AirPods & Apple Audio', '100% Genuine Apple AirPods Pro 3, AirPods Pro 2, AirPods 4 ANC & AirPods Max.'],
+        gaming: ['PS5 & Console Gaming', 'Factory-sealed Sony PlayStation 5 Slim, PS5 Pro & DualSense controllers.'],
+        accessories: ['Anker & Apple Accessories', 'Original 20W Apple chargers, Anker 65W GaN chargers, USB-C hubs & protective sleeves.'],
+        deals: ['Flash Deals & Hot Discounts', 'Limited-time price drops across our bestselling laptops, iPhones, AirPods & PS5.'],
+        budget: ['Offers Below ₦1,000,000', 'Top-value MacBooks, iPhones, Apple iPads, AirPods, PS5 Slim & ultrabooks under ₦1M.']
+      };
+
+      const brandSel = document.getElementById('filter-brand');
+      const condSel = document.getElementById('filter-condition');
+      const sortSel = document.getElementById('filter-sort');
+      if (brandSel) brandSel.value = state.brand;
+      if (condSel) condSel.value = state.condition;
+      if (sortSel) sortSel.value = state.sort;
+
+      async function renderCatalog() {
+        const headingEl = document.getElementById('shop-page-title');
+        const subEl = document.getElementById('shop-page-subtitle');
+        const crumbEl = document.getElementById('shop-breadcrumb-label');
+
+        if (state.q) {
+          headingEl.textContent = `Search Results for "${state.q}"`;
+          crumbEl.textContent = `Search: ${state.q}`;
+          subEl.textContent = 'Showing verified Sky Gadgets matches for your search query.';
+        } else if (state.brand !== 'all') {
+          headingEl.textContent = `${state.brand} Official Collection`;
+          crumbEl.textContent = state.brand;
+          subEl.textContent = `Explore genuine ${state.brand} devices tested and backed by Sky Gadgets Hub.`;
+        } else {
+          const [t, s] = titles[state.category] || titles.all;
+          headingEl.textContent = t;
+          crumbEl.textContent = t;
+          subEl.textContent = s;
+        }
+
+        document.querySelectorAll('#shop-category-pills .filter-chip').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.cat === state.category);
+        });
+
+        const products = await SkyAPI.getProducts(state);
+        document.getElementById('shop-result-count').textContent = products.length;
+        const grid = document.getElementById('shop-products-grid');
+
+        if (!products.length) {
+          grid.innerHTML = `
+            <div class="empty-state" style="grid-column:1 / -1;">
+              <div style="font-size:2.2rem;margin-bottom:8px;">🔍</div>
+              <h3 style="color:#0F172A;margin-bottom:6px;">No gadgets matched those filters</h3>
+              <p style="font-size:0.86rem;margin-bottom:14px;">Reset filters or ask us on WhatsApp (0812 080 6046) if you need a specific spec sourced for you.</p>
+              <button type="button" class="btn btn-primary" id="reset-filters-btn">Show All Gadgets</button>
+            </div>
+          `;
+          document.getElementById('reset-filters-btn')?.addEventListener('click', () => {
+            state.category = 'all'; state.brand = 'all'; state.condition = 'all'; state.q = '';
+            brandSel.value = 'all'; condSel.value = 'all';
+            renderCatalog();
+          });
+          return;
+        }
+
+        grid.innerHTML = products.map(p => SkyApp.renderProductCard(p)).join('');
+      }
+
+      document.querySelectorAll('#shop-category-pills .filter-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.category = btn.dataset.cat;
+          state.brand = 'all';
+          state.q = '';
+          brandSel.value = 'all';
+          renderCatalog();
+        });
+      });
+
+      brandSel.addEventListener('change', () => { state.brand = brandSel.value; renderCatalog(); });
+      condSel.addEventListener('change', () => { state.condition = condSel.value; renderCatalog(); });
+      sortSel.addEventListener('change', () => { state.sort = sortSel.value; renderCatalog(); });
+
+      await renderCatalog();
+    })();
+  </script>
+</body>
+</html>

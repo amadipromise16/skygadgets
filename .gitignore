@@ -1,0 +1,5 @@
+# Runtime PHP storage data (keep folder structure, ignore live customer PII)
+storage/*.json
+.DS_Store
+Thumbs.db
+*.log

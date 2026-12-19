@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Your Order — Sky Gadgets Hub</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="sky-header-mount"></div>
+
+  <main class="container">
+    <section class="page-hero-strip">
+      <div class="page-hero-card">
+        <nav class="breadcrumb">
+          <a href="index.html">🏠 Home</a>
+          <span>›</span>
+          <span class="current">Track Your Order</span>
+        </nav>
+        <h1 class="page-hero-title">📦 Track Your Order</h1>
+        <div class="page-hero-accent-line"></div>
+        <p class="page-hero-subtitle">Enter your Sky Gadgets Tracking ID (e.g. <strong>SKY-202601</strong> or your recent checkout code) to check real-time fulfillment status.</p>
+      </div>
+    </section>
+
+    <section class="info-card" style="max-width:760px;margin:0 auto 24px;">
+      <form id="track-form" style="display:flex;gap:10px;flex-wrap:wrap;">
+        <input id="track-input" type="text" required placeholder="Enter Tracking ID (e.g. SKY-202601)" style="flex:1;min-width:210px;padding:12px 14px;border-radius:10px;border:1.5px solid #CBD5E1;font-weight:700;text-transform:uppercase;">
+        <button type="submit" class="btn btn-primary" style="padding:12px 24px;">Track Order</button>
+      </form>
+      <div style="font-size:0.78rem;color:#64748B;margin-top:10px;">
+        Demo codes to try:
+        <button type="button" onclick="runTrack('SKY-202601')" style="color:#0284C7;font-weight:700;text-decoration:underline;margin-left:4px;">SKY-202601</button> •
+        <button type="button" onclick="runTrack('SKY-PH8842')" style="color:#0284C7;font-weight:700;text-decoration:underline;">SKY-PH8842</button>
+      </div>
+
+      <div id="track-result" style="margin-top:22px;"></div>
+    </section>
+  </main>
+
+  <div id="sky-footer-mount"></div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    SkyApp.renderChrome('track');
+
+    async function runTrack(orderId) {
+      const input = document.getElementById('track-input');
+      const result = document.getElementById('track-result');
+      if (input) input.value = orderId;
+      result.innerHTML = `<p style="color:#64748B;font-size:0.88rem;">Checking Sky Gadgets order registry...</p>`;
+
+      const res = await SkyAPI.trackOrder(orderId);
+      if (!res.found) {
+        result.innerHTML = `
+          <div style="padding:18px;border-radius:12px;background:#FEF2F2;border:1px solid #FECACA;color:#991B1B;font-size:0.88rem;">
+            <strong>Order not found:</strong> ${SkyApp.escapeHtml(res.message)}
+            <div style="margin-top:10px;">
+              <a class="btn btn-whatsapp" href="${SkyAPI.buildWhatsAppUrl('Hello Sky Gadgets! Please help me track order ID: ' + orderId)}" target="_blank" rel="noopener">
+                Ask Dispatch on WhatsApp
+              </a>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const o = res.order;
+      const step = o.stepIndex || 1;
+      const steps = ['Order Confirmed', '24-Point QA Check', 'Out for Delivery', 'Delivered'];
+
+      result.innerHTML = `
+        <div style="border:1.5px solid #BAE6FD;border-radius:16px;padding:20px;background:#F0F9FF;">
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center;border-bottom:1px solid #BAE6FD;padding-bottom:12px;">
+            <div>
+              <div style="font-size:0.72rem;font-weight:800;color:#0369A1;">TRACKING ID</div>
+              <div style="font-size:1.3rem;font-weight:900;color:#0B132B;">${SkyApp.escapeHtml(o.orderId)}</div>
+            </div>
+            <span class="pill-stock" style="font-size:0.8rem;padding:6px 12px;">Status: ${SkyApp.escapeHtml(o.status)}</span>
+          </div>
+
+          <div class="track-steps">
+            ${steps.map((label, idx) => `
+              <div class="track-step ${idx + 1 <= step ? 'done' : ''}">
+                <div class="track-dot">${idx + 1 <= step ? '✓' : idx + 1}</div>
+                <div class="track-step-label">${label}</div>
+              </div>
+            `).join('')}
+          </div>
+
+          <div style="background:#fff;border-radius:12px;padding:14px;border:1px solid #E2E8F0;font-size:0.85rem;">
+            <div style="margin-bottom:6px;"><strong>Recipient:</strong> ${SkyApp.escapeHtml(o.customerName || 'Valued Customer')}</div>
+            <div style="margin-bottom:10px;"><strong>Destination:</strong> ${SkyApp.escapeHtml(o.deliveryLocation || 'Port Harcourt / Nationwide')}</div>
+            <div style="border-top:1px solid #F1F5F9;padding-top:8px;">
+              ${(o.items || []).map(i => `
+                <div style="display:flex;justify-content:space-between;padding:4px 0;">
+                  <span>${SkyApp.escapeHtml(i.title)} × ${i.qty}</span>
+                  <strong>${SkyAPI.formatNaira(i.price * i.qty)}</strong>
+                </div>
+              `).join('')}
+              <div style="display:flex;justify-content:space-between;border-top:1px solid #E2E8F0;margin-top:8px;padding-top:8px;font-size:0.98rem;">
+                <strong>Total</strong>
+                <strong style="color:#0369A1;">${SkyAPI.formatNaira(o.total)}</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    document.getElementById('track-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const val = document.getElementById('track-input').value.trim();
+      if (val) runTrack(val);
+    });
+
+    const initialId = new URLSearchParams(location.search).get('id');
+    if (initialId) runTrack(initialId);
+  </script>
+</body>
+</html>

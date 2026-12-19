@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Brands — Sky Gadgets Hub</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="sky-header-mount"></div>
+
+  <main class="container">
+    <section class="page-hero-strip">
+      <div class="page-hero-card">
+        <nav class="breadcrumb">
+          <a href="index.html">🏠 Home</a>
+          <span>›</span>
+          <span class="current">All Brands</span>
+        </nav>
+        <h1 class="page-hero-title">🏷️ All Brands</h1>
+        <div class="page-hero-accent-line"></div>
+        <p class="page-hero-subtitle">We stock only verified world-class laptop, smartphone, iPad, audio, and gaming brands.</p>
+      </div>
+    </section>
+
+    <div class="search-box" style="max-width:460px;background:#fff;margin-bottom:18px;">
+      <input type="search" id="brand-filter-input" placeholder="Search brands (e.g. Apple, HP, Sony, Dell)...">
+    </div>
+
+    <section class="brands-directory-grid" id="brands-directory-grid"></section>
+  </main>
+
+  <div id="sky-footer-mount"></div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    (async () => {
+      SkyApp.renderChrome('brands');
+      const brands = await SkyAPI.getBrands();
+      const grid = document.getElementById('brands-directory-grid');
+
+      function draw(q = '') {
+        const list = brands.filter(b =>
+          b.name.toLowerCase().includes(q) || b.tagline.toLowerCase().includes(q)
+        );
+        grid.innerHTML = list.map(b => `
+          <a class="brand-dir-card" href="shop.html?brand=${encodeURIComponent(b.name)}">
+            <div class="brand-dir-badge" style="color:${b.accent};">${SkyApp.escapeHtml(b.name.slice(0, 2).toUpperCase())}</div>
+            <div>
+              <h2 style="font-size:1.1rem;font-weight:800;color:#0B132B;">${SkyApp.escapeHtml(b.name)}</h2>
+              <p style="font-size:0.78rem;color:#64748B;margin-top:3px;">${SkyApp.escapeHtml(b.tagline)}</p>
+            </div>
+            <span class="pill-brand">📦 ${b.count} ${b.count === 1 ? 'product' : 'products'}</span>
+          </a>
+        `).join('');
+      }
+
+      document.getElementById('brand-filter-input')?.addEventListener('input', (e) => {
+        draw(e.target.value.trim().toLowerCase());
+      });
+      draw();
+    })();
+  </script>
+</body>
+</html>

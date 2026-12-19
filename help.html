@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Center, FAQ &amp; Warranty — Sky Gadgets Hub</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="sky-header-mount"></div>
+
+  <main class="container">
+    <section class="page-hero-strip">
+      <div class="page-hero-card">
+        <nav class="breadcrumb">
+          <a href="index.html">🏠 Home</a>
+          <span>›</span>
+          <span class="current">Help Center &amp; FAQ</span>
+        </nav>
+        <h1 class="page-hero-title">Help Center, FAQ &amp; Warranty</h1>
+        <div class="page-hero-accent-line"></div>
+        <p class="page-hero-subtitle">Everything you need to know about ordering, delivery, warranty, UK Used inspection standards, and device swaps at Sky Gadgets.</p>
+      </div>
+    </section>
+
+    <section class="info-card" id="faq">
+      <h2 style="font-size:1.25rem;font-weight:800;margin-bottom:14px;">Frequently Asked Questions</h2>
+
+      <div class="faq-item open">
+        <button type="button" class="faq-question">Where is Sky Gadgets Hub located? Can I pick up in person? <span>▾</span></button>
+        <div class="faq-answer">Yes! Sky Gadgets Hub is based in <strong>Choba, Port Harcourt, Rivers State</strong>. You can walk in, inspect your MacBook, iPhone, iPad, AirPods, or PS5 in person, check Apple serial numbers and battery health live, and pay on the spot.</div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question">How do you deliver to buyers outside Port Harcourt? <span>▾</span></button>
+        <div class="faq-answer">Before we ship anywhere outside Port Harcourt (Lagos, Abuja, Owerri, Uyo, Enugu, Warri, Ibadan, etc.), we send you a live WhatsApp video showing the exact serial number, battery cycle/health, and condition of your unit. Once confirmed, we dispatch via insured express waybill (24–48 hours) and send your tracking receipt.</div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question">Are your UK Used MacBooks &amp; iPhones refurbished or original? <span>▾</span></button>
+        <div class="faq-answer">We strictly sell direct foreign (UK/US) Grade-A clean units — never locally refurbished, never boosted batteries, and never swapped aftermarket screens. Every device passes our 24-point diagnostic check.</div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question">Do you offer Pay on Delivery or Swap / Trade-In? <span>▾</span></button>
+        <div class="faq-answer">Yes! Pay on Delivery is available within Port Harcourt (Choba, UNIPORT, GRA, Rumuokoro, Ada George &amp; environs). We also accept clean MacBook &amp; iPhone trade-ins/swaps — chat with us on WhatsApp (<strong>0812 080 6046</strong>) with photos of your current device for an instant swap quote.</div>
+      </div>
+    </section>
+
+    <section class="info-card" id="returns">
+      <span class="pill-brand">RETURNS &amp; WARRANTY POLICY</span>
+      <h2 style="font-size:1.25rem;font-weight:800;margin:10px 0;">Sky Gadgets Protection Guarantee</h2>
+      <ul class="key-features-list">
+        <li><strong>7-Day Hassle-Free Swap Window:</strong> If any verified UK Used laptop or iPhone develops a hardware defect not caused by physical drop or liquid spill within 7 days, we replace or resolve it promptly.</li>
+        <li><strong>3-Month Hardware Warranty on UK Used Laptops:</strong> Covers motherboard, RAM, SSD, and charging hardware faults.</li>
+        <li><strong>1-Year Official Apple Warranty:</strong> All Brand New Factory-Sealed Apple MacBooks, iPhones, iPads &amp; AirPods carry verifiable Apple serial coverage.</li>
+      </ul>
+      <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="https://wa.me/2348120806046?text=Hello%20Sky%20Gadgets!%20I%20have%20a%20warranty%20or%20support%20question." target="_blank" rel="noopener" class="btn btn-whatsapp">Chat Support on WhatsApp</a>
+        <a href="contact.html" class="btn btn-outline-sky">Contact Form</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="sky-footer-mount"></div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    SkyApp.renderChrome('help');
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
+    });
+  </script>
+</body>
+</html>

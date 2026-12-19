@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="skyBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="35%" stop-color="#2563EB"/>
+      <stop offset="70%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="ipadShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="#FFFFFF"/>
+  <!-- Rear iPad (Sky Blue Aluminum) -->
+  <g filter="url(#ipadShadow)">
+    <rect x="115" y="135" width="335" height="495" rx="28" fill="url(#skyBack)" stroke="#7DD3FC" stroke-width="2"/>
+    <!-- Subtle aluminum gleam -->
+    <rect x="117" y="137" width="331" height="491" rx="26" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.5"/>
+    <!-- Single Rear Camera Ring -->
+    <circle cx="165" cy="185" r="19" fill="#0369A1" stroke="#BAE6FD" stroke-width="2"/>
+    <circle cx="165" cy="185" r="12" fill="#0F172A"/>
+    <circle cx="161" cy="181" r="4" fill="#38BDF8" opacity="0.65"/>
+    <!-- Mic dot -->
+    <circle cx="198" cy="185" r="3" fill="#0C4A6E"/>
+    <!-- Minimalist center emblem -->
+    <circle cx="282" cy="378" r="24" fill="#FFFFFF" opacity="0.22"/>
+    <!-- Smart connector dots -->
+    <circle cx="268" cy="592" r="3" fill="#E0F2FE" opacity="0.7"/>
+    <circle cx="282" cy="592" r="3" fill="#E0F2FE" opacity="0.7"/>
+    <circle cx="296" cy="592" r="3" fill="#E0F2FE" opacity="0.7"/>
+  </g>
+  <!-- Front iPad (All-Screen Liquid Retina) -->
+  <g filter="url(#ipadShadow)">
+    <rect x="330" y="165" width="355" height="515" rx="28" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+    <!-- Inner Screen -->
+    <clipPath id="ipadScreenClip">
+      <rect x="350" y="185" width="315" height="475" rx="16"/>
+    </clipPath>
+    <g clip-path="url(#ipadScreenClip)">
+      <rect x="350" y="185" width="315" height="475" fill="url(#screenGrad)"/>
+      <path d="M 330 330 Q 460 220 560 360 T 700 320 L 700 680 L 330 680 Z" fill="url(#wave1)"/>
+      <path d="M 330 470 Q 490 360 600 490 T 710 470 L 710 680 L 330 680 Z" fill="url(#wave2)"/>
+      <circle cx="575" cy="275" r="95" fill="#7DD3FC" opacity="0.26"/>
+      <!-- Clean modern lock screen time -->
+      <text x="507" y="290" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="62" font-weight="700" fill="#FFFFFF" opacity="0.94">9:41</text>
+      <text x="507" y="318" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#E0F2FE" opacity="0.9">Liquid Retina Display</text>
+      <!-- Subtle home indicator -->
+      <rect x="455" y="646" width="104" height="5" rx="2.5" fill="#FFFFFF" opacity="0.8"/>
+    </g>
+    <!-- Landscape Front Camera dot on right bezel -->
+    <circle cx="675" cy="422" r="3.5" fill="#334155"/>
+  </g>
+</svg>

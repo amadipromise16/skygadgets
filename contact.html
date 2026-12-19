@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Sky Gadgets Hub</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="sky-header-mount"></div>
+
+  <main class="container">
+    <section class="page-hero-strip">
+      <div class="page-hero-card">
+        <nav class="breadcrumb">
+          <a href="index.html">🏠 Home</a>
+          <span>›</span>
+          <span class="current">Contact Us</span>
+        </nav>
+        <h1 class="page-hero-title">Contact Sky Gadgets Hub</h1>
+        <div class="page-hero-accent-line"></div>
+        <p class="page-hero-subtitle">Have a question about a MacBook spec, iPhone swap, bulk laptop order, or Port Harcourt delivery? Reach us immediately.</p>
+      </div>
+    </section>
+
+    <div class="info-grid-2">
+      <!-- Contact Form (PHP api/contact.php + Static Fallback) -->
+      <section class="info-card">
+        <h2 style="font-size:1.25rem;font-weight:800;margin-bottom:6px;">Send Us a Message</h2>
+        <p style="font-size:0.84rem;color:#64748B;margin-bottom:16px;">Messages route to <strong>Skygadgetshub@gmail.com</strong> via our PHP backend, with optional instant WhatsApp forwarding.</p>
+
+        <form id="sky-contact-form" class="form-grid">
+          <div class="form-grid two-col">
+            <div class="form-field">
+              <label for="ct-name">Full Name *</label>
+              <input id="ct-name" name="name" required placeholder="Your full name">
+            </div>
+            <div class="form-field">
+              <label for="ct-phone">WhatsApp / Phone *</label>
+              <input id="ct-phone" name="phone" required placeholder="e.g. 0812 080 6046">
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="ct-email">Email Address *</label>
+            <input id="ct-email" type="email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="form-field">
+            <label for="ct-subject">Enquiry Type</label>
+            <select id="ct-subject" name="subject">
+              <option value="Product Availability & Price">Product Availability &amp; Price</option>
+              <option value="Device Swap / Trade-In">Device Swap / Trade-In Quote</option>
+              <option value="Order Delivery / Tracking">Order Delivery / Waybill Support</option>
+              <option value="Corporate / Bulk Laptop Order">Corporate / Bulk Laptop Order</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="ct-msg">Message *</label>
+            <textarea id="ct-msg" name="message" rows="4" required placeholder="Tell us the exact MacBook, iPhone, iPad, AirPods, or PS5 model you want..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;">Send Message</button>
+        </form>
+        <div id="contact-status" style="margin-top:14px;"></div>
+      </section>
+
+      <!-- Direct Channels -->
+      <section class="info-card" style="display:flex;flex-direction:column;gap:16px;">
+        <h2 style="font-size:1.25rem;font-weight:800;">Direct Channels</h2>
+
+        <div style="padding:14px;border-radius:12px;background:#F0FDF4;border:1px solid #BBF7D0;">
+          <div style="font-size:0.74rem;font-weight:800;color:#15803D;">FASTEST RESPONSE (WHATSAPP &amp; CALLS)</div>
+          <div style="font-size:1.25rem;font-weight:900;color:#0F172A;margin:4px 0;">0812 080 6046</div>
+          <p style="font-size:0.8rem;color:#334155;margin-bottom:10px;">Tap below to request live product videos, daily rates, or same-day Choba/PH delivery.</p>
+          <a href="https://wa.me/2348120806046?text=Hello%20Sky%20Gadgets!%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" class="btn btn-whatsapp" style="width:100%;">
+            💬 Open WhatsApp Chat
+          </a>
+        </div>
+
+        <div style="padding:14px;border-radius:12px;background:#F0F9FF;border:1px solid #BAE6FD;">
+          <div style="font-size:0.74rem;font-weight:800;color:#0369A1;">OFFICIAL EMAIL</div>
+          <a href="mailto:Skygadgetshub@gmail.com" style="font-size:1rem;font-weight:800;color:#0F172A;display:block;margin-top:3px;">Skygadgetshub@gmail.com</a>
+        </div>
+
+        <div style="padding:14px;border-radius:12px;background:#F8FAFC;border:1px solid #E2E8F0;">
+          <div style="font-size:0.74rem;font-weight:800;color:#475569;">STORE LOCATION &amp; HOURS</div>
+          <p style="font-size:0.88rem;font-weight:700;color:#0F172A;margin-top:4px;">📍 Choba, Port Harcourt, Rivers State, Nigeria</p>
+          <p style="font-size:0.82rem;color:#475569;margin-top:4px;">🕒 Monday – Saturday: 8:30 AM – 6:30 PM<br>Sunday: Online &amp; WhatsApp Orders Only</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="sky-footer-mount"></div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    SkyApp.renderChrome('contact');
+    document.getElementById('sky-contact-form')?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const payload = {
+        name: fd.get('name'),
+        phone: fd.get('phone'),
+        email: fd.get('email'),
+        subject: fd.get('subject'),
+        message: fd.get('message')
+      };
+      const res = await SkyAPI.submitContact(payload);
+      const waMsg = `Hello Sky Gadgets!\nName: ${payload.name}\nPhone: ${payload.phone}\nEmail: ${payload.email}\nTopic: ${payload.subject}\n\n${payload.message}`;
+      document.getElementById('contact-status').innerHTML = `
+        <div style="padding:14px;border-radius:12px;background:#DCFCE7;color:#166534;font-size:0.85rem;font-weight:600;">
+          ✓ ${SkyApp.escapeHtml(res.message || 'Thank you! Your message has been received.')}
+          <div style="margin-top:10px;">
+            <a class="btn btn-whatsapp" style="font-size:0.8rem;padding:8px 14px;" href="${SkyAPI.buildWhatsAppUrl(waMsg)}" target="_blank" rel="noopener">
+              Forward Copy to WhatsApp (0812 080 6046)
+            </a>
+          </div>
+        </div>
+      `;
+      SkyApp.showToast('✓ Message sent to Sky Gadgets!');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

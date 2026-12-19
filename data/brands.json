@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Apple",
+    "slug": "apple",
+    "tagline": "MacBooks, iPhones, Apple iPads & AirPods",
+    "accent": "#0284C7",
+    "featured": true
+  },
+  {
+    "name": "HP",
+    "slug": "hp",
+    "tagline": "EliteBook & Spectre Executive Laptops",
+    "accent": "#0369A1",
+    "featured": true
+  },
+  {
+    "name": "Dell",
+    "slug": "dell",
+    "tagline": "XPS & Latitude Pro Ultrabooks",
+    "accent": "#1D4ED8",
+    "featured": true
+  },
+  {
+    "name": "Lenovo",
+    "slug": "lenovo",
+    "tagline": "ThinkPad X1 Carbon Business Series",
+    "accent": "#0F172A",
+    "featured": true
+  },
+  {
+    "name": "Sony",
+    "slug": "sony",
+    "tagline": "PlayStation 5 Slim, PS5 Pro & DualSense",
+    "accent": "#2563EB",
+    "featured": true
+  },
+  {
+    "name": "Samsung",
+    "slug": "samsung",
+    "tagline": "Galaxy S-Series Flagship Smartphones",
+    "accent": "#0EA5E9",
+    "featured": true
+  },
+  {
+    "name": "Anker",
+    "slug": "anker",
+    "tagline": "GaN Fast Chargers & USB-C Hubs",
+    "accent": "#0284C7",
+    "featured": true
+  },
+  {
+    "name": "Tomtoc",
+    "slug": "tomtoc",
+    "tagline": "360° Protective MacBook Sleeves",
+    "accent": "#334155",
+    "featured": false
+  }
+]
