@@ -13,8 +13,7 @@ const SkyAPI = (() => {
     whatsappRaw: '08120806046',
     whatsappIntl: '2348120806046',
     email: 'Skygadgetshub@gmail.com',
-    location: 'Choba, Port Harcourt, Rivers State, Nigeria',
-    hours: 'Mon – Sat: 8:30 AM – 6:30 PM'
+    location: 'Choba, Port Harcourt, Rivers State, Nigeria'
   };
 
   let phpBackendAvailable = null;

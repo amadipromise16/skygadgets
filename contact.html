@@ -17,7 +17,7 @@
     <section class="page-hero-strip">
       <div class="page-hero-card">
         <nav class="breadcrumb">
-          <a href="index.html">🏠 Home</a>
+          <a href="index.html">Home</a>
           <span>›</span>
           <span class="current">Contact Us</span>
         </nav>
@@ -28,7 +28,7 @@
     </section>
 
     <div class="info-grid-2">
-      <!-- Contact Form (PHP api/contact.php + Static Fallback) -->
+      <!-- Contact Form -->
       <section class="info-card">
         <h2 style="font-size:1.25rem;font-weight:800;margin-bottom:6px;">Send Us a Message</h2>
         <p style="font-size:0.84rem;color:#64748B;margin-bottom:16px;">Messages route to <strong>Skygadgetshub@gmail.com</strong> via our PHP backend, with optional instant WhatsApp forwarding.</p>
@@ -59,14 +59,14 @@
           </div>
           <div class="form-field">
             <label for="ct-msg">Message *</label>
-            <textarea id="ct-msg" name="message" rows="4" required placeholder="Tell us the exact MacBook, iPhone, iPad, AirPods, or PS5 model you want..."></textarea>
+            <textarea id="ct-msg" name="message" rows="4" required placeholder="Tell us the exact MacBook, iPhone, Samsung, iPad, AirPods, or PS5 model you want..."></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;">Send Message</button>
         </form>
         <div id="contact-status" style="margin-top:14px;"></div>
       </section>
 
-      <!-- Direct Channels -->
+      <!-- Direct Channels (No Opening Hours / No Emojis) -->
       <section class="info-card" style="display:flex;flex-direction:column;gap:16px;">
         <h2 style="font-size:1.25rem;font-weight:800;">Direct Channels</h2>
 
@@ -75,7 +75,7 @@
           <div style="font-size:1.25rem;font-weight:900;color:#0F172A;margin:4px 0;">0812 080 6046</div>
           <p style="font-size:0.8rem;color:#334155;margin-bottom:10px;">Tap below to request live product videos, daily rates, or same-day Choba/PH delivery.</p>
           <a href="https://wa.me/2348120806046?text=Hello%20Sky%20Gadgets!%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" class="btn btn-whatsapp" style="width:100%;">
-            💬 Open WhatsApp Chat
+            Open WhatsApp Chat
           </a>
         </div>
 
@@ -85,9 +85,9 @@
         </div>
 
         <div style="padding:14px;border-radius:12px;background:#F8FAFC;border:1px solid #E2E8F0;">
-          <div style="font-size:0.74rem;font-weight:800;color:#475569;">STORE LOCATION &amp; HOURS</div>
-          <p style="font-size:0.88rem;font-weight:700;color:#0F172A;margin-top:4px;">📍 Choba, Port Harcourt, Rivers State, Nigeria</p>
-          <p style="font-size:0.82rem;color:#475569;margin-top:4px;">🕒 Monday – Saturday: 8:30 AM – 6:30 PM<br>Sunday: Online &amp; WhatsApp Orders Only</p>
+          <div style="font-size:0.74rem;font-weight:800;color:#475569;">STORE LOCATION</div>
+          <p style="font-size:0.9rem;font-weight:700;color:#0F172A;margin-top:4px;">Choba, Port Harcourt, Rivers State, Nigeria</p>
+          <p style="font-size:0.82rem;color:#475569;margin-top:4px;">Same-day delivery across Port Harcourt and insured nationwide waybill to all states.</p>
         </div>
       </section>
     </div>
@@ -113,7 +113,7 @@
       const waMsg = `Hello Sky Gadgets!\nName: ${payload.name}\nPhone: ${payload.phone}\nEmail: ${payload.email}\nTopic: ${payload.subject}\n\n${payload.message}`;
       document.getElementById('contact-status').innerHTML = `
         <div style="padding:14px;border-radius:12px;background:#DCFCE7;color:#166534;font-size:0.85rem;font-weight:600;">
-          ✓ ${SkyApp.escapeHtml(res.message || 'Thank you! Your message has been received.')}
+          ${SkyApp.escapeHtml(res.message || 'Thank you! Your message has been received.')}
           <div style="margin-top:10px;">
             <a class="btn btn-whatsapp" style="font-size:0.8rem;padding:8px 14px;" href="${SkyAPI.buildWhatsAppUrl(waMsg)}" target="_blank" rel="noopener">
               Forward Copy to WhatsApp (0812 080 6046)
@@ -121,7 +121,7 @@
           </div>
         </div>
       `;
-      SkyApp.showToast('✓ Message sent to Sky Gadgets!');
+      SkyApp.showToast('Message sent to Sky Gadgets!');
       e.target.reset();
     });
   </script>

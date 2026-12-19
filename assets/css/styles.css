@@ -1106,7 +1106,7 @@ button {
 .category-tile-img img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 10px;
 }
 
@@ -1197,7 +1197,8 @@ button {
 .deal-card-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 4px;
 }
 
 .deal-flame-badge {
@@ -1320,7 +1321,8 @@ button {
 .product-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 8px;
   transition: transform 0.4s ease;
 }
 
@@ -1644,21 +1646,19 @@ button {
   background: var(--white);
   border: 1px solid var(--slate-200);
   border-radius: var(--radius-lg);
-  padding: 16px;
+  padding: 18px 16px;
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.trust-icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
-  background: var(--sky-50);
-  color: var(--sky-700);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.trust-bar {
+  width: 34px;
+  height: 4px;
+  border-radius: 99px;
+  background: var(--grad-brand);
+  display: block;
+  margin-bottom: 2px;
 }
 
 .trust-card h3 {
@@ -1836,7 +1836,8 @@ button {
 .pdp-main-stage img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 12px;
   transition: transform 0.35s ease;
 }
 
@@ -1881,7 +1882,7 @@ button {
 .pdp-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 8px;
 }
 

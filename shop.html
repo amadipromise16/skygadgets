@@ -17,30 +17,30 @@
     <section class="page-hero-strip">
       <div class="page-hero-card">
         <nav class="breadcrumb">
-          <a href="index.html">🏠 Home</a>
+          <a href="index.html">Home</a>
           <span>›</span>
           <span class="current" id="shop-breadcrumb-label">All Gadgets</span>
         </nav>
         <h1 class="page-hero-title" id="shop-page-title">Shop All Gadgets</h1>
         <div class="page-hero-accent-line"></div>
-        <p class="page-hero-subtitle" id="shop-page-subtitle">Browse verified UK Used &amp; Brand New MacBooks, iPhones, Apple iPads, AirPods, Windows Ultrabooks &amp; PS5 consoles.</p>
+        <p class="page-hero-subtitle" id="shop-page-subtitle">Browse verified UK Used &amp; Brand New MacBooks, iPhones, Samsung Ultra, Apple iPads, AirPods, Laptops &amp; PS5 consoles.</p>
       </div>
     </section>
 
-    <!-- Category Quick Filter Pills -->
+    <!-- Category Quick Filter Pills (Clean Typography — Zero Emojis) -->
     <div class="shop-filter-pills" id="shop-category-pills">
       <button type="button" class="filter-chip" data-cat="all">All Gadgets</button>
-      <button type="button" class="filter-chip" data-cat="apple">🍎 Apple Store</button>
-      <button type="button" class="filter-chip" data-cat="laptops">💻 Laptops &amp; MacBooks</button>
-      <button type="button" class="filter-chip" data-cat="iphones">📱 iPhones &amp; Phones</button>
-      <button type="button" class="filter-chip" data-cat="ipads">📟 Apple iPads</button>
-      <button type="button" class="filter-chip" data-cat="airpods">🎧 AirPods &amp; Audio</button>
-      <button type="button" class="filter-chip" data-cat="gaming">🎮 PS5 &amp; Gaming</button>
-      <button type="button" class="filter-chip" data-cat="accessories">🔌 Accessories</button>
-      <button type="button" class="filter-chip" data-cat="budget">⚡ Under ₦1,000,000</button>
+      <button type="button" class="filter-chip" data-cat="apple">Apple Store</button>
+      <button type="button" class="filter-chip" data-cat="laptops">Laptops &amp; MacBooks</button>
+      <button type="button" class="filter-chip" data-cat="iphones">iPhones &amp; Phones</button>
+      <button type="button" class="filter-chip" data-cat="ipads">Apple iPads</button>
+      <button type="button" class="filter-chip" data-cat="airpods">AirPods &amp; Audio</button>
+      <button type="button" class="filter-chip" data-cat="gaming">PS5 &amp; Gaming</button>
+      <button type="button" class="filter-chip" data-cat="accessories">Accessories</button>
+      <button type="button" class="filter-chip" data-cat="budget">Under ₦1,000,000</button>
     </div>
 
-    <!-- Filters & Sort Toolbar (Matching Reference Catalog Filter/Sort Bar) -->
+    <!-- Filters & Sort Toolbar -->
     <div class="shop-toolbar">
       <div style="font-size:0.84rem;font-weight:700;color:#475569;">
         Showing <strong id="shop-result-count" style="color:#0F172A;">0</strong> verified gadgets
@@ -50,13 +50,12 @@
         <select class="select-styled" id="filter-brand" aria-label="Filter by brand">
           <option value="all">All Brands</option>
           <option value="Apple">Apple</option>
+          <option value="Samsung">Samsung</option>
           <option value="HP">HP</option>
           <option value="Dell">Dell</option>
           <option value="Lenovo">Lenovo</option>
           <option value="Sony">Sony (PS5)</option>
-          <option value="Samsung">Samsung</option>
           <option value="Anker">Anker</option>
-          <option value="Tomtoc">Tomtoc</option>
         </select>
 
         <select class="select-styled" id="filter-condition" aria-label="Filter by condition">
@@ -100,18 +99,18 @@
       SkyApp.renderChrome(activeKey);
 
       const titles = {
-        all: ['Shop All Gadgets', 'Verified MacBooks, iPhones, Apple iPads, AirPods, Ultrabooks & PS5 consoles from Sky Gadgets.'],
-        apple: ['Apple Store', 'Authentic Apple MacBooks, iPhones, Apple iPads & AirPods — UK Used Grade A & Brand New Sealed.'],
-        laptops: ['Laptops & MacBooks', 'UK Used & Brand New Apple MacBook Air/Pro, HP EliteBook, Dell XPS & Lenovo ThinkPad.'],
-        macbooks: ['Apple MacBooks', 'UK Used 2020 M1, M2, M3 & Brand New M4 Pro MacBooks — multi-angle inspected with warranty.'],
-        'uk-used-laptops': ['UK Used Business Laptops', 'Grade-A direct foreign HP EliteBook, Dell XPS & ThinkPad ultrabooks.'],
-        iphones: ['iPhones & Flagship Phones', 'Clean UK Used & Brand New Sealed iPhones (11 to 17 Pro Max) & Galaxy S24 Ultra.'],
-        ipads: ['Apple iPads', 'Genuine Apple iPad 10th Gen, iPad 11th Gen (A16) & iPad Air 13" M3.'],
-        airpods: ['AirPods & Apple Audio', '100% Genuine Apple AirPods Pro 3, AirPods Pro 2, AirPods 4 ANC & AirPods Max.'],
-        gaming: ['PS5 & Console Gaming', 'Factory-sealed Sony PlayStation 5 Slim, PS5 Pro & DualSense controllers.'],
-        accessories: ['Anker & Apple Accessories', 'Original 20W Apple chargers, Anker 65W GaN chargers, USB-C hubs & protective sleeves.'],
-        deals: ['Flash Deals & Hot Discounts', 'Limited-time price drops across our bestselling laptops, iPhones, AirPods & PS5.'],
-        budget: ['Offers Below ₦1,000,000', 'Top-value MacBooks, iPhones, Apple iPads, AirPods, PS5 Slim & ultrabooks under ₦1M.']
+        all: ['Shop All Gadgets', 'Verified MacBooks, iPhones, Samsung Ultra, Apple iPads, AirPods, Laptops & PS5 consoles from Sky Gadgets.'],
+        apple: ['Apple Store', 'Authentic Apple MacBooks, iPhones (13 to 18 Pro Max), Apple iPads & AirPods — UK Used Grade A & Brand New Sealed.'],
+        laptops: ['Laptops & MacBooks', 'UK Used & Brand New Apple MacBook Air/Pro (2020 to M5), HP EliteBook, Dell XPS & Lenovo ThinkPad.'],
+        macbooks: ['Apple MacBooks', 'UK Used 2020 M1, 2021 M1 Pro, 2022 M2, M3 & Brand New M4/M5 MacBooks with multi-angle verification.'],
+        'uk-used-laptops': ['Business & Executive Laptops', 'HP EliteBook, Dell XPS & Lenovo ThinkPad laptops backed by Sky Gadgets Hub.'],
+        iphones: ['iPhones & Flagship Phones', 'Apple iPhones (13 to 18 Pro Max & Duo) and Samsung Galaxy S21 to S25 Ultra.'],
+        ipads: ['Apple iPads', 'Genuine Apple iPad 10th Gen, iPad 11th Gen, iPad Air 13" M3 & iPad Pro M4.'],
+        airpods: ['AirPods & Apple Audio', '100% Genuine Apple AirPods Pro 3, AirPods 4 ANC, AirPods 3rd Gen & AirPods Max.'],
+        gaming: ['PS5 & Console Gaming', 'Factory-sealed Sony PlayStation 5 Slim, PS5 Pro 2TB & DualSense controllers.'],
+        accessories: ['Anker Hubs & Chargers', 'Original Anker 7-in-1 USB-C Hubs, 65W 3-Port Chargers & 20W Fast Chargers.'],
+        deals: ['Flash Deals & Hot Discounts', 'Limited-time price drops across our bestselling laptops, iPhones, Samsung, AirPods & PS5.'],
+        budget: ['Offers Below ₦1,000,000', 'Top-value MacBooks, iPhones, Samsung Galaxy, Apple iPads, AirPods & laptops under ₦1M.']
       };
 
       const brandSel = document.getElementById('filter-brand');
@@ -131,7 +130,7 @@
           crumbEl.textContent = `Search: ${state.q}`;
           subEl.textContent = 'Showing verified Sky Gadgets matches for your search query.';
         } else if (state.brand !== 'all') {
-          headingEl.textContent = `${state.brand} Official Collection`;
+          headingEl.textContent = `${state.brand} Collection`;
           crumbEl.textContent = state.brand;
           subEl.textContent = `Explore genuine ${state.brand} devices tested and backed by Sky Gadgets Hub.`;
         } else {
@@ -152,7 +151,6 @@
         if (!products.length) {
           grid.innerHTML = `
             <div class="empty-state" style="grid-column:1 / -1;">
-              <div style="font-size:2.2rem;margin-bottom:8px;">🔍</div>
               <h3 style="color:#0F172A;margin-bottom:6px;">No gadgets matched those filters</h3>
               <p style="font-size:0.86rem;margin-bottom:14px;">Reset filters or ask us on WhatsApp (0812 080 6046) if you need a specific spec sourced for you.</p>
               <button type="button" class="btn btn-primary" id="reset-filters-btn">Show All Gadgets</button>

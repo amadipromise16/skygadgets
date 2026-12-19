@@ -1,5 +1,6 @@
 /* ==========================================================================
    SKY GADGETS HUB — Shared Storefront UI, Cart, Wishlist, Checkout & Modals
+   Clean Minimalist UI (No Top Promo/Utility Bars, Zero Emojis)
    ========================================================================== */
 
 const SkyApp = (() => {
@@ -10,6 +11,7 @@ const SkyApp = (() => {
     heart: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
     heartFill: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
     cart: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>`,
+    cartSm: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>`,
     menu: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>`,
     close: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>`,
     eye: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>`,
@@ -50,7 +52,7 @@ const SkyApp = (() => {
   }
 
   /* ========================================================================
-     SHARED HEADER, RIGHT-SIDE COMPACT DROPDOWN MENU, FOOTER & FLOATING WA
+     SHARED HEADER (STARTS DIRECTLY AT TOP!), COMPACT RIGHT MENU & FOOTER
      ======================================================================== */
   function renderChrome(activePage = 'home') {
     const headerHost = document.getElementById('sky-header-mount');
@@ -59,46 +61,7 @@ const SkyApp = (() => {
 
     if (headerHost) {
       headerHost.innerHTML = `
-        <!-- Top Sky-Cobalt Promo Strip -->
-        <div class="top-promo-bar">
-          <div class="container top-promo-inner">
-            <div class="promo-tagline">
-              <span class="promo-badge-chip">SKY DEALS</span>
-              <span>GENUINE LAPTOPS, IPHONES &amp; PS5 • PORT HARCOURT &amp; NATIONWIDE</span>
-            </div>
-            <a class="call-to-order-pill" href="tel:${cfg.whatsappRaw}" aria-label="Call Sky Gadgets to order">
-              <span>Call / WhatsApp</span>
-              <strong>${cfg.whatsappDisplay}</strong>
-            </a>
-          </div>
-        </div>
-
-        <!-- Dark Utility Bar -->
-        <div class="utility-bar">
-          <div class="container utility-inner">
-            <div class="utility-links">
-              <a href="about.html">📍 Choba, Port Harcourt</a>
-              <span class="utility-sep">|</span>
-              <a href="track-order.html">📦 Track Order</a>
-              <span class="utility-sep" style="display:none" id="util-sep-email">|</span>
-              <a href="mailto:${cfg.email}" style="display:none" id="util-email-link">✉️ ${cfg.email}</a>
-            </div>
-            <div class="help-dropdown-wrap">
-              <button type="button" class="help-trigger" id="help-dropdown-btn" aria-expanded="false">
-                Need Help? ▾
-              </button>
-              <div class="help-menu" id="help-dropdown-menu" role="menu">
-                <a href="help.html">💬 Help Center &amp; FAQ</a>
-                <a href="track-order.html">🚚 Track Your Order</a>
-                <a href="help.html#returns">🛡️ Warranty &amp; Returns</a>
-                <a href="${SkyAPI.buildWhatsAppUrl('Hello Sky Gadgets! I need help with an order or product enquiry.')}" target="_blank" rel="noopener">📱 Chat on WhatsApp</a>
-                <a href="contact.html">✉️ Contact Sky Gadgets</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Sticky Main Header: Logo LEFT, Actions + Hamburger Menu FAR RIGHT -->
+        <!-- Sticky Main Header: Starts Immediately at Top — Logo Left, Actions + Hamburger Right -->
         <header class="site-header">
           <div class="container header-inner">
             <a href="index.html" class="brand-logo" aria-label="Sky Gadgets Home">
@@ -108,7 +71,7 @@ const SkyApp = (() => {
             <!-- Desktop Live Search -->
             <div class="header-search-desktop">
               <form class="search-box" id="desktop-search-form" autocomplete="off">
-                <input type="search" id="desktop-search-input" placeholder="Search MacBooks, iPhones, AirPods, iPads, PS5..." aria-label="Search products">
+                <input type="search" id="desktop-search-input" placeholder="Search MacBooks, iPhones, Samsung, AirPods, iPads, PS5..." aria-label="Search products">
                 <button type="submit" class="search-submit-btn">Search</button>
               </form>
               <div class="search-suggestions" id="desktop-search-suggestions"></div>
@@ -130,7 +93,7 @@ const SkyApp = (() => {
                 <span class="badge-count empty" id="cart-badge">0</span>
               </button>
 
-              <!-- FAR-RIGHT HAMBURGER WITH COMPACT FLOATING DROPDOWN (Never Full-Screen!) -->
+              <!-- FAR-RIGHT HAMBURGER WITH COMPACT FLOATING DROPDOWN -->
               <div class="nav-menu-wrap">
                 <button type="button" class="hamburger-btn" id="compact-nav-toggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="compact-nav-dropdown">
                   <span id="hamburger-icon-slot">${ICONS.menu}</span>
@@ -139,23 +102,23 @@ const SkyApp = (() => {
                 <nav class="compact-nav-dropdown" id="compact-nav-dropdown" aria-label="Sky Gadgets Pages">
                   <div class="nav-drop-group-label">Shop Sky Gadgets</div>
                   <ul class="nav-drop-list">
-                    <li><a class="nav-drop-link ${activePage === 'home' ? 'active' : ''}" href="index.html"><span class="nav-left"><span class="nav-icon">🏠</span> Home</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'apple' ? 'active' : ''}" href="shop.html?category=apple"><span class="nav-left"><span class="nav-icon">🍎</span> Apple Store</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'laptops' ? 'active' : ''}" href="shop.html?category=laptops"><span class="nav-left"><span class="nav-icon">💻</span> Laptops &amp; MacBooks</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'iphones' ? 'active' : ''}" href="shop.html?category=iphones"><span class="nav-left"><span class="nav-icon">📱</span> iPhones &amp; Phones</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'ipads' ? 'active' : ''}" href="shop.html?category=ipads"><span class="nav-left"><span class="nav-icon">📟</span> Apple iPads</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'airpods' ? 'active' : ''}" href="shop.html?category=airpods"><span class="nav-left"><span class="nav-icon">🎧</span> AirPods &amp; Audio</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'gaming' ? 'active' : ''}" href="shop.html?category=gaming"><span class="nav-left"><span class="nav-icon">🎮</span> PS5 &amp; Gaming</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'brands' ? 'active' : ''}" href="brands.html"><span class="nav-left"><span class="nav-icon">🏷️</span> All Brands</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'home' ? 'active' : ''}" href="index.html"><span>Home</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'apple' ? 'active' : ''}" href="shop.html?category=apple"><span>Apple Store</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'laptops' ? 'active' : ''}" href="shop.html?category=laptops"><span>Laptops &amp; MacBooks</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'iphones' ? 'active' : ''}" href="shop.html?category=iphones"><span>iPhones &amp; Phones</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'ipads' ? 'active' : ''}" href="shop.html?category=ipads"><span>Apple iPads</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'airpods' ? 'active' : ''}" href="shop.html?category=airpods"><span>AirPods &amp; Audio</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'gaming' ? 'active' : ''}" href="shop.html?category=gaming"><span>PS5 &amp; Gaming</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'brands' ? 'active' : ''}" href="brands.html"><span>All Brands</span>${ICONS.chevronRight}</a></li>
                   </ul>
 
                   <div class="nav-drop-divider"></div>
                   <div class="nav-drop-group-label">Customer Care &amp; Info</div>
                   <ul class="nav-drop-list">
-                    <li><a class="nav-drop-link ${activePage === 'track' ? 'active' : ''}" href="track-order.html"><span class="nav-left"><span class="nav-icon">📦</span> Track Your Order</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'about' ? 'active' : ''}" href="about.html"><span class="nav-left"><span class="nav-icon">✨</span> About Sky Gadgets</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'help' ? 'active' : ''}" href="help.html"><span class="nav-left"><span class="nav-icon">❓</span> Help Center &amp; FAQ</span>${ICONS.chevronRight}</a></li>
-                    <li><a class="nav-drop-link ${activePage === 'contact' ? 'active' : ''}" href="contact.html"><span class="nav-left"><span class="nav-icon">📞</span> Contact Us</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'track' ? 'active' : ''}" href="track-order.html"><span>Track Your Order</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'about' ? 'active' : ''}" href="about.html"><span>About Sky Gadgets</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'help' ? 'active' : ''}" href="help.html"><span>Help Center &amp; FAQ</span>${ICONS.chevronRight}</a></li>
+                    <li><a class="nav-drop-link ${activePage === 'contact' ? 'active' : ''}" href="contact.html"><span>Contact Us</span>${ICONS.chevronRight}</a></li>
                   </ul>
 
                   <a class="nav-drop-wa-cta" href="${SkyAPI.buildWhatsAppUrl('Hello Sky Gadgets! I am browsing your website and want to make an order.')}" target="_blank" rel="noopener">
@@ -169,7 +132,7 @@ const SkyApp = (() => {
           <!-- Mobile Expandable Search Strip -->
           <div class="mobile-search-bar" id="mobile-search-bar">
             <form class="search-box" id="mobile-search-form" autocomplete="off">
-              <input type="search" id="mobile-search-input" placeholder="Search MacBooks, iPhones, AirPods, PS5..." aria-label="Search products">
+              <input type="search" id="mobile-search-input" placeholder="Search MacBooks, iPhones, Samsung, AirPods, PS5..." aria-label="Search products">
               <button type="submit" class="search-submit-btn">Go</button>
             </form>
             <div class="search-suggestions" id="mobile-search-suggestions" style="left:14px;right:14px;"></div>
@@ -182,25 +145,17 @@ const SkyApp = (() => {
                 <a href="index.html" class="${activePage === 'home' ? 'active' : ''}">Home</a>
                 <a href="shop.html?category=apple" class="${activePage === 'apple' ? 'active' : ''}">Apple Store</a>
                 <a href="shop.html?category=laptops" class="${activePage === 'laptops' ? 'active' : ''}">Laptops &amp; MacBooks</a>
-                <a href="shop.html?category=iphones" class="${activePage === 'iphones' ? 'active' : ''}">iPhones</a>
+                <a href="shop.html?category=iphones" class="${activePage === 'iphones' ? 'active' : ''}">iPhones &amp; Phones</a>
                 <a href="shop.html?category=ipads" class="${activePage === 'ipads' ? 'active' : ''}">Apple iPads</a>
                 <a href="shop.html?category=airpods" class="${activePage === 'airpods' ? 'active' : ''}">AirPods &amp; Audio</a>
                 <a href="shop.html?category=gaming" class="${activePage === 'gaming' ? 'active' : ''}">PS5 &amp; Gaming</a>
                 <a href="brands.html" class="${activePage === 'brands' ? 'active' : ''}">All Brands</a>
               </div>
-              <a href="shop.html?category=budget" class="cat-ribbon-promo">⚡ Offers Below ₦1,000,000</a>
+              <a href="shop.html?category=budget" class="cat-ribbon-promo">Offers Below ₦1,000,000</a>
             </div>
           </div>
         </header>
       `;
-
-      // Show email in utility bar on wider screens
-      if (window.innerWidth >= 768) {
-        const sep = document.getElementById('util-sep-email');
-        const link = document.getElementById('util-email-link');
-        if (sep) sep.style.display = 'inline';
-        if (link) link.style.display = 'inline-flex';
-      }
     }
 
     if (footerHost) {
@@ -213,12 +168,11 @@ const SkyApp = (() => {
                   <img src="assets/images/logo-skygadgets-nav.png" alt="Sky Gadgets">
                 </a>
                 <p style="font-size:0.84rem;color:#94A3B8;margin-bottom:14px;line-height:1.6;">
-                  Sky Gadgets Hub is your trusted Port Harcourt (Choba) and nationwide destination for verified UK Used &amp; Brand New MacBooks, iPhones, Apple iPads, AirPods, HP/Dell ultrabooks, and PlayStation 5 consoles.
+                  Sky Gadgets Hub is your trusted Port Harcourt (Choba) and nationwide destination for verified UK Used &amp; Brand New MacBooks, iPhones, Samsung Galaxy Ultra, Apple iPads, AirPods, HP/Dell/Lenovo laptops, and PlayStation 5 consoles.
                 </p>
-                <div class="footer-contact-item">📍 <span>${cfg.location}</span></div>
-                <div class="footer-contact-item">📞 <a href="tel:${cfg.whatsappRaw}">${cfg.whatsappDisplay} (Calls &amp; WhatsApp)</a></div>
-                <div class="footer-contact-item">✉️ <a href="mailto:${cfg.email}">${cfg.email}</a></div>
-                <div class="footer-contact-item">🕒 <span>${cfg.hours}</span></div>
+                <div class="footer-contact-item"><strong>Location:</strong> <span>${cfg.location}</span></div>
+                <div class="footer-contact-item"><strong>Phone / WhatsApp:</strong> <a href="tel:${cfg.whatsappRaw}">${cfg.whatsappDisplay}</a></div>
+                <div class="footer-contact-item"><strong>Email:</strong> <a href="mailto:${cfg.email}">${cfg.email}</a></div>
               </div>
 
               <div class="footer-col">
@@ -251,16 +205,16 @@ const SkyApp = (() => {
                   <li><a href="shop.html?category=ipads">Apple iPads</a></li>
                   <li><a href="shop.html?category=airpods">AirPods &amp; Audio</a></li>
                   <li><a href="shop.html?category=gaming">PS5 &amp; Console Gaming</a></li>
-                  <li><a href="shop.html?category=accessories">Anker &amp; Apple Accessories</a></li>
+                  <li><a href="shop.html?category=accessories">Anker Accessories</a></li>
                 </ul>
               </div>
             </div>
 
             <div class="footer-bottom">
-              <div>&copy; ${new Date().getFullYear()} Sky Gadgets Hub. All rights reserved. Powered by Sky Gadgets PHP &amp; Web Engine.</div>
+              <div>&copy; ${new Date().getFullYear()} Sky Gadgets Hub. All rights reserved. Port Harcourt, Nigeria.</div>
               <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">
-                <span>🔒 100% Genuine Hardware</span>
-                <span>🚚 Port Harcourt &amp; Nationwide</span>
+                <span>100% Genuine Hardware</span>
+                <span>Port Harcourt &amp; Nationwide Delivery</span>
               </div>
             </div>
           </div>
@@ -295,7 +249,7 @@ const SkyApp = (() => {
       <!-- Shopping Cart Drawer -->
       <aside class="side-drawer" id="sky-cart-drawer" aria-label="Shopping Cart">
         <div class="drawer-header">
-          <h3>🛒 Your Cart (<span id="drawer-cart-count">0</span>)</h3>
+          <h3>Your Cart (<span id="drawer-cart-count">0</span>)</h3>
           <button type="button" class="icon-btn" id="close-cart-btn" aria-label="Close Cart">${ICONS.close}</button>
         </div>
         <div class="drawer-body" id="cart-drawer-items"></div>
@@ -305,7 +259,7 @@ const SkyApp = (() => {
       <!-- Wishlist Drawer -->
       <aside class="side-drawer" id="sky-wishlist-drawer" aria-label="Saved Gadgets">
         <div class="drawer-header">
-          <h3>❤️ Saved Gadgets (<span id="drawer-wishlist-count">0</span>)</h3>
+          <h3>Saved Gadgets (<span id="drawer-wishlist-count">0</span>)</h3>
           <button type="button" class="icon-btn" id="close-wishlist-btn" aria-label="Close Wishlist">${ICONS.close}</button>
         </div>
         <div class="drawer-body" id="wishlist-drawer-items"></div>
@@ -334,7 +288,6 @@ const SkyApp = (() => {
   }
 
   function bindChromeEvents() {
-    // Compact Right-Side Dropdown Navigation
     const navToggle = document.getElementById('compact-nav-toggle');
     const navDrop = document.getElementById('compact-nav-dropdown');
     const iconSlot = document.getElementById('hamburger-icon-slot');
@@ -353,25 +306,9 @@ const SkyApp = (() => {
       });
     }
 
-    // Need Help utility dropdown
-    const helpBtn = document.getElementById('help-dropdown-btn');
-    const helpMenu = document.getElementById('help-dropdown-menu');
-    if (helpBtn && helpMenu) {
-      helpBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const isOpen = !helpMenu.classList.contains('open');
-        helpMenu.classList.toggle('open', isOpen);
-        helpBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      });
-    }
-
-    // Close compact menus on outside click or Escape
     document.addEventListener('click', (e) => {
       if (navDrop && navDrop.classList.contains('open') && !navDrop.contains(e.target) && e.target !== navToggle) {
         setNavOpen(false);
-      }
-      if (helpMenu && helpMenu.classList.contains('open') && !helpMenu.contains(e.target) && e.target !== helpBtn) {
-        helpMenu.classList.remove('open');
       }
       document.querySelectorAll('.search-suggestions.open').forEach(el => {
         if (!el.parentElement.contains(e.target)) el.classList.remove('open');
@@ -386,7 +323,6 @@ const SkyApp = (() => {
       }
     });
 
-    // Mobile Search Bar Toggle
     const mobSearchBtn = document.getElementById('mobile-search-toggle');
     const mobSearchBar = document.getElementById('mobile-search-bar');
     if (mobSearchBtn && mobSearchBar) {
@@ -398,18 +334,15 @@ const SkyApp = (() => {
       });
     }
 
-    // Bind Live Search (Desktop + Mobile)
     bindSearch('desktop-search-form', 'desktop-search-input', 'desktop-search-suggestions');
     bindSearch('mobile-search-form', 'mobile-search-input', 'mobile-search-suggestions');
 
-    // Cart & Wishlist Drawer Buttons
     document.getElementById('open-cart-btn')?.addEventListener('click', openCartDrawer);
     document.getElementById('close-cart-btn')?.addEventListener('click', closeAllDrawers);
     document.getElementById('open-wishlist-btn')?.addEventListener('click', openWishlistDrawer);
     document.getElementById('close-wishlist-btn')?.addEventListener('click', closeAllDrawers);
     document.getElementById('sky-drawer-backdrop')?.addEventListener('click', closeAllDrawers);
 
-    // Modals outside click
     ['sky-quickview-modal', 'sky-checkout-modal', 'sky-lightbox-modal'].forEach(id => {
       const m = document.getElementById(id);
       if (m) {
@@ -451,7 +384,7 @@ const SkyApp = (() => {
       ).slice(0, 6);
 
       if (!matches.length) {
-        sugg.innerHTML = `<div style="padding:14px;font-size:0.84rem;color:#64748B;">No gadgets matched "<strong>${escapeHtml(q)}</strong>". Try MacBook, iPhone, AirPods, iPad, or PS5.</div>`;
+        sugg.innerHTML = `<div style="padding:14px;font-size:0.84rem;color:#64748B;">No gadgets matched "<strong>${escapeHtml(q)}</strong>". Try MacBook, iPhone, Samsung, AirPods, iPad, or PS5.</div>`;
       } else {
         sugg.innerHTML = matches.map(p => `
           <a class="suggestion-item" href="product.html?id=${encodeURIComponent(p.id)}">
@@ -472,7 +405,7 @@ const SkyApp = (() => {
   }
 
   /* ========================================================================
-     PRODUCT CARD TEMPLATE (Exact Reference Layout with Sky Cobalt Theme!)
+     PRODUCT CARD TEMPLATE
      ======================================================================== */
   function renderProductCard(p) {
     const isWished = state.wishlist.includes(p.id);
@@ -483,7 +416,7 @@ const SkyApp = (() => {
       <article class="product-card" data-product-id="${p.id}">
         <div class="product-media">
           ${p.badge ? `<span class="card-badge-top-left">${escapeHtml(p.badge)}</span>` : ''}
-          ${p.discount ? `<span class="card-badge-discount">-${p.discount}%</span>` : ''}
+          ${p.discount > 0 ? `<span class="card-badge-discount">-${p.discount}%</span>` : ''}
           <button type="button" class="card-wishlist-btn ${isWished ? 'active' : ''}" data-action="wishlist" data-id="${p.id}" aria-label="Save ${escapeHtml(p.shortTitle)}">
             ${isWished ? ICONS.heartFill : ICONS.heart}
           </button>
@@ -514,14 +447,13 @@ const SkyApp = (() => {
             ${p.oldPrice && p.oldPrice > p.price ? `<div class="price-old">${SkyAPI.formatNaira(p.oldPrice)}</div>` : ''}
           </div>
           <button type="button" class="card-add-btn" data-action="add-cart" data-id="${p.id}">
-            🛒 Add to Cart
+            ${ICONS.cartSm} Add to Cart
           </button>
         </div>
       </article>
     `;
   }
 
-  // Delegated clicks for all rendered product cards
   document.addEventListener('click', async (e) => {
     const btn = e.target.closest('[data-action]');
     if (!btn) return;
@@ -567,7 +499,7 @@ const SkyApp = (() => {
       });
     }
     persistState();
-    showToast(`✓ Added "${product.shortTitle}" to cart`);
+    showToast(`Added "${product.shortTitle}" to cart`);
     if (opts.openDrawer) openCartDrawer();
   }
 
@@ -586,7 +518,7 @@ const SkyApp = (() => {
     renderCartDrawer();
   }
 
-  function toggleWishlist(productId, btnEl) {
+  function toggleWishlist(productId) {
     const idx = state.wishlist.indexOf(productId);
     let added = false;
     if (idx === -1) {
@@ -601,7 +533,7 @@ const SkyApp = (() => {
       el.classList.toggle('active', added);
       el.innerHTML = added ? ICONS.heartFill : ICONS.heart;
     });
-    showToast(added ? '❤️ Saved to Wishlist' : 'Removed from Wishlist');
+    showToast(added ? 'Saved to Wishlist' : 'Removed from Wishlist');
   }
 
   function updateHeaderBadges() {
@@ -638,9 +570,8 @@ const SkyApp = (() => {
     if (!state.cart.length) {
       body.innerHTML = `
         <div class="empty-state" style="margin-top:24px;">
-          <div style="font-size:2.2rem;margin-bottom:8px;">🛒</div>
           <p style="font-weight:700;color:#0F172A;margin-bottom:4px;">Your Sky Gadgets cart is empty</p>
-          <p style="font-size:0.82rem;margin-bottom:14px;">Explore clean MacBooks, iPhones, AirPods, Apple iPads &amp; PS5 consoles.</p>
+          <p style="font-size:0.82rem;margin-bottom:14px;">Explore clean MacBooks, iPhones, Samsung Ultra, AirPods, Apple iPads &amp; PS5 consoles.</p>
           <a href="shop.html" class="btn btn-primary" style="font-size:0.82rem;padding:9px 16px;">Start Shopping</a>
         </div>
       `;
@@ -679,7 +610,7 @@ const SkyApp = (() => {
         <span style="font-size:0.86rem;font-weight:700;color:#475569;">Subtotal</span>
         <strong style="font-size:1.18rem;color:#0F172A;">${SkyAPI.formatNaira(subtotal)}</strong>
       </div>
-      <div style="font-size:0.74rem;color:#15803D;font-weight:600;">✓ Same-day delivery available in Port Harcourt (Choba &amp; Environs)</div>
+      <div style="font-size:0.74rem;color:#15803D;font-weight:600;">Same-day delivery available in Port Harcourt (Choba &amp; Environs)</div>
       <button type="button" class="btn btn-primary" style="width:100%;" onclick="SkyApp.openCheckoutModal()">
         Proceed to Checkout
       </button>
@@ -701,9 +632,8 @@ const SkyApp = (() => {
     if (!saved.length) {
       body.innerHTML = `
         <div class="empty-state" style="margin-top:24px;">
-          <div style="font-size:2rem;margin-bottom:8px;">💙</div>
-          <p style="font-weight:700;color:#0F172A;">No saved gadgets yet</p>
-          <p style="font-size:0.82rem;">Tap the heart icon on any MacBook, iPhone, iPad, AirPods or PS5 to save it here.</p>
+          <p style="font-weight:700;color:#0F172A;margin-bottom:4px;">No saved gadgets yet</p>
+          <p style="font-size:0.82rem;">Tap the heart icon on any MacBook, iPhone, Samsung, iPad, AirPods or PS5 to save it here.</p>
         </div>
       `;
     } else {
@@ -750,12 +680,12 @@ const SkyApp = (() => {
       <button type="button" class="modal-close-btn" onclick="document.getElementById('sky-quickview-modal').classList.remove('open')">✕</button>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;align-items:center;">
         <div>
-          <img id="qv-main-img" src="${product.images[0].src}" alt="${escapeHtml(product.shortTitle)}" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;border:1px solid #E2E8F0;">
+          <img id="qv-main-img" src="${product.images[0].src}" alt="${escapeHtml(product.shortTitle)}" style="width:100%;aspect-ratio:1/1;object-fit:contain;border-radius:14px;border:1px solid #E2E8F0;background:#fff;">
           ${product.images.length > 1 ? `
             <div style="display:flex;gap:8px;margin-top:8px;">
               ${product.images.map((img, i) => `
-                <button type="button" onclick="document.getElementById('qv-main-img').src='${img.src}'" style="width:52px;height:52px;border-radius:8px;overflow:hidden;border:2px solid ${i===0?'#0284C7':'#E2E8F0'};">
-                  <img src="${img.src}" alt="${escapeHtml(img.label)}" style="width:100%;height:100%;object-fit:cover;">
+                <button type="button" onclick="document.getElementById('qv-main-img').src='${img.src}'" style="width:52px;height:52px;border-radius:8px;overflow:hidden;border:2px solid ${i===0?'#0284C7':'#E2E8F0'};background:#fff;">
+                  <img src="${img.src}" alt="${escapeHtml(img.label)}" style="width:100%;height:100%;object-fit:contain;">
                 </button>
               `).join('')}
             </div>
@@ -770,7 +700,7 @@ const SkyApp = (() => {
             ${(product.keyFeatures || []).slice(0, 3).map(f => `<li>${escapeHtml(f)}</li>`).join('')}
           </ul>
           <div style="display:flex;flex-direction:column;gap:8px;">
-            <button type="button" class="btn btn-primary" onclick="SkyApp.addFromQuickView('${product.id}')">🛒 Add to Cart</button>
+            <button type="button" class="btn btn-primary" onclick="SkyApp.addFromQuickView('${product.id}')">${ICONS.cartSm} Add to Cart</button>
             <a class="btn btn-whatsapp" href="${SkyAPI.buildWhatsAppUrl(waText)}" target="_blank" rel="noopener">${WA_SVG} Order via WhatsApp</a>
             <a class="btn btn-outline-sky" href="product.html?id=${encodeURIComponent(product.id)}">View Full Details &amp; Angles →</a>
           </div>
@@ -789,7 +719,7 @@ const SkyApp = (() => {
   }
 
   /* ========================================================================
-     EXPRESS CHECKOUT MODAL (PHP /api/orders.php + GitHub Pages Fallback!)
+     EXPRESS CHECKOUT MODAL
      ======================================================================== */
   function openCheckoutModal(directItems = null) {
     closeAllDrawers();
@@ -898,8 +828,8 @@ const SkyApp = (() => {
       content.innerHTML = `
         <button type="button" class="modal-close-btn" onclick="document.getElementById('sky-checkout-modal').classList.remove('open')">✕</button>
         <div style="text-align:center;padding:10px 4px;">
-          <div style="width:62px;height:62px;border-radius:50%;background:#DCFCE7;color:#16A34A;display:flex;align-items:center;justify-content:center;font-size:1.8rem;margin:0 auto 12px;">✓</div>
-          <h2 style="font-size:1.35rem;font-weight:800;color:#0B132B;">Order Placed Successfully!</h2>
+          <div style="width:56px;height:56px;border-radius:50%;background:#DCFCE7;color:#16A34A;display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:800;margin:0 auto 12px;">✓</div>
+          <h2 style="font-size:1.35rem;font-weight:800;color:#0B132B;">Order Placed Successfully</h2>
           <p style="font-size:0.86rem;color:#475569;margin-top:6px;">Save your Tracking ID below and tap WhatsApp for instant dispatch confirmation.</p>
           <div style="background:#F0F9FF;border:1.5px dashed #0284C7;border-radius:12px;padding:14px;margin:16px 0;">
             <div style="font-size:0.72rem;font-weight:800;color:#0369A1;letter-spacing:0.06em;">YOUR SKY GADGETS TRACKING ID</div>
@@ -910,7 +840,7 @@ const SkyApp = (() => {
               ${WA_SVG} Send Order Receipt on WhatsApp
             </a>
             <a class="btn btn-outline-sky" style="width:100%;" href="track-order.html?id=${encodeURIComponent(order.orderId)}">
-              📦 Track Order Status
+              Track Order Status
             </a>
           </div>
         </div>
@@ -938,6 +868,7 @@ const SkyApp = (() => {
 
   return {
     WA_SVG,
+    ICONS,
     renderChrome,
     renderProductCard,
     addToCart,

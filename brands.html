@@ -17,18 +17,18 @@
     <section class="page-hero-strip">
       <div class="page-hero-card">
         <nav class="breadcrumb">
-          <a href="index.html">🏠 Home</a>
+          <a href="index.html">Home</a>
           <span>›</span>
           <span class="current">All Brands</span>
         </nav>
-        <h1 class="page-hero-title">🏷️ All Brands</h1>
+        <h1 class="page-hero-title">All Brands</h1>
         <div class="page-hero-accent-line"></div>
         <p class="page-hero-subtitle">We stock only verified world-class laptop, smartphone, iPad, audio, and gaming brands.</p>
       </div>
     </section>
 
     <div class="search-box" style="max-width:460px;background:#fff;margin-bottom:18px;">
-      <input type="search" id="brand-filter-input" placeholder="Search brands (e.g. Apple, HP, Sony, Dell)...">
+      <input type="search" id="brand-filter-input" placeholder="Search brands (e.g. Apple, Samsung, HP, Sony, Dell)...">
     </div>
 
     <section class="brands-directory-grid" id="brands-directory-grid"></section>
@@ -55,7 +55,7 @@
               <h2 style="font-size:1.1rem;font-weight:800;color:#0B132B;">${SkyApp.escapeHtml(b.name)}</h2>
               <p style="font-size:0.78rem;color:#64748B;margin-top:3px;">${SkyApp.escapeHtml(b.tagline)}</p>
             </div>
-            <span class="pill-brand">📦 ${b.count} ${b.count === 1 ? 'product' : 'products'}</span>
+            <span class="pill-brand">${b.count} ${b.count === 1 ? 'product' : 'products'}</span>
           </a>
         `).join('');
       }

@@ -7,9 +7,16 @@
     "featured": true
   },
   {
+    "name": "Samsung",
+    "slug": "samsung",
+    "tagline": "Galaxy S21 to S25 Ultra Flagship Phones",
+    "accent": "#0EA5E9",
+    "featured": true
+  },
+  {
     "name": "HP",
     "slug": "hp",
-    "tagline": "EliteBook & Spectre Executive Laptops",
+    "tagline": "EliteBook Executive Business Laptops",
     "accent": "#0369A1",
     "featured": true
   },
@@ -23,7 +30,7 @@
   {
     "name": "Lenovo",
     "slug": "lenovo",
-    "tagline": "ThinkPad X1 Carbon Business Series",
+    "tagline": "ThinkPad Business & Productivity Series",
     "accent": "#0F172A",
     "featured": true
   },
@@ -35,24 +42,10 @@
     "featured": true
   },
   {
-    "name": "Samsung",
-    "slug": "samsung",
-    "tagline": "Galaxy S-Series Flagship Smartphones",
-    "accent": "#0EA5E9",
-    "featured": true
-  },
-  {
     "name": "Anker",
     "slug": "anker",
     "tagline": "GaN Fast Chargers & USB-C Hubs",
     "accent": "#0284C7",
     "featured": true
-  },
-  {
-    "name": "Tomtoc",
-    "slug": "tomtoc",
-    "tagline": "360° Protective MacBook Sleeves",
-    "accent": "#334155",
-    "featured": false
   }
 ]

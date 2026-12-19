@@ -1,1722 +1,4281 @@
 [
   {
-    "id": "macbook-air-2020-m1",
-    "sku": "SKY-MBA20-M1",
-    "title": "UK Used Apple MacBook Air 2020 13.3\" M1 Chip (8GB/16GB RAM, 256GB – 1TB SSD)",
-    "shortTitle": "UK Used MacBook Air 2020 M1 (13.3\" Retina)",
+    "id": "apple-iphone-18-pro-max",
+    "sku": "SKY-APPLEIPHON",
+    "title": "iPhone 18 Pro max - 6.9-inch - Physical Sim + Esim - 12GB of RAM - I0S 27- 5391mah",
+    "shortTitle": "iPhone 18 Pro max - 6.9-inch - Physical Sim + Esim - 12GB of...",
     "brand": "Apple",
-    "category": "laptops",
-    "categoryLabel": "LAPTOPS & MACBOOKS",
-    "subcategory": "macbooks",
-    "condition": "UK Used – Grade A",
-    "price": 799999,
-    "oldPrice": 890000,
-    "discount": 10,
-    "rating": 4.9,
-    "reviewsCount": 42,
-    "badge": "DEALS OF THE MONTH",
-    "isFlashDeal": true,
-    "isBudgetPick": true,
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 2412800,
+    "oldPrice": 2496000,
+    "discount": 3,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
     "isTopRated": true,
     "inStock": true,
-    "stockCount": 9,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/macbook-front.jpg", "label": "Front Open View" },
-      { "src": "assets/images/macbook-angle.jpg", "label": "Side Profile & Ports" },
-      { "src": "assets/images/macbook-keyboard.jpg", "label": "Keyboard & Trackpad" },
-      { "src": "assets/images/macbook-closed.svg", "label": "Closed Lid View" }
+      {
+        "src": "assets/images/catalog/apple-iphone-18-pro-max-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-18-pro-max-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-18-pro-max-2.jpg",
+        "label": "Side & Detail View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "8GB RAM / 256GB SSD", "priceDelta": 0 },
-        { "label": "8GB RAM / 512GB SSD", "priceDelta": 95000 },
-        { "label": "16GB RAM / 512GB SSD", "priceDelta": 175000 },
-        { "label": "16GB RAM / 1TB SSD", "priceDelta": 245000 }
+        {
+          "label": "12GB 256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "12GB 512GB",
+          "priceDelta": 249600
+        },
+        {
+          "label": "12GB 1TB",
+          "priceDelta": 998400
+        },
+        {
+          "label": "12GB 2TB",
+          "priceDelta": 1882400
+        }
       ],
       "colors": [
-        { "name": "Space Gray", "hex": "#4B5563" },
-        { "name": "Silver", "hex": "#CBD5E1" },
-        { "name": "Gold", "hex": "#D4A373" }
-      ],
-      "conditions": [
-        { "label": "UK Used – Clean Grade A", "priceDelta": 0 },
-        { "label": "Open Box (Mint)", "priceDelta": 120000 }
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Glacier",
+          "hex": "#475569"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "#475569"
+        }
       ]
     },
     "keyFeatures": [
-      "Apple M1 8-Core CPU & 7-Core GPU for effortless coding, editing & multitasking",
-      "13.3-inch Retina Display with True Tone & P3 Wide Color",
-      "Silent fanless aluminum unibody design — zero noise under load",
-      "Up to 18 hours battery life (90%+ verified battery health by Sky Gadgets)",
-      "Touch ID fingerprint sensor & Backlit Magic Keyboard",
-      "Includes Original USB-C Charger + 3 Months Sky Gadgets Hardware Warranty"
+      "Display: 6.9-inch Super Retina XDR OLED display",
+      "RAM: 12GB",
+      "Storage Options: 256GB / 512GB / 1TB / 2TB",
+      "Processor: Apple A20 Pro chip",
+      "Operating System: iOS 27",
+      "Battery Capacity: 5391mAh"
     ],
-    "description": "Experience blazing-fast Apple Silicon performance at an unbeatable budget price with this Grade-A UK Used Apple MacBook Air 2020 (M1). Every unit stocked at Sky Gadgets (Port Harcourt, Choba) passes our strict 24-point hardware, display, keyboard, and battery health diagnostic before sale. Whether you are a Uniport student, software developer, designer, or remote professional, the M1 MacBook Air delivers desktop-class speed, razor-sharp Retina visuals, and all-day battery life in an ultra-portable aluminum shell.",
+    "description": "Key Features: iPhone 18 Pro max\nDisplay: 6.9-inch Super Retina XDR OLED display\nRAM: 12GB\nStorage Options: 256GB / 512GB / 1TB / 2TB\nProcessor: Apple A20 Pro chip\nOperating System: iOS 27\nBattery Capacity: 5391mAh\nSIM: Physical SIM + eSIM, depending on regional model\nCamera: Advanced Pro camera system with 48MP Fusion main camera\nFront Camera: 18MP Center Stage camera with Face ID\nConnectivity: 5G, Wi-Fi 7, Bluetooth 6, GPS and NFC\nCharging: USB-C fast charging, MagSafe and Qi2 wireless charging\nColours: Black / Silver / Glacier / Burgundy",
     "specs": {
-      "Processor": "Apple M1 Chip (8-Core CPU, 16-Core Neural Engine)",
-      "Memory (RAM)": "8GB / 16GB Unified Memory",
-      "Storage": "256GB / 512GB / 1TB NVMe PCIe SSD",
-      "Display": "13.3\" LED-backlit IPS Retina (2560 x 1600)",
-      "Ports": "2x Thunderbolt / USB 4, 3.5mm Headphone Jack",
-      "Battery": "Up to 18 Hours (Verified 90%+ Health)",
-      "Weight": "1.29 kg (2.8 lbs)",
-      "Condition": "Foreign / UK Used – Clean Grade A",
-      "Warranty": "3 Months Sky Gadgets Warranty + 7-Day Swap"
+      "Display": "6.9-inch Super Retina XDR OLED display",
+      "RAM": "12GB",
+      "Storage Options": "256GB / 512GB / 1TB / 2TB",
+      "Processor": "Apple A20 Pro chip",
+      "Operating System": "iOS 27",
+      "Battery Capacity": "5391mAh",
+      "SIM": "Physical SIM + eSIM, depending on regional model",
+      "Camera": "Advanced Pro camera system with 48MP Fusion main camera",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["anker-7in1-usbc-hub", "tomtoc-360-sleeve", "anker-65w-gan-charger"],
-    "reviews": [
-      { "name": "Chinedu O. (Port Harcourt)", "rating": 5, "date": "2 weeks ago", "comment": "Picked this up from Sky Gadgets around Choba. Super neat body, battery cycle count was super low, and original charger included. Best MacBook plug in PH!" },
-      { "name": "Damilola A. (Abuja)", "rating": 5, "date": "1 month ago", "comment": "Ordered via WhatsApp and got same-day flight waybill to Abuja. Zero scratches, works like brand new." }
-    ]
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
   },
   {
-    "id": "macbook-pro-2020-m1",
-    "sku": "SKY-MBP20-M1",
-    "title": "UK Used Apple MacBook Pro 2020 13\" M1 Touch Bar (8GB/16GB RAM, 256GB – 1TB SSD)",
-    "shortTitle": "UK Used MacBook Pro 2020 M1 Touch Bar",
+    "id": "apple-iphone-18-pro",
+    "sku": "SKY-APPLEIPHON",
+    "title": "iPhone 18 Pro  6.3-inch Physical+Esim 12GB RAM I0S 27 4056mah",
+    "shortTitle": "iPhone 18 Pro  6.3-inch Physical+Esim 12GB RAM I0S 27 4056mah",
     "brand": "Apple",
-    "category": "laptops",
-    "categoryLabel": "LAPTOPS & MACBOOKS",
-    "subcategory": "macbooks",
-    "condition": "UK Used – Grade A",
-    "price": 949999,
-    "oldPrice": 1050000,
-    "discount": 10,
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1997237,
+    "oldPrice": 2124720,
+    "discount": 6,
+    "rating": 4.5,
+    "reviewsCount": 12,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-18-pro-1.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-18-pro-0.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-18-pro-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-18-pro-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "12GB 256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "12GB 512GB",
+          "priceDelta": 364395
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Glacier",
+          "hex": "#475569"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "Key features: iPhone 18 Pro \nDisplay: 6.3 inch Super Retina XDR OLED\nProcessor: Apple A20 Pro chip\nMain Camera: 48MP Fusion camera\nFront Camera: 18MP camera\nRAM: 12GB\nStorage Options: 256GB, 512GB, 1TB and 2TB\nOperating System: iOS 27\nBattery: 4,056mAh rated capacity\nRefresh Rate: Up to 120Hz ProMotion\nSIM: Physical SIM + eSIM\nCharging: USB C fast charging and MagSafe wireless charging\nProtection: Face ID, LiDAR scanner and IP68 water and dust resistance",
+    "specs": {
+      "Display": "6.3 inch Super Retina XDR OLED",
+      "Processor": "Apple A20 Pro chip",
+      "Main Camera": "48MP Fusion camera",
+      "Front Camera": "18MP camera",
+      "RAM": "12GB",
+      "Storage Options": "256GB, 512GB, 1TB and 2TB",
+      "Operating System": "iOS 27",
+      "Battery": "4,056mAh rated capacity",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-duo",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iphone Duo 12gb Ram 7.6 inch iOS 27.1 4883mAh eSim Only",
+    "shortTitle": "Apple iphone Duo 12gb Ram 7.6 inch iOS 27.1 4883mAh eSim Only",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 4576416,
+    "oldPrice": 4817280,
+    "discount": 5,
     "rating": 4.9,
-    "reviewsCount": 29,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-duo-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-duo-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-duo-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "12GB 256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "12GB 512GB",
+          "priceDelta": 415948
+        },
+        {
+          "label": "12GB 1TB",
+          "priceDelta": 1351584
+        },
+        {
+          "label": "12GB 2TB",
+          "priceDelta": 2391948
+        }
+      ],
+      "colors": [
+        {
+          "name": "Night Sky",
+          "hex": "#475569"
+        },
+        {
+          "name": "Star White",
+          "hex": "#F8FAFC"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "Key Feature for Apple iphone Duo\nBrand: Apple\nModel: iPhone Duo\nDesign: Premium foldable smartphone\nRAM: 12GB\nStorage Options: 256GB, 512GB, 1TB, and 2TB\nInner Display: 7.6-inch Super Retina XDR OLED\nOuter Display: 5.4-inch Super Retina XDR OLED\nRefresh Rate: Adaptive ProMotion up to 120Hz\nBattery Capacity: 4883mAh rated capacity\nOperating System: iOS 27.1\nSIM Type: eSIM only; no physical SIM card slot\nColours: Night Sky and Star White\nWireless Charging: Compatible MagSafe and Qi2 charging\nNetwork: 5G and compatible 4G LTE connectivity\nView More",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-17-pro-max",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 17 Pro Max - eSIM & Physical SIM, Multiple Storage Options",
+    "shortTitle": "Apple iPhone 17 Pro Max - eSIM & Physical SIM, Multiple...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1757808,
+    "oldPrice": 1872000,
+    "discount": 6,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-17-pro-max-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-pro-max-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-pro-max-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-pro-max-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 405392
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 530192
+        },
+        {
+          "label": "2TB",
+          "priceDelta": 831792
+        }
+      ],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Cosmic Orange",
+          "hex": "#EA580C"
+        },
+        {
+          "name": "Deep Blue",
+          "hex": "#2563EB"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Storage: 256GB, 512GB, 1TB and 2TB options",
+      "RAM: 12GB",
+      "Display: 6.9 inch Super Retina XDR OLED",
+      "Processor: Apple A19 Pro chip",
+      "Battery: 4823mAh",
+      "SIM: Physical Nano SIM + eSIM or eSIM only, depending on region"
+    ],
+    "description": "Key Features: Apple iPhone 17 Pro Max\nStorage: 256GB, 512GB, 1TB and 2TB options\nRAM: 12GB\nDisplay: 6.9 inch Super Retina XDR OLED\nProcessor: Apple A19 Pro chip\nBattery: 4823mAh\nSIM: Physical Nano SIM + eSIM or eSIM only, depending on region\nNetwork: 5G connectivity\nRear Camera: Advanced 48MP Pro triple camera system\nVideo: 4K video recording\nSecurity: Face ID facial recognition\nCharging: USB C, fast charging and wireless charging\nDesign and AI: Premium aluminium unibody design with Apple Intelligence support",
+    "specs": {
+      "Storage": "256GB, 512GB, 1TB and 2TB options",
+      "RAM": "12GB",
+      "Display": "6.9 inch Super Retina XDR OLED",
+      "Processor": "Apple A19 Pro chip",
+      "Battery": "4823mAh",
+      "SIM": "Physical Nano SIM + eSIM or eSIM only, depending on region",
+      "Network": "5G connectivity",
+      "Rear Camera": "Advanced 48MP Pro triple camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-17-pro",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 17 Pro - eSIM & Physical SIM 6.3-Inch Display 3998mAh Battery - Multiple Storage Options",
+    "shortTitle": "Apple iPhone 17 Pro - eSIM & Physical SIM 6.3-Inch Display...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1821872,
+    "oldPrice": 1976000,
+    "discount": 8,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-17-pro-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-pro-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-pro-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 393328
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 486928
+        }
+      ],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Cosmic Orange",
+          "hex": "#EA580C"
+        },
+        {
+          "name": "Deep Blue",
+          "hex": "#2563EB"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-17-air",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 17 Air 12GB RAM 6.5 Inch eSIM Only 3149mAh - Multiple Storage Options",
+    "shortTitle": "Apple iPhone 17 Air 12GB RAM 6.5 Inch eSIM Only 3149mAh -...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1372800,
+    "oldPrice": 1404000,
+    "discount": 2,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-17-air-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-air-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-air-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 182603
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 359840
+        }
+      ],
+      "colors": [
+        {
+          "name": "Space Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Cloud White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Light Gold",
+          "hex": "#D4A373"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "#2563EB"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Storage: 256GB, 512GB and 1TB options",
+      "RAM: 12GB",
+      "Display: 6.5 inch Super Retina XDR OLED",
+      "Processor: Apple A19 Pro chip",
+      "Battery: 3149mAh",
+      "SIM: Dual eSIM support, no physical SIM slot"
+    ],
+    "description": "Key Features: Apple iPhone 17 Air \nStorage: 256GB, 512GB and 1TB options\nRAM: 12GB\nDisplay: 6.5 inch Super Retina XDR OLED\nProcessor: Apple A19 Pro chip\nBattery: 3149mAh\nSIM: Dual eSIM support, no physical SIM slot\nNetwork: 5G connectivity\nRear Camera: 48MP Fusion camera system\nFront Camera: 18MP Center Stage camera\nVideo: 4K Dolby Vision video recording\nSecurity: Face ID facial recognition\nDesign and Charging: Titanium design, USB C and wireless charging",
+    "specs": {
+      "Storage": "256GB, 512GB and 1TB options",
+      "RAM": "12GB",
+      "Display": "6.5 inch Super Retina XDR OLED",
+      "Processor": "Apple A19 Pro chip",
+      "Battery": "3149mAh",
+      "SIM": "Dual eSIM support, no physical SIM slot",
+      "Network": "5G connectivity",
+      "Rear Camera": "48MP Fusion camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-17",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 17 8GB RAM 256GB / 512GB Storage, 6.3 Inch eSIM Only, 3692mAh Battery",
+    "shortTitle": "Apple iPhone 17 8GB RAM 256GB / 512GB Storage, 6.3 Inch eSIM...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1331200,
+    "oldPrice": 1435200,
+    "discount": 7,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-17-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 301600
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Mist Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Sage",
+          "hex": "#475569"
+        },
+        {
+          "name": "Lavender",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Storage: 256GB / 512GB internal storage",
+      "RAM: 8GB",
+      "Display: 6.3 inch Super Retina XDR OLED",
+      "Processor: Apple A19 chip",
+      "Battery: 3692mAh",
+      "SIM: eSIM only"
+    ],
+    "description": "Key Features: Apple iPhone 17\nStorage: 256GB / 512GB internal storage\nRAM: 8GB\nDisplay: 6.3 inch Super Retina XDR OLED\nProcessor: Apple A19 chip\nBattery: 3692mAh\nSIM: eSIM only\nNetwork: 5G connectivity\nRear Camera: 48MP Dual Fusion camera system\nFront Camera: 18MP Center Stage camera\nVideo: 4K Dolby Vision video recording\nSecurity: Face ID facial recognition\nCharging: USB C, fast charging and wireless charging",
+    "specs": {
+      "Storage": "256GB / 512GB internal storage",
+      "RAM": "8GB",
+      "Display": "6.3 inch Super Retina XDR OLED",
+      "Processor": "Apple A19 chip",
+      "Battery": "3692mAh",
+      "SIM": "eSIM only",
+      "Network": "5G connectivity",
+      "Rear Camera": "48MP Dual Fusion camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-16-pro-max",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 16 Pro Max 8GB RAM 6.9 Inch Physical SIM + eSIM 4685mAh Battery - Multiple storage options",
+    "shortTitle": "Apple iPhone 16 Pro Max 8GB RAM 6.9 Inch Physical SIM + eSIM...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1695200,
+    "oldPrice": 1768000,
+    "discount": 4,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-max-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-max-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-max-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-max-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 364000
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 592800
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black Titanium",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White Titanium",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Natural Titanium",
+          "hex": "#9CA3AF"
+        },
+        {
+          "name": "Desert Titanium",
+          "hex": "#C2A58A"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Storage: 256GB, 512GB and 1TB options",
+      "RAM: 8GB",
+      "Display: 6.9 inch Super Retina XDR OLED",
+      "Processor: Apple A18 Pro chip",
+      "Battery: 4685mAh",
+      "SIM: Physical SIM + eSIM"
+    ],
+    "description": "Key Features: Apple iPhone 16 Pro Max\nStorage: 256GB, 512GB and 1TB options\nRAM: 8GB\nDisplay: 6.9 inch Super Retina XDR OLED\nProcessor: Apple A18 Pro chip\nBattery: 4685mAh\nSIM: Physical SIM + eSIM\nNetwork: 5G connectivity\nRear Camera: Advanced Pro triple camera system\nVideo: Up to 4K Dolby Vision recording\nSecurity: Face ID facial recognition\nCharging: USB C port and MagSafe wireless charging\nBuild and AI: Titanium design with Apple Intelligence support",
+    "specs": {
+      "Storage": "256GB, 512GB and 1TB options",
+      "RAM": "8GB",
+      "Display": "6.9 inch Super Retina XDR OLED",
+      "Processor": "Apple A18 Pro chip",
+      "Battery": "4685mAh",
+      "SIM": "Physical SIM + eSIM",
+      "Network": "5G connectivity",
+      "Rear Camera": "Advanced Pro triple camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-16-pro",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 16 Pro 8GB RAM 256GB Storage, 6.3 Inch eSIM Only, 3582mAh",
+    "shortTitle": "Apple iPhone 16 Pro 8GB RAM 256GB Storage, 6.3 Inch eSIM...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1692764,
+    "oldPrice": 1725633,
+    "discount": 2,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black Titanium",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White Titanium",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Natural Titanium",
+          "hex": "#9CA3AF"
+        },
+        {
+          "name": "Desert Titanium",
+          "hex": "#C2A58A"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Storage: 256GB internal storage",
+      "RAM: 8GB",
+      "Display: 6.3 inch Super Retina XDR OLED",
+      "Processor: Apple A18 Pro chip",
+      "Battery: 3582mAh",
+      "SIM: eSIM only"
+    ],
+    "description": "Key features: Apple iPhone 16 Pro 256GB\nStorage: 256GB internal storage\nRAM: 8GB\nDisplay: 6.3 inch Super Retina XDR OLED\nProcessor: Apple A18 Pro chip\nBattery: 3582mAh\nSIM: eSIM only\nNetwork: 5G connectivity\nRear Camera: Advanced Pro triple camera system\nVideo: 4K video recording with ProRes support\nSecurity: Face ID facial recognition\nCharging: USB C and wireless charging support",
+    "specs": {
+      "Storage": "256GB internal storage",
+      "RAM": "8GB",
+      "Display": "6.3 inch Super Retina XDR OLED",
+      "Processor": "Apple A18 Pro chip",
+      "Battery": "3582mAh",
+      "SIM": "eSIM only",
+      "Network": "5G connectivity",
+      "Rear Camera": "Advanced Pro triple camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-16-plus",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 16 Plus 8GB RAM 128GB / 256GB Storage, 6.7 Inch Physical SIM + eSIM, 4674mAh",
+    "shortTitle": "Apple iPhone 16 Plus 8GB RAM 128GB / 256GB Storage, 6.7 Inch...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1279200,
+    "oldPrice": 2080000,
+    "discount": 38,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-16-plus-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-plus-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-plus-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 187200
+        },
+        {
+          "label": "512gb",
+          "priceDelta": 405600
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Pink",
+          "hex": "#EC4899"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Storage: 128GB and 256GB options",
+      "RAM: 8GB",
+      "Display: 6.7 inch Super Retina XDR OLED",
+      "Processor: Apple A18 chip",
+      "Battery: 4674mAh",
+      "SIM: Nano SIM + eSIM support"
+    ],
+    "description": "Key Features: Apple iPhone 16 Plus\nStorage: 128GB and 256GB options\nRAM: 8GB\nDisplay: 6.7 inch Super Retina XDR OLED\nProcessor: Apple A18 chip\nBattery: 4674mAh \nSIM: Nano SIM + eSIM support\nNetwork: 5G connectivity\nRear Camera: Advanced dual camera system\nVideo: 4K video recording with Dolby Vision\nSecurity: Face ID facial recognition\nCharging: USB C and MagSafe wireless charging",
+    "specs": {
+      "Storage": "128GB and 256GB options",
+      "RAM": "8GB",
+      "Display": "6.7 inch Super Retina XDR OLED",
+      "Processor": "Apple A18 chip",
+      "Battery": "4674mAh",
+      "SIM": "Nano SIM + eSIM support",
+      "Network": "5G connectivity",
+      "Rear Camera": "Advanced dual camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-16",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 16 8GB RAM 6.1 Inch Physical SIM 3561mAh - Multiple Storage Options",
+    "shortTitle": "Apple iPhone 16 8GB RAM 6.1 Inch Physical SIM 3561mAh -...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1196000,
+    "oldPrice": 1248000,
+    "discount": 4,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-16-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 114400
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 322400
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Pink",
+          "hex": "#EC4899"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Storage: 128GB, 256GB and 512GB storage options",
+      "RAM: 8GB",
+      "Display: 6.1 inch Super Retina XDR OLED",
+      "Processor: Apple A18 chip",
+      "Battery: 3561mAh",
+      "SIM: Physical Nano SIM support"
+    ],
+    "description": "Key Features: Apple iPhone 16\nStorage: 128GB, 256GB and 512GB storage options\nRAM: 8GB\nDisplay: 6.1 inch Super Retina XDR OLED\nProcessor: Apple A18 chip\nBattery: 3561mAh\nSIM: Physical Nano SIM support\nNetwork: 5G connectivity\nRear Camera: Advanced dual camera system\nVideo: 4K Dolby Vision video recording\nSecurity: Face ID facial recognition\nCharging: USB C and MagSafe wireless charging\nDesign and AI: Premium aluminium design with Apple Intelligence support",
+    "specs": {
+      "Storage": "128GB, 256GB and 512GB storage options",
+      "RAM": "8GB",
+      "Display": "6.1 inch Super Retina XDR OLED",
+      "Processor": "Apple A18 chip",
+      "Battery": "3561mAh",
+      "SIM": "Physical Nano SIM support",
+      "Network": "5G connectivity",
+      "Rear Camera": "Advanced dual camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-15-pro-max",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 15 Pro Max 8GB RAM Physical SIM + eSIM 4441mAh - Multiple Storage Options",
+    "shortTitle": "Apple iPhone 15 Pro Max 8GB RAM Physical SIM + eSIM 4441mAh...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / Clean",
+    "price": 1248484,
+    "oldPrice": 1272726,
+    "discount": 2,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-15-pro-max-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-pro-max-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-pro-max-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-pro-max-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 67485
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 157466
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black Titanium",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White Titanium",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Blue Titanium",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Natural Titanium",
+          "hex": "#9CA3AF"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.7 inch Super Retina XDR OLED",
+      "Processor: Apple A17 Pro chip",
+      "RAM: 8GB",
+      "Storage Options: 256GB, 512GB and 1TB",
+      "Battery: 4441mAh",
+      "SIM: Physical Nano SIM + eSIM"
+    ],
+    "description": "Key Features: Apple iPhone 15 Pro Max\nDisplay: 6.7 inch Super Retina XDR OLED\nProcessor: Apple A17 Pro chip\nRAM: 8GB\nStorage Options: 256GB, 512GB and 1TB\nBattery: 4441mAh\nSIM: Physical Nano SIM + eSIM\nNetwork: 5G connectivity\nRear Cameras: Pro camera system with 48MP Main, 12MP Ultra Wide and 12MP 5x Telephoto cameras\nFront Camera: 12MP TrueDepth camera\nPhotography: Apple ProRAW, macro photography and Night Mode\nVideo Recording: 4K Dolby Vision HDR and Apple ProRes\nFeatures: Face ID, Action Button, USB C and MagSafe wireless charging",
+    "specs": {
+      "Display": "6.7 inch Super Retina XDR OLED",
+      "Processor": "Apple A17 Pro chip",
+      "RAM": "8GB",
+      "Storage Options": "256GB, 512GB and 1TB",
+      "Battery": "4441mAh",
+      "SIM": "Physical Nano SIM + eSIM",
+      "Network": "5G connectivity",
+      "Rear Cameras": "Pro camera system with 48MP Main, 12MP Ultra Wide and 12MP 5x Telephoto cameras",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-15-pro",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 15 Pro Physical SIM + eSIM – 128GB / 256GB, 8GB RAM, 6.1-Inch OLED, A17 Pro Chip, 48MP Camera",
+    "shortTitle": "Apple iPhone 15 Pro Physical SIM + eSIM – 128GB / 256GB, 8GB...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / Clean",
+    "price": 1007370,
+    "oldPrice": 1031940,
+    "discount": 2,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-15-pro-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-pro-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-pro-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-pro-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 335790
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black Titanium",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White Titanium",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Blue Titanium",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Natural Titanium",
+          "hex": "#9CA3AF"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-15",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 15 6GB RAM 128GB / 256GB 6.1 Inch Physical SIM + eSIM, 3349mAh Battery",
+    "shortTitle": "Apple iPhone 15 6GB RAM 128GB / 256GB 6.1 Inch Physical SIM...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / Clean",
+    "price": 717600,
+    "oldPrice": 780000,
+    "discount": 8,
+    "rating": 3.0,
+    "reviewsCount": 12,
     "badge": "HOT DEAL",
     "isFlashDeal": true,
     "isBudgetPick": true,
-    "isTopRated": true,
+    "isTopRated": false,
     "inStock": true,
-    "stockCount": 6,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/macbook-angle.jpg", "label": "3/4 Side Profile" },
-      { "src": "assets/images/macbook-front.jpg", "label": "Front Retina Display" },
-      { "src": "assets/images/macbook-keyboard.jpg", "label": "Touch Bar & Keyboard" },
-      { "src": "assets/images/macbook-closed.svg", "label": "Closed Aluminum Lid" }
+      {
+        "src": "assets/images/catalog/apple-iphone-15-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-3.jpg",
+        "label": "Alternate View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "8GB RAM / 256GB SSD", "priceDelta": 0 },
-        { "label": "8GB RAM / 512GB SSD", "priceDelta": 100000 },
-        { "label": "16GB RAM / 512GB SSD", "priceDelta": 195000 },
-        { "label": "16GB RAM / 1TB SSD", "priceDelta": 280000 }
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 93600
+        }
       ],
       "colors": [
-        { "name": "Space Gray", "hex": "#4B5563" },
-        { "name": "Silver", "hex": "#CBD5E1" }
-      ],
-      "conditions": [
-        { "label": "UK Used – Clean Grade A", "priceDelta": 0 }
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Green",
+          "hex": "#15803D"
+        },
+        {
+          "name": "Yellow",
+          "hex": "#EAB308"
+        },
+        {
+          "name": "Pink",
+          "hex": "#EC4899"
+        }
       ]
     },
     "keyFeatures": [
-      "Apple M1 8-Core CPU + 8-Core GPU with Active Cooling for sustained pro workloads",
-      "Dynamic OLED Touch Bar + Touch ID Sensor",
-      "500-nit Ultra-Bright 13.3\" Retina Display",
-      "Up to 20 hours battery life — longest battery in a 13\" Mac",
-      "Studio-quality three-microphone array & high-dynamic-range speakers"
+      "Display: 6.1 inch Super Retina XDR OLED",
+      "Processor: Apple A16 Bionic chip",
+      "RAM: 6GB",
+      "Storage Options: 128GB and 256GB",
+      "Battery: 3349mAh",
+      "SIM: Physical Nano SIM + eSIM"
     ],
-    "description": "Built for video editors, programmers, and creators who push their laptop hard all day. The MacBook Pro 2020 M1 adds active cooling, a brighter 500-nit Retina panel, studio microphones, and Apple's iconic Touch Bar. Verified clean and backed by Sky Gadgets warranty.",
+    "description": "Key Features: Apple iPhone 15\nDisplay: 6.1 inch Super Retina XDR OLED\nProcessor: Apple A16 Bionic chip\nRAM: 6GB\nStorage Options: 128GB and 256GB\nBattery: 3349mAh\nSIM: Physical Nano SIM + eSIM\nNetwork: 5G connectivity\nRear Cameras: Dual camera system with 48MP Main and 12MP Ultra Wide cameras\nFront Camera: 12MP TrueDepth camera\nPhotography: Night Mode, Portrait Mode and 2x optical quality zoom\nVideo Recording: 4K Dolby Vision HDR and Cinematic Mode",
     "specs": {
-      "Processor": "Apple M1 (8-Core CPU / 8-Core GPU)",
-      "Memory (RAM)": "8GB / 16GB Unified Memory",
-      "Storage": "256GB / 512GB / 1TB SSD",
-      "Display": "13.3\" Retina 500 nits, True Tone",
-      "Battery": "Up to 20 Hours Video Playback",
-      "Condition": "UK Used – Grade A Mint",
-      "Warranty": "3 Months Sky Gadgets Warranty"
+      "Display": "6.1 inch Super Retina XDR OLED",
+      "Processor": "Apple A16 Bionic chip",
+      "RAM": "6GB",
+      "Storage Options": "128GB and 256GB",
+      "Battery": "3349mAh",
+      "SIM": "Physical Nano SIM + eSIM",
+      "Network": "5G connectivity",
+      "Rear Cameras": "Dual camera system with 48MP Main and 12MP Ultra Wide cameras",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["anker-7in1-usbc-hub", "tomtoc-360-sleeve"],
-    "reviews": [
-      { "name": "Tunde K. (Lagos)", "rating": 5, "date": "3 weeks ago", "comment": "The Touch Bar works smoothly and Premiere Pro renders super fast. Solid service from Sky Gadgets." }
-    ]
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
   },
   {
-    "id": "macbook-pro-2020-intel-i5",
-    "sku": "SKY-MBP20-I5",
-    "title": "UK Used Apple MacBook Pro 2020 13\" Core i5 10th Gen (16GB RAM, 512GB SSD, Touch Bar)",
-    "shortTitle": "UK Used MacBook Pro 2020 Core i5 16GB/512GB",
+    "id": "apple-iphone-14-pro-max",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iphone 14 pro Max 6gb Physical + eSIM 6.7 inches 4323mAh - Multiple Storage Options",
+    "shortTitle": "Apple iphone 14 pro Max 6gb Physical + eSIM 6.7 inches...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / UK Used",
+    "price": 863200,
+    "oldPrice": 894400,
+    "discount": 3,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-14-pro-max-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-14-pro-max-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-14-pro-max-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-14-pro-max-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 72800
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 281705
+        },
+        {
+          "label": "1tb",
+          "priceDelta": 399303
+        }
+      ],
+      "colors": [
+        {
+          "name": "Space Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Gold",
+          "hex": "#D4A373"
+        },
+        {
+          "name": "Deep Purple",
+          "hex": "#6B21A8"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.7 inch Super Retina XDR OLED",
+      "Processor: Apple A16 Bionic chip",
+      "RAM: 6GB",
+      "Storage Options: 128GB / 256GB / 512GB / 1TB",
+      "Battery: 4323mAh",
+      "SIM: Physical Nano SIM + eSIM"
+    ],
+    "description": "Key Features: Apple iPhone 14 Pro Max \nDisplay: 6.7 inch Super Retina XDR OLED\nProcessor: Apple A16 Bionic chip\nRAM: 6GB\nStorage Options: 128GB / 256GB / 512GB / 1TB\nBattery: 4323mAh\nSIM: Physical Nano SIM + eSIM\nNetwork: 5G connectivity\nRear Cameras: Pro triple camera system with 48MP Main, 12MP Ultra Wide and 12MP Telephoto cameras\nFront Camera: 12MP TrueDepth camera\nPhotography: Apple ProRAW, Night Mode and macro photography\nVideo Recording: 4K Dolby Vision HDR, Cinematic Mode and Apple ProRes\nFeatures: Dynamic Island, Face ID and MagSafe wireless charging",
+    "specs": {
+      "Display": "6.7 inch Super Retina XDR OLED",
+      "Processor": "Apple A16 Bionic chip",
+      "RAM": "6GB",
+      "Storage Options": "128GB / 256GB / 512GB / 1TB",
+      "Battery": "4323mAh",
+      "SIM": "Physical Nano SIM + eSIM",
+      "Network": "5G connectivity",
+      "Rear Cameras": "Pro triple camera system with 48MP Main, 12MP Ultra Wide and 12MP Telephoto cameras",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-14-pro",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iphone 14 pro 6gb 128gb / 256gb Physical + eSIM 6.1 inches 3200mAh",
+    "shortTitle": "Apple iphone 14 pro 6gb 128gb / 256gb Physical + eSIM 6.1...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / UK Used",
+    "price": 748800,
+    "oldPrice": 780000,
+    "discount": 4,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-14-pro-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-14-pro-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-14-pro-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-14-pro-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 83200
+        }
+      ],
+      "colors": [
+        {
+          "name": "Space Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Gold",
+          "hex": "#D4A373"
+        },
+        {
+          "name": "Deep Purple",
+          "hex": "#6B21A8"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.1 inch Super Retina XDR OLED",
+      "Processor: Apple A16 Bionic chip",
+      "RAM: 6GB",
+      "Storage Options: 128GB and 256GB",
+      "Battery: 3200mAh",
+      "Refresh Rate: Up to 120Hz ProMotion"
+    ],
+    "description": "Key Features: Apple iPhone 14 Pro\nDisplay: 6.1 inch Super Retina XDR OLED\nProcessor: Apple A16 Bionic chip\nRAM: 6GB\nStorage Options: 128GB and 256GB\nBattery: 3200mAh\nRefresh Rate: Up to 120Hz ProMotion\nSIM: Physical Nano SIM + eSIM\nRear Cameras: Pro triple camera system with 48MP Main, 12MP Ultra Wide and 12MP Telephoto cameras\nPhotography: Apple ProRAW, Night Mode and macro photography\nVideo Recording: 4K Dolby Vision HDR, Cinematic Mode and Apple ProRes\nFeatures: Dynamic Island and Face ID\nCharging and Connectivity: MagSafe wireless charging, 5G, Wi-Fi, Bluetooth, NFC and GPS",
+    "specs": {
+      "Display": "6.1 inch Super Retina XDR OLED",
+      "Processor": "Apple A16 Bionic chip",
+      "RAM": "6GB",
+      "Storage Options": "128GB and 256GB",
+      "Battery": "3200mAh",
+      "Refresh Rate": "Up to 120Hz ProMotion",
+      "SIM": "Physical Nano SIM + eSIM",
+      "Rear Cameras": "Pro triple camera system with 48MP Main, 12MP Ultra Wide and 12MP Telephoto cameras",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-14",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iphone 14 6gb 128gb 256gb Physical + eSIM 6.1 inches  3279mAh",
+    "shortTitle": "Apple iphone 14 6gb 128gb 256gb Physical + eSIM 6.1 inches ...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / UK Used",
+    "price": 499200,
+    "oldPrice": 520000,
+    "discount": 4,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-14-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-14-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-14-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-14-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 104000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0F172A"
+        },
+        {
+          "name": "Purple",
+          "hex": "#6B21A8"
+        },
+        {
+          "name": "Starlight",
+          "hex": "#E5DDD3"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Red",
+          "hex": "#DC2626"
+        },
+        {
+          "name": "Yellow",
+          "hex": "#EAB308"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.1 inch Super Retina XDR OLED",
+      "Processor: Apple A15 Bionic chip",
+      "RAM: 6GB",
+      "Storage Options: 128GB and 256GB",
+      "Battery: 3279mAh",
+      "SIM: Physical Nano SIM + eSIM"
+    ],
+    "description": "Key Features: Apple iPhone 14 128gb/256gb\nDisplay: 6.1 inch Super Retina XDR OLED\nProcessor: Apple A15 Bionic chip\nRAM: 6GB\nStorage Options: 128GB and 256GB\nBattery: 3279mAh\nSIM: Physical Nano SIM + eSIM\nNetwork: 5G connectivity\nRear Cameras: Dual 12MP system with Main and Ultra Wide cameras\nFront Camera: 12MP TrueDepth camera\nPhotography: Night Mode, Portrait Mode, Deep Fusion and Photographic Styles\nVideo Recording: 4K Dolby Vision HDR and Cinematic Mode\nSecurity and Charging: Face ID, Lightning port, fast charging and MagSafe wireless charging",
+    "specs": {
+      "Display": "6.1 inch Super Retina XDR OLED",
+      "Processor": "Apple A15 Bionic chip",
+      "RAM": "6GB",
+      "Storage Options": "128GB and 256GB",
+      "Battery": "3279mAh",
+      "SIM": "Physical Nano SIM + eSIM",
+      "Network": "5G connectivity",
+      "Rear Cameras": "Dual 12MP system with Main and Ultra Wide cameras",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-13-pro",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 13 Pro 6.1 inches 6gb 128gb / 256gb Physical + eSIM 3095mAh",
+    "shortTitle": "Apple iPhone 13 Pro 6.1 inches 6gb 128gb / 256gb Physical +...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / UK Used",
+    "price": 572000,
+    "oldPrice": 624000,
+    "discount": 8,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-13-pro-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-13-pro-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-13-pro-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 31200
+        }
+      ],
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#374151"
+        },
+        {
+          "name": "Gold",
+          "hex": "#D4A373"
+        },
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Sierra Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Alpine Green",
+          "hex": "#15803D"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.1 inch Super Retina XDR OLED",
+      "Processor: Apple A15 Bionic chip",
+      "RAM: 6GB",
+      "Storage Options: 128GB and 256GB",
+      "Refresh Rate: Up to 120Hz ProMotion",
+      "Battery: 3095mAh"
+    ],
+    "description": "Key Features: Apple iPhone 13 Pro\nDisplay: 6.1 inch Super Retina XDR OLED\nProcessor: Apple A15 Bionic chip\nRAM: 6GB\nStorage Options: 128GB and 256GB\nRefresh Rate: Up to 120Hz ProMotion\nBattery: 3095mAh\nSIM: Physical Nano SIM + eSIM\nRear Cameras: Triple 12MP system with Wide, Ultra Wide and Telephoto lenses\nFront Camera: 12MP TrueDepth camera\nPhotography: Apple ProRAW, macro photography and Night Mode\nVideo Recording: 4K Dolby Vision HDR, Cinematic Mode and Apple ProRes\nSecurity and Charging: Face ID, MagSafe wireless charging and fast charging",
+    "specs": {
+      "Display": "6.1 inch Super Retina XDR OLED",
+      "Processor": "Apple A15 Bionic chip",
+      "RAM": "6GB",
+      "Storage Options": "128GB and 256GB",
+      "Refresh Rate": "Up to 120Hz ProMotion",
+      "Battery": "3095mAh",
+      "SIM": "Physical Nano SIM + eSIM",
+      "Rear Cameras": "Triple 12MP system with Wide, Ultra Wide and Telephoto lenses",
+      "Brand": "Genuine",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-13",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 13 4GB RAM 128GB / 256GB Physical SIM + eSIM 3240mAh",
+    "shortTitle": "Apple iPhone 13 4GB RAM 128GB / 256GB Physical SIM + eSIM...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / UK Used",
+    "price": 478400,
+    "oldPrice": 499200,
+    "discount": 4,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-13-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-13-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-13-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-13-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 10400
+        }
+      ],
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0F172A"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Pink",
+          "hex": "#EC4899"
+        },
+        {
+          "name": "Green",
+          "hex": "#15803D"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.1 inch Super Retina XDR OLED",
+      "Processor: Apple A15 Bionic chip",
+      "RAM: 4GB",
+      "Storage Options: 128GB and 256GB",
+      "Battery: 3240mAh",
+      "SIM: Physical Nano SIM + eSIM"
+    ],
+    "description": "Key Features: Apple iPhone 13\nDisplay: 6.1 inch Super Retina XDR OLED\nProcessor: Apple A15 Bionic chip\nRAM: 4GB\nStorage Options: 128GB and 256GB\nBattery: 3240mAh\nSIM: Physical Nano SIM + eSIM\nNetwork: 5G connectivity\nRear Cameras: Dual 12MP camera system with Wide and Ultra Wide lenses\nFront Camera: 12MP TrueDepth camera\nPhotography: Night Mode, Portrait Mode, Deep Fusion and Photographic Styles\nVideo Recording: 4K Dolby Vision HDR and Cinematic Mode\nSecurity and Charging: Face ID, MagSafe wireless charging and fast charging",
+    "specs": {
+      "Display": "6.1 inch Super Retina XDR OLED",
+      "Processor": "Apple A15 Bionic chip",
+      "RAM": "4GB",
+      "Storage Options": "128GB and 256GB",
+      "Battery": "3240mAh",
+      "SIM": "Physical Nano SIM + eSIM",
+      "Network": "5G connectivity",
+      "Rear Cameras": "Dual 12MP camera system with Wide and Ultra Wide lenses",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-s25-ultra",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "SAMSUNG GALAXY S25 ULTRA 5G 12GB RAM 256GB ROM 6.9\" Android 15 5000mAh DUAL SIM",
+    "shortTitle": "SAMSUNG GALAXY S25 ULTRA 5G 12GB RAM 256GB ROM 6.9\" Android...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New Sealed",
+    "price": 1120000,
+    "oldPrice": 1200000,
+    "discount": 7,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s25-ultra-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s25-ultra-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s25-ultra-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s25-ultra-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 140000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Titanium Silver Blue",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Titanium Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Titanium White Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Titanium Gray",
+          "hex": "#64748B"
+        },
+        {
+          "name": "Titanium Jade Green",
+          "hex": "#15803D"
+        },
+        {
+          "name": "Titanium Jet Black",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Samsung hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-s24-ultra",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "SAMSUNG GALAXY S24 ULTRA 12GB RAM 256GB ROM 6.8\" ANDROID 14 5000mAh DUAL SIM",
+    "shortTitle": "SAMSUNG GALAXY S24 ULTRA 12GB RAM 256GB ROM 6.8\" ANDROID 14...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New Sealed",
+    "price": 920000,
+    "oldPrice": 990000,
+    "discount": 7,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s24-ultra-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s24-ultra-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s24-ultra-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 80000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Titanium Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Titanium Gray",
+          "hex": "#64748B"
+        },
+        {
+          "name": "Titanium Violet",
+          "hex": "#475569"
+        },
+        {
+          "name": "Titanium Yellow",
+          "hex": "#EAB308"
+        },
+        {
+          "name": "Titanium Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Titanium Green",
+          "hex": "#15803D"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Samsung hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-s23-ultra",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "Samsung Galaxy S23 Ultra 12GB RAM 256GB ROM 6.8\" Android 13 5000mAh, Dual Sim",
+    "shortTitle": "Samsung Galaxy S23 Ultra 12GB RAM 256GB ROM 6.8\" Android 13...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New / Clean",
+    "price": 700000,
+    "oldPrice": 730000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "BUDGET PICK",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s23-ultra-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s23-ultra-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s23-ultra-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s23-ultra-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 40000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Phantom Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Green",
+          "hex": "#15803D"
+        },
+        {
+          "name": "Cream",
+          "hex": "#475569"
+        },
+        {
+          "name": "Lavender",
+          "hex": "#475569"
+        },
+        {
+          "name": "Graphite",
+          "hex": "#374151"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "#2563EB"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Samsung hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-s22-ultra",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "SAMSUNG GALAXY S22 ULTRA 5G 12GB RAM, 256GB ROM, 6.8\" Android 12, 5000mAh, DUAL SIM",
+    "shortTitle": "SAMSUNG GALAXY S22 ULTRA 5G 12GB RAM, 256GB ROM, 6.8\"...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "samsung",
+    "condition": "UK Used / Clean",
+    "price": 580000,
+    "oldPrice": 600000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s22-ultra-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s22-ultra-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s22-ultra-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s22-ultra-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 20000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Phantom Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "#475569"
+        },
+        {
+          "name": "Green",
+          "hex": "#15803D"
+        },
+        {
+          "name": "Graphite",
+          "hex": "#374151"
+        },
+        {
+          "name": "Red",
+          "hex": "#DC2626"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Brand: Samsung",
+      "Model: Galaxy S22 Ultra 5G",
+      "RAM: 12GB",
+      "Internal Storage: 256GB",
+      "Display: 6.8-inch display",
+      "Operating System: Android 12"
+    ],
+    "description": "Key Features: Samsung Galaxy S22 Ultra 5G\nBrand: Samsung\nModel: Galaxy S22 Ultra 5G\nRAM: 12GB\nInternal Storage: 256GB\nDisplay: 6.8-inch display\nOperating System: Android 12\nBattery Capacity: 5000mAh\nNetwork: 5G connectivity\nSIM: Dual SIM\nStylus: Integrated S Pen\nCamera: Advanced multi-camera system\nZoom: Advanced zoom capabilities\nUsage: Photography, gaming, content creation, entertainment, and productivity",
+    "specs": {
+      "Brand": "Samsung",
+      "Model": "Galaxy S22 Ultra 5G",
+      "RAM": "12GB",
+      "Internal Storage": "256GB",
+      "Display": "6.8-inch display",
+      "Operating System": "Android 12",
+      "Battery Capacity": "5000mAh",
+      "Network": "5G connectivity",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-s21-5g",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "SAMSUNG GALAXY S21 5G 4GB RAM 128GB ROM 6.2\"Android 11 4000mAh SINGLE SIM",
+    "shortTitle": "SAMSUNG GALAXY S21 5G 4GB RAM 128GB ROM 6.2\"Android 11...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "samsung",
+    "condition": "UK Used / Clean",
+    "price": 284300,
+    "oldPrice": 380000,
+    "discount": 25,
+    "rating": 5.0,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s21-5g-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s21-5g-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s21-5g-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "4GB 128GB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Phantom Gray",
+          "hex": "#64748B"
+        },
+        {
+          "name": "Phantom White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Phantom Violet",
+          "hex": "#475569"
+        },
+        {
+          "name": "Phantom Pink",
+          "hex": "#EC4899"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Samsung hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-air-2020-m1",
+    "sku": "SKY-MACBOOKAIR",
+    "title": "Uk Used Macbook Air 2020 M1 8gb Ram 256gb Ssd 13 Inches",
+    "shortTitle": "Uk Used Macbook Air 2020 M1 8gb Ram 256gb Ssd 13 Inches",
     "brand": "Apple",
     "category": "laptops",
     "categoryLabel": "LAPTOPS & MACBOOKS",
     "subcategory": "macbooks",
     "condition": "UK Used – Grade A",
     "price": 765000,
-    "oldPrice": 850000,
-    "discount": 10,
-    "rating": 4.8,
-    "reviewsCount": 21,
-    "badge": "BUDGET PICK",
-    "isFlashDeal": false,
+    "oldPrice": 790000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": true,
     "isBudgetPick": true,
-    "isTopRated": false,
+    "isTopRated": true,
     "inStock": true,
-    "stockCount": 5,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/macbook-front.jpg", "label": "Front Display" },
-      { "src": "assets/images/macbook-keyboard.jpg", "label": "Keyboard & Touch Bar" },
-      { "src": "assets/images/macbook-angle.jpg", "label": "Four Thunderbolt Ports" },
-      { "src": "assets/images/macbook-closed.svg", "label": "Closed Lid" }
+      {
+        "src": "assets/images/catalog/macbook-air-2020-m1-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2020-m1-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2020-m1-3.jpg",
+        "label": "Side & Detail View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "16GB RAM / 512GB SSD", "priceDelta": 0 },
-        { "label": "16GB RAM / 1TB SSD", "priceDelta": 95000 }
+        {
+          "label": "8GB/256GB SSD",
+          "priceDelta": 0
+        },
+        {
+          "label": "8GB/512GB",
+          "priceDelta": 50000
+        },
+        {
+          "label": "16GB/256GB",
+          "priceDelta": 80000
+        },
+        {
+          "label": "16GB/512GB",
+          "priceDelta": 190000
+        }
       ],
       "colors": [
-        { "name": "Space Gray", "hex": "#4B5563" },
-        { "name": "Silver", "hex": "#CBD5E1" }
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
       ]
     },
     "keyFeatures": [
-      "Quad-Core 10th Gen Intel Core i5 (Supports macOS + Windows Boot Camp)",
-      "Generous 16GB LPDDR4X RAM + 512GB NVMe SSD out of the box",
-      "4x Thunderbolt 3 USB-C Ports (2 on each side)",
-      "Redesigned Scissor-Switch Magic Keyboard + Touch Bar"
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "Need 16GB RAM, 512GB SSD, and four Thunderbolt ports under ₦800k? The 2020 Intel MacBook Pro 13-inch gives you macOS and full Windows Boot Camp compatibility with Apple's reliable Magic Keyboard. Clean Grade A unit tested by Sky Gadgets.",
+    "description": "$42",
     "specs": {
-      "Processor": "2.0GHz Quad-Core Intel Core i5 (10th Gen)",
-      "Memory (RAM)": "16GB 3733MHz LPDDR4X",
-      "Storage": "512GB / 1TB PCIe SSD",
-      "Display": "13.3\" Retina 500 nits",
-      "Ports": "4x Thunderbolt 3 (USB-C)",
-      "Condition": "UK Used – Grade A",
-      "Warranty": "3 Months Sky Gadgets Warranty"
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["anker-7in1-usbc-hub", "tomtoc-360-sleeve"],
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
     "reviews": []
   },
   {
-    "id": "macbook-air-m2-13",
-    "sku": "SKY-MBA-M2",
-    "title": "Apple MacBook Air 13.6\" M2 Chip Liquid Retina (8GB/16GB RAM, 256GB – 512GB SSD)",
-    "shortTitle": "Apple MacBook Air 13.6\" M2 Liquid Retina",
-    "brand": "Apple",
-    "category": "laptops",
-    "categoryLabel": "LAPTOPS & MACBOOKS",
-    "subcategory": "macbooks",
-    "condition": "UK Used / Brand New",
-    "price": 1350000,
-    "oldPrice": 1480000,
-    "discount": 9,
-    "rating": 4.9,
-    "reviewsCount": 31,
-    "badge": "TOP RATED",
-    "isFlashDeal": true,
-    "isBudgetPick": false,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 7,
-    "images": [
-      { "src": "assets/images/macbook-silver-m3.jpg", "label": "3/4 Silver View" },
-      { "src": "assets/images/macbook-front.jpg", "label": "Front Display" },
-      { "src": "assets/images/macbook-keyboard.jpg", "label": "Magic Keyboard" },
-      { "src": "assets/images/macbook-closed.svg", "label": "Ultra-Thin Closed Lid" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "8GB RAM / 256GB SSD", "priceDelta": 0 },
-        { "label": "16GB RAM / 256GB SSD", "priceDelta": 130000 },
-        { "label": "16GB RAM / 512GB SSD", "priceDelta": 260000 }
-      ],
-      "colors": [
-        { "name": "Midnight", "hex": "#1E293B" },
-        { "name": "Silver", "hex": "#CBD5E1" },
-        { "name": "Starlight", "hex": "#E5DDD3" },
-        { "name": "Space Gray", "hex": "#4B5563" }
-      ],
-      "conditions": [
-        { "label": "UK Used – Mint Grade A", "priceDelta": 0 },
-        { "label": "Brand New Factory Sealed", "priceDelta": 220000 }
-      ]
-    },
-    "keyFeatures": [
-      "Redesigned ultra-thin flat-edge aluminum enclosure (just 11.3mm thin)",
-      "13.6-inch Liquid Retina Display supporting 1 billion colors",
-      "Dedicated MagSafe 3 fast-charging port + 2x Thunderbolt ports",
-      "1080p FaceTime HD Camera & Four-Speaker Spatial Audio"
-    ],
-    "description": "The sleek modern MacBook Air redesign powered by Apple's M2 chip. Featuring MagSafe 3 charging, a gorgeous 13.6-inch Liquid Retina screen, and whisper-quiet all-day battery performance. Available in clean UK Used or Brand New Sealed directly from Sky Gadgets.",
-    "specs": {
-      "Processor": "Apple M2 Chip (8-Core CPU, up to 10-Core GPU)",
-      "Memory (RAM)": "8GB / 16GB Unified Memory",
-      "Storage": "256GB / 512GB SSD",
-      "Display": "13.6\" Liquid Retina (2560 x 1664)",
-      "Charging": "MagSafe 3 + USB-C Fast Charge",
-      "Warranty": "Sky Gadgets + Apple Coverage"
-    },
-    "bundleIds": ["anker-7in1-usbc-hub", "tomtoc-360-sleeve"],
-    "reviews": [
-      { "name": "Precious E. (GRA, PH)", "rating": 5, "date": "1 week ago", "comment": "Bought the Midnight M2 Air for graphic design and school work. Super sleek and delivery took under 1 hour in PH." }
-    ]
-  },
-  {
-    "id": "macbook-pro-2021-14-m1pro",
-    "sku": "SKY-MBP21-14",
-    "title": "UK Used Apple MacBook Pro 14\" M1 Pro (16GB RAM, 512GB / 1TB SSD, 120Hz ProMotion)",
-    "shortTitle": "UK Used MacBook Pro 14\" M1 Pro 16GB/512GB",
+    "id": "macbook-pro-2020-m1",
+    "sku": "SKY-MACBOOKPRO",
+    "title": "Uk Used Macbook Pro 2020 M1 8gb Ram 256gb Ssd 13 Inches",
+    "shortTitle": "Uk Used Macbook Pro 2020 M1 8gb Ram 256gb Ssd 13 Inches",
     "brand": "Apple",
     "category": "laptops",
     "categoryLabel": "LAPTOPS & MACBOOKS",
     "subcategory": "macbooks",
     "condition": "UK Used – Grade A",
-    "price": 1620000,
-    "oldPrice": 1750000,
-    "discount": 7,
-    "rating": 5.0,
-    "reviewsCount": 24,
-    "badge": "PRO CHOICE",
+    "price": 960000,
+    "oldPrice": 1000000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
     "isFlashDeal": false,
-    "isBudgetPick": false,
-    "isTopRated": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
     "inStock": true,
-    "stockCount": 4,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/macbook-front.jpg", "label": "XDR Front View" },
-      { "src": "assets/images/macbook-angle.jpg", "label": "HDMI & SD Card Ports" },
-      { "src": "assets/images/macbook-keyboard.jpg", "label": "Pro Black Keyboard" },
-      { "src": "assets/images/macbook-closed.svg", "label": "Closed Aluminum Body" }
+      {
+        "src": "assets/images/catalog/macbook-pro-2020-m1-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2020-m1-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2020-m1-3.jpg",
+        "label": "Side & Detail View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "16GB RAM / 512GB SSD", "priceDelta": 0 },
-        { "label": "16GB RAM / 1TB SSD", "priceDelta": 160000 },
-        { "label": "32GB RAM / 1TB SSD", "priceDelta": 340000 }
+        {
+          "label": "8GB/256GB SSD",
+          "priceDelta": 0
+        },
+        {
+          "label": "8GB/512GB SSD",
+          "priceDelta": 50000
+        },
+        {
+          "label": "16GB/256GB SSD",
+          "priceDelta": 90000
+        },
+        {
+          "label": "16GB/512GB SSD",
+          "priceDelta": 190000
+        },
+        {
+          "label": "16GB/1TB SSD",
+          "priceDelta": 260000
+        }
       ],
       "colors": [
-        { "name": "Space Gray", "hex": "#4B5563" },
-        { "name": "Silver", "hex": "#CBD5E1" }
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
       ]
     },
     "keyFeatures": [
-      "Apple M1 Pro Chip with 14-Core GPU for 4K ProRes editing & heavy coding",
-      "14.2\" Liquid Retina XDR Mini-LED Display with 120Hz ProMotion",
-      "Full Pro Ports: HDMI, SDXC Card Reader, MagSafe 3 & 3x Thunderbolt 4",
-      "Six-speaker high-fidelity sound system with force-cancelling woofers"
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "The undisputed powerhouse for Nigerian software engineers, cinematographers, and 3D designers. The 14-inch MacBook Pro M1 Pro brings back HDMI and SD card slots alongside a jaw-dropping 120Hz Mini-LED display.",
+    "description": "$43",
     "specs": {
-      "Processor": "Apple M1 Pro (8/10-Core CPU, 14/16-Core GPU)",
-      "Memory (RAM)": "16GB / 32GB Unified Memory",
-      "Storage": "512GB / 1TB Ultra-Fast SSD",
-      "Display": "14.2\" Liquid Retina XDR 120Hz (1600 nits peak)",
-      "Ports": "HDMI, SDXC, MagSafe 3, 3x Thunderbolt 4",
-      "Warranty": "3 Months Sky Gadgets Warranty"
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["tomtoc-360-sleeve", "anker-65w-gan-charger"],
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
     "reviews": []
   },
   {
-    "id": "macbook-pro-m4-pro-14",
-    "sku": "SKY-MBP-M4P",
-    "title": "Apple MacBook Pro 14\" M4 Pro Chip (24GB Unified RAM, 512GB / 1TB SSD, Space Black)",
-    "shortTitle": "Apple MacBook Pro 14\" M4 Pro 24GB/512GB",
+    "id": "macbook-pro-2020-i5-1tb",
+    "sku": "SKY-MACBOOKPRO",
+    "title": "Uk Used MacBook Pro 2020 Core i5 16gb Ram 1TB Touch Bar 13 Inches",
+    "shortTitle": "Uk Used MacBook Pro 2020 Core i5 16gb Ram 1TB Touch Bar 13...",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "UK Used – Grade A",
+    "price": 815000,
+    "oldPrice": 840000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-pro-2020-i5-1tb-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2020-i5-1tb-2.jpg",
+        "label": "Angle / Color View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Intel Core i5 Processor: Delivers dependable processing power for productivity, multitasking and everyday professional workloads.",
+      "16GB RAM: Supports smooth multitasking and efficient switching between applications.",
+      "1TB SSD Storage: Provides ample space for files, software and media, with fast storage performance.",
+      "13-Inch Retina Display: Produces sharp images, detailed visuals and vibrant colours.",
+      "Touch Bar: Offers convenient shortcuts and controls that adapt to the applications you use.",
+      "Backlit Keyboard: Makes typing comfortable in different lighting conditions."
+    ],
+    "description": "Key Features: Uk Used MacBook Pro 2020 Core i5 16gb Ram 1TB Touch Bar 13 Inches\nIntel Core i5 Processor: Delivers dependable processing power for productivity, multitasking and everyday professional workloads.\n16GB RAM: Supports smooth multitasking and efficient switching between applications.\n1TB SSD Storage: Provides ample space for files, software and media, with fast storage performance.\n13-Inch Retina Display: Produces sharp images, detailed visuals and vibrant colours.\nTouch Bar: Offers convenient shortcuts and controls that adapt to the applications you use.\nBacklit Keyboard: Makes typing comfortable in different lighting conditions.\nPremium Aluminium Design: Combines a sleek appearance with a portable and durable build.",
+    "specs": {
+      "Intel Core i5 Processor": "Delivers dependable processing power for productivity, multitasking and everyday professional workloads.",
+      "16GB RAM": "Supports smooth multitasking and efficient switching between applications.",
+      "1TB SSD Storage": "Provides ample space for files, software and media, with fast storage performance.",
+      "13-Inch Retina Display": "Produces sharp images, detailed visuals and vibrant colours.",
+      "Touch Bar": "Offers convenient shortcuts and controls that adapt to the applications you use.",
+      "Backlit Keyboard": "Makes typing comfortable in different lighting conditions.",
+      "Premium Aluminium Design": "Combines a sleek appearance with a portable and durable build.",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-pro-2021-m1-pro-14",
+    "sku": "SKY-MACBOOKPRO",
+    "title": "Uk Used Macbook Pro 2021 M1 Pro 16gb Ram 512gb Ssd 14 Inches",
+    "shortTitle": "Uk Used Macbook Pro 2021 M1 Pro 16gb Ram 512gb Ssd 14 Inches",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "UK Used – Grade A",
+    "price": 1139000,
+    "oldPrice": 1209000,
+    "discount": 6,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-pro-2021-m1-pro-14-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2021-m1-pro-14-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2021-m1-pro-14-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "16GB/512GB SSD",
+          "priceDelta": 0
+        },
+        {
+          "label": "16GB/1TB SSD",
+          "priceDelta": 281000
+        },
+        {
+          "label": "32GB/512GB SSD",
+          "priceDelta": 381000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-air-2022-m2",
+    "sku": "SKY-MACBOOKAIR",
+    "title": "Uk Used MacBook Air M2 chip 2022 13 Inch 8gb Ram 256gb SSD",
+    "shortTitle": "Uk Used MacBook Air M2 chip 2022 13 Inch 8gb Ram 256gb SSD",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "UK Used – Grade A",
+    "price": 1045000,
+    "oldPrice": 1075000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-air-2022-m2-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2022-m2-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2022-m2-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "8GB/256GB SSD",
+          "priceDelta": 0
+        },
+        {
+          "label": "8GB/512GB SSD",
+          "priceDelta": 135000
+        },
+        {
+          "label": "16GB/256GB SSD",
+          "priceDelta": 225000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Brand: Apple",
+      "Model: MacBook Air M2 2022",
+      "Condition: UK Used",
+      "Display: 13.6-Inch Liquid Retina Display",
+      "Processor: Apple M2 Chip",
+      "CPU: 8-Core CPU"
+    ],
+    "description": "Key Features: Uk Used MacBook Air M2 chip 2022 13 Inch 8gb Ram 256gb SSD\nBrand: Apple\nModel: MacBook Air M2 2022\nCondition: UK Used\nDisplay: 13.6-Inch Liquid Retina Display\nProcessor: Apple M2 Chip\nCPU: 8-Core CPU\nMemory: 8GB Unified RAM\nStorage: 256GB SSD\nGraphics: Integrated Apple GPU\nKeyboard: Backlit Magic Keyboard\nTrackpad: Force Touch Trackpad\nCharging: MagSafe 3\nConnectivity: Thunderbolt / USB 4",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-pro-2022-m2",
+    "sku": "SKY-MACBOOKPRO",
+    "title": "Uk Used Macbook pro M2 2022 8gb Ram 256gb Ssd 13 Inches",
+    "shortTitle": "Uk Used Macbook pro M2 2022 8gb Ram 256gb Ssd 13 Inches",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "UK Used – Grade A",
+    "price": 1190000,
+    "oldPrice": 1230000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-pro-2022-m2-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2022-m2-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2022-m2-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "8GB/256GB SSD",
+          "priceDelta": 0
+        },
+        {
+          "label": "8GB/512GB SSD",
+          "priceDelta": 45000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Brand: Apple",
+      "Model: MacBook Pro M2 2022",
+      "Condition: UK Used",
+      "Display: 13.3-Inch Retina Display",
+      "Processor: Apple M2 Chip",
+      "CPU: 8-Core CPU"
+    ],
+    "description": "Key Features: Uk Used Macbook pro M2 2022 8gb Ram 256gb Ssd 13 Inches\nBrand: Apple\nModel: MacBook Pro M2 2022\nCondition: UK Used\nDisplay: 13.3-Inch Retina Display\nProcessor: Apple M2 Chip\nCPU: 8-Core CPU\nMemory: 8GB Unified RAM\nStorage: 256GB SSD\nGraphics: Integrated Apple GPU\nKeyboard: Backlit Magic Keyboard\nTouch Bar: Yes\nSecurity: Touch ID\nAudio: Stereo Speakers\nConnectivity: Thunderbolt / USB 4",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-air-2023-m3-15",
+    "sku": "SKY-MACBOOKAIR",
+    "title": "Uk Used MacBook Air M3 chip 2023 15 Inch 8gb Ram 256g Ssd",
+    "shortTitle": "Uk Used MacBook Air M3 chip 2023 15 Inch 8gb Ram 256g Ssd",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "UK Used – Grade A",
+    "price": 1500000,
+    "oldPrice": 1590000,
+    "discount": 6,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-air-2023-m3-15-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2023-m3-15-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2023-m3-15-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "8GB/512GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "16GB/512GB SSD",
+          "priceDelta": 300000
+        },
+        {
+          "label": "16GB/1TB",
+          "priceDelta": 390000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-pro-2024-m4-pro-14",
+    "sku": "SKY-MACBOOKPRO",
+    "title": "Apple Macbook Pro 2024 14 inches M4 Pro Chip 24GB Ram 512GB",
+    "shortTitle": "Apple Macbook Pro 2024 14 inches M4 Pro Chip 24GB Ram 512GB",
     "brand": "Apple",
     "category": "laptops",
     "categoryLabel": "LAPTOPS & MACBOOKS",
     "subcategory": "macbooks",
     "condition": "Brand New Sealed",
-    "price": 3250000,
-    "oldPrice": 3490000,
-    "discount": 7,
-    "rating": 5.0,
-    "reviewsCount": 11,
-    "badge": "NEW ARRIVAL",
+    "price": 3212055,
+    "oldPrice": 3274425,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
     "isFlashDeal": false,
     "isBudgetPick": false,
     "isTopRated": true,
     "inStock": true,
-    "stockCount": 3,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/macbook-angle.jpg", "label": "Space Black Profile" },
-      { "src": "assets/images/macbook-front.jpg", "label": "Liquid Retina XDR" },
-      { "src": "assets/images/macbook-keyboard.jpg", "label": "Backlit Keyboard" },
-      { "src": "assets/images/macbook-closed.svg", "label": "Closed Space Black" }
+      {
+        "src": "assets/images/catalog/macbook-pro-2024-m4-pro-14-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2024-m4-pro-14-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2024-m4-pro-14-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2024-m4-pro-14-3.jpg",
+        "label": "Alternate View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "24GB RAM / 512GB SSD", "priceDelta": 0 },
-        { "label": "24GB RAM / 1TB SSD", "priceDelta": 350000 }
+        {
+          "label": "512GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 627270
+        }
       ],
       "colors": [
-        { "name": "Space Black", "hex": "#18181B" },
-        { "name": "Silver", "hex": "#CBD5E1" }
+        {
+          "name": "Space Gray",
+          "hex": "#4B5563"
+        }
       ]
     },
     "keyFeatures": [
-      "Next-Gen Apple M4 Pro Chip built for Apple Intelligence & AI workloads",
-      "24GB Unified Memory standard with blazing memory bandwidth",
-      "3x Thunderbolt 5 Ports + HDMI + SDXC + MagSafe 3",
-      "12MP Center Stage Camera & Up to 22 Hours Battery Life"
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "Factory-sealed Apple MacBook Pro 14-inch powered by the formidable M4 Pro chip. Engineered for AI development, 8K video mastering, and uncompromising pro workflows, backed by 1-year official Apple warranty via Sky Gadgets.",
+    "description": "$43",
     "specs": {
-      "Processor": "Apple M4 Pro (12-Core CPU, 16-Core GPU)",
-      "Memory (RAM)": "24GB Unified Memory",
-      "Storage": "512GB / 1TB SSD",
-      "Display": "14.2\" Liquid Retina XDR 120Hz",
-      "Ports": "3x Thunderbolt 5, HDMI, SDXC, MagSafe 3",
-      "Condition": "Brand New Factory Sealed",
-      "Warranty": "1 Year Apple Limited Warranty"
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["tomtoc-360-sleeve", "airpods-pro-3"],
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
     "reviews": []
   },
   {
-    "id": "hp-elitebook-840-g7",
-    "sku": "SKY-HP-840G7",
-    "title": "UK Used HP EliteBook 840 G7 14\" Core i5 10th Gen (16GB RAM, 512GB SSD, Backlit)",
-    "shortTitle": "UK Used HP EliteBook 840 G7 16GB/512GB",
+    "id": "macbook-air-2025-m4-15",
+    "sku": "SKY-MACBOOKAIR",
+    "title": "Apple Macbook Air 2025 M4 24gb 15 Inches 512gb",
+    "shortTitle": "Apple Macbook Air 2025 M4 24gb 15 Inches 512gb",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "Brand New Sealed",
+    "price": 2740500,
+    "oldPrice": 2782500,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-air-2025-m4-15-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2025-m4-15-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2025-m4-15-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2025-m4-15-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "512GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#0F172A"
+        },
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Starlight",
+          "hex": "#E5DDD3"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-air-2026-m5-15",
+    "sku": "SKY-MACBOOKAIR",
+    "title": "Apple MacBook Air 15-inch M5 16gb Ram 512gb SSD (2026)",
+    "shortTitle": "Apple MacBook Air 15-inch M5 16gb Ram 512gb SSD (2026)",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "Brand New Sealed",
+    "price": 2055400,
+    "oldPrice": 2150000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-air-2026-m5-15-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2026-m5-15-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2026-m5-15-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2026-m5-15-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "512GB SSD",
+          "priceDelta": 0
+        },
+        {
+          "label": "1TB SSD",
+          "priceDelta": 774600
+        },
+        {
+          "label": "2TB SSD",
+          "priceDelta": 884600
+        },
+        {
+          "label": "4TB SSD",
+          "priceDelta": 1344600
+        }
+      ],
+      "colors": [
+        {
+          "name": "Sky Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Midnight",
+          "hex": "#0F172A"
+        },
+        {
+          "name": "Starlight",
+          "hex": "#E5DDD3"
+        },
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "hp-elitebook-840-aero-g8",
+    "sku": "SKY-HPELITEBOO",
+    "title": "Hp EliteBook 840 Aero G8 Intel Corei7 1165G7 16gb ram 512gb ssd Win11 Pro 14.0Inches FHD",
+    "shortTitle": "Hp EliteBook 840 Aero G8 Intel Corei7 1165G7 16gb ram 512gb...",
     "brand": "HP",
     "category": "laptops",
     "categoryLabel": "LAPTOPS & MACBOOKS",
     "subcategory": "uk-used-laptops",
-    "condition": "UK Used – Grade A",
-    "price": 485000,
-    "oldPrice": 540000,
-    "discount": 10,
-    "rating": 4.8,
-    "reviewsCount": 37,
+    "condition": "Brand New / Clean",
+    "price": 1073500,
+    "oldPrice": 1130000,
+    "discount": 5,
+    "rating": 4.9,
+    "reviewsCount": 12,
     "badge": "BEST SELLER",
     "isFlashDeal": true,
-    "isBudgetPick": true,
+    "isBudgetPick": false,
     "isTopRated": true,
     "inStock": true,
-    "stockCount": 14,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/laptop-hp-elitebook.jpg", "label": "Front 3/4 View" },
-      { "src": "assets/images/macbook-keyboard.jpg", "label": "Backlit Keyboard Detail" },
-      { "src": "assets/images/macbook-closed.svg", "label": "Aluminum Lid Finish" }
+      {
+        "src": "assets/images/catalog/hp-elitebook-840-aero-g8-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/hp-elitebook-840-aero-g8-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/hp-elitebook-840-aero-g8-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/hp-elitebook-840-aero-g8-3.jpg",
+        "label": "Alternate View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "8GB RAM / 256GB SSD", "priceDelta": -55000 },
-        { "label": "16GB RAM / 512GB SSD", "priceDelta": 0 },
-        { "label": "16GB RAM / 1TB SSD", "priceDelta": 75000 }
+        {
+          "label": "16gb RAM 512gb SSD",
+          "priceDelta": 0
+        }
       ],
       "colors": [
-        { "name": "Natural Silver", "hex": "#CBD5E1" }
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        }
       ]
     },
     "keyFeatures": [
-      "10th Gen Intel Core i5 vPro Processor with Windows 11 Pro pre-installed",
-      "CNC-machined all-aluminum silver executive body — ultra-durable",
-      "14-inch Full HD Anti-Glare IPS Display + Bang & Olufsen Audio",
-      "Backlit Keyboard, Fingerprint Reader, USB-C & Full-Size HDMI"
+      "Model: HP EliteBook 840 Aero G8",
+      "Processor: Intel® Core™ i7-1165G7 (11th Generation, up to 4.70GHz)",
+      "Memory: 16GB DDR4 RAM",
+      "Storage: 512GB PCIe NVMe SSD",
+      "Display: 14-inch Full HD (1920 × 1080) Anti-Glare Display",
+      "Graphics: Intel® Iris® Xe Graphics"
     ],
-    "description": "Nigeria's #1 executive and student Windows laptop! The UK Used HP EliteBook 840 G7 combines sleek aluminum looks, enterprise-grade durability, Bang & Olufsen audio, and snappy 16GB/512GB NVMe speed under ₦500k.",
+    "description": "Key Specifications:\nModel: HP EliteBook 840 Aero G8\nProcessor: Intel® Core™ i7-1165G7 (11th Generation, up to 4.70GHz)\nMemory: 16GB DDR4 RAM\nStorage: 512GB PCIe NVMe SSD\nDisplay: 14-inch Full HD (1920 × 1080) Anti-Glare Display\nGraphics: Intel® Iris® Xe Graphics\nOperating System: Windows 11 Pro\nConnectivity: Wi-Fi 6, Bluetooth 5.2, Thunderbolt™ 4, USB Type-A, HDMI, Audio Combo Jack\nFeatures: Fingerprint Reader, Backlit Keyboard, HD Webcam, Enterprise Security\nIdeal For: Executives, Business Professionals, Corporate Users, Remote Work, Office Productivity, and Everyday Business Computing. Explore Further",
     "specs": {
-      "Processor": "Intel Core i5-10310U (10th Gen)",
-      "Memory (RAM)": "16GB DDR4 (Upgradable to 64GB)",
-      "Storage": "512GB NVMe PCIe SSD",
-      "Display": "14\" FHD (1920x1080) IPS Anti-Glare",
-      "OS": "Windows 11 Pro Activated",
-      "Condition": "UK Used – Grade A Clean",
-      "Warranty": "3 Months Sky Gadgets Warranty"
+      "Model": "HP EliteBook 840 Aero G8",
+      "Processor": "Intel® Core™ i7-1165G7 (11th Generation, up to 4.70GHz)",
+      "Memory": "16GB DDR4 RAM",
+      "Storage": "512GB PCIe NVMe SSD",
+      "Display": "14-inch Full HD (1920 × 1080) Anti-Glare Display",
+      "Graphics": "Intel® Iris® Xe Graphics",
+      "Operating System": "Windows 11 Pro",
+      "Connectivity": "Wi-Fi 6, Bluetooth 5.2, Thunderbolt™ 4, USB Type-A, HDMI, Audio Combo Jack",
+      "Brand": "HP",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["tomtoc-360-sleeve", "anker-65w-gan-charger"],
-    "reviews": [
-      { "name": "Blessing M. (Choba, PH)", "rating": 5, "date": "5 days ago", "comment": "Got this for my final year project at Uniport. Very fast, clean screen, battery lasts 6+ hours. Thank you Sky Gadgets!" }
-    ]
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
   },
   {
-    "id": "dell-xps-13-9310",
-    "sku": "SKY-DELL-XPS13",
-    "title": "UK Used Dell XPS 13 9310 Core i7 11th Gen (16GB RAM, 512GB SSD, InfinityEdge Touch)",
-    "shortTitle": "UK Used Dell XPS 13 9310 Core i7 16GB/512GB",
+    "id": "dell-xps-13-9315",
+    "sku": "SKY-DELLXPS139",
+    "title": "Dell XPS 13 9315 2-in-1 Intel Core Ultra i7-1250U Processor 16GB LPDDR5 512GB PCIe Windows 11 Pro 13-Inch",
+    "shortTitle": "Dell XPS 13 9315 2-in-1 Intel Core Ultra i7-1250U Processor...",
     "brand": "Dell",
     "category": "laptops",
     "categoryLabel": "LAPTOPS & MACBOOKS",
     "subcategory": "uk-used-laptops",
-    "condition": "UK Used – Grade A",
-    "price": 740000,
-    "oldPrice": 820000,
-    "discount": 10,
+    "condition": "Brand New Sealed",
+    "price": 3157350,
+    "oldPrice": 3255000,
+    "discount": 3,
     "rating": 4.9,
-    "reviewsCount": 19,
-    "badge": "DEALS OF THE MONTH",
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
     "isFlashDeal": false,
-    "isBudgetPick": true,
-    "isTopRated": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
     "inStock": true,
-    "stockCount": 6,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/laptop-dell-xps.jpg", "label": "InfinityEdge Front" },
-      { "src": "assets/images/macbook-closed.svg", "label": "CNC Aluminum Chassis" }
+      {
+        "src": "assets/images/catalog/dell-xps-13-9315-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/dell-xps-13-9315-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/dell-xps-13-9315-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/dell-xps-13-9315-3.jpg",
+        "label": "Alternate View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "16GB RAM / 512GB SSD", "priceDelta": 0 },
-        { "label": "16GB RAM / 1TB SSD", "priceDelta": 90000 }
+        {
+          "label": "16GB/512GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "16GB/1TB",
+          "priceDelta": 282480
+        },
+        {
+          "label": "16GB/2TB",
+          "priceDelta": 702591
+        }
       ],
       "colors": [
-        { "name": "Platinum Silver / Carbon", "hex": "#94A3B8" }
+        {
+          "name": "Sky Finish",
+          "hex": "#475569"
+        }
       ]
     },
     "keyFeatures": [
-      "11th Gen Intel Core i7-1185G7 with Intel Iris Xe Graphics",
-      "Borderless 13.4\" FHD+ 16:10 InfinityEdge Touchscreen Display",
-      "CNC-machined aluminum & woven carbon-fiber palm rest",
-      "Dual Thunderbolt 4 Ports + Windows Hello Face & Fingerprint Unlock"
+      "Dell XPS 13 9315 2-in-1 Detachable",
+      "12th Gen Intel® Core™ i7-1250U Processor",
+      "10 Cores",
+      "Up to 4.70GHz Processing Speed",
+      "16GB LPDDR5 RAM",
+      "Onboard Memory – Non-Upgradeable"
     ],
-    "description": "The gold standard of Windows ultrabooks. With virtually zero screen bezels, aerospace-grade carbon fiber palm rest, and blazing 11th Gen Core i7 performance, the Dell XPS 13 9310 turns heads in every boardroom.",
+    "description": "Key Features: Dell XPS 13 9315\nDell XPS 13 9315 2-in-1 Detachable\n12th Gen Intel® Core™ i7-1250U Processor\n10 Cores\nUp to 4.70GHz Processing Speed\n16GB LPDDR5 RAM\nOnboard Memory – Non-Upgradeable\n512GB PCIe NVMe M.2 SSD\nStorage Upgrade Support\n13-inch 3K+ Touchscreen Display\n2880×1920 Resolution\nIPS High-Resolution Panel\nIntel® Iris® Xe Graphics\nDetachable 2-in-1 Tablet + Keyboard Design\nDetachable Backlit Keyboard\nFingerprint Reader\nWindows 11 Pro\nPremium Sky Finish\nUltra-Portable Professional Design\nIdeal for Executives, Consultants & Field Users\n1-Year Warranty\nPN: D4NKH1\nView more",
     "specs": {
-      "Processor": "Intel Core i7-1185G7 (11th Gen)",
-      "Memory (RAM)": "16GB LPDDR4x",
-      "Storage": "512GB / 1TB NVMe SSD",
-      "Display": "13.4\" FHD+ (1920x1200) InfinityEdge",
-      "OS": "Windows 11 Pro",
-      "Warranty": "3 Months Sky Gadgets Warranty"
+      "Brand": "Dell",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["anker-7in1-usbc-hub", "tomtoc-360-sleeve"],
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
     "reviews": []
   },
   {
-    "id": "lenovo-thinkpad-x1-carbon-g9",
-    "sku": "SKY-LEN-X1G9",
-    "title": "UK Used Lenovo ThinkPad X1 Carbon Gen 9 Core i7 11th Gen (16GB RAM, 512GB SSD)",
-    "shortTitle": "UK Used ThinkPad X1 Carbon Gen 9 i7 16GB",
+    "id": "lenovo-thinkpad-t14s-gen2",
+    "sku": "SKY-LENOVOTHIN",
+    "title": "Lenovo ThinkPad T14s Gen 2 Intel Core i5-1145G7  14-inch FHD  Win 10 Pro",
+    "shortTitle": "Lenovo ThinkPad T14s Gen 2 Intel Core i5-1145G7  14-inch FHD...",
     "brand": "Lenovo",
     "category": "laptops",
     "categoryLabel": "LAPTOPS & MACBOOKS",
     "subcategory": "uk-used-laptops",
-    "condition": "UK Used – Grade A",
-    "price": 695000,
-    "oldPrice": 780000,
-    "discount": 11,
-    "rating": 4.8,
-    "reviewsCount": 16,
-    "badge": "BUDGET PICK",
-    "isFlashDeal": false,
-    "isBudgetPick": true,
-    "isTopRated": false,
-    "inStock": true,
-    "stockCount": 5,
-    "images": [
-      { "src": "assets/images/laptop-dell-xps.jpg", "label": "Front 3/4 View" },
-      { "src": "assets/images/macbook-keyboard.jpg", "label": "Legendary Keyboard" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "16GB RAM / 512GB SSD", "priceDelta": 0 },
-        { "label": "16GB RAM / 1TB SSD", "priceDelta": 85000 }
-      ],
-      "colors": [
-        { "name": "Carbon Black", "hex": "#18181B" }
-      ]
-    },
-    "keyFeatures": [
-      "Featherweight 1.13kg military-tested carbon fiber chassis",
-      "World-famous ThinkPad backlit spill-resistant keyboard",
-      "14-inch 16:10 WUXGA IPS Display with Dolby Atmos 4-speaker system",
-      "2x Thunderbolt 4, 2x USB-A & Full HDMI — no dongles required"
-    ],
-    "description": "Engineered for developers, accountants, and executives who type all day. Ultra-light, rock-solid MIL-STD durability, and rich port selection.",
-    "specs": {
-      "Processor": "Intel Core i7-1165G7 (11th Gen)",
-      "Memory (RAM)": "16GB LPDDR4x",
-      "Storage": "512GB NVMe SSD",
-      "Display": "14\" 16:10 IPS Anti-Glare",
-      "Weight": "1.13 kg",
-      "Warranty": "3 Months Sky Gadgets Warranty"
-    },
-    "bundleIds": ["tomtoc-360-sleeve", "anker-65w-gan-charger"],
-    "reviews": []
-  },
-  {
-    "id": "iphone-17-pro-max",
-    "sku": "SKY-IP17PM",
-    "title": "Apple iPhone 17 Pro Max 256GB / 512GB / 1TB (Brand New Sealed – Physical SIM & eSIM)",
-    "shortTitle": "Apple iPhone 17 Pro Max (256GB – 1TB)",
-    "brand": "Apple",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "iphones",
-    "condition": "Brand New Sealed",
-    "price": 2350000,
-    "oldPrice": 2500000,
-    "discount": 6,
-    "rating": 5.0,
-    "reviewsCount": 27,
-    "badge": "NEW ARRIVAL",
-    "isFlashDeal": true,
-    "isBudgetPick": false,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 8,
-    "images": [
-      { "src": "assets/images/iphone-17-pro.jpg", "label": "Front & Triple Pro Camera" },
-      { "src": "assets/images/iphone-14-pro-purple.jpg", "label": "Dynamic Island & Rear Glass" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "256GB", "priceDelta": 0 },
-        { "label": "512GB", "priceDelta": 320000 },
-        { "label": "1TB", "priceDelta": 680000 }
-      ],
-      "colors": [
-        { "name": "Desert Titanium", "hex": "#C2A58A" },
-        { "name": "Natural Titanium", "hex": "#9CA3AF" },
-        { "name": "Black Titanium", "hex": "#1F2937" },
-        { "name": "White Titanium", "hex": "#F1F5F9" }
-      ],
-      "conditions": [
-        { "label": "Brand New Sealed (Physical + eSIM)", "priceDelta": 0 },
-        { "label": "Brand New Sealed (eSIM Only)", "priceDelta": -90000 }
-      ]
-    },
-    "keyFeatures": [
-      "6.9-inch Super Retina XDR ProMotion 120Hz OLED Display",
-      "Next-Gen A19 Pro Chip with Hardware Ray Tracing & Apple Intelligence",
-      "Triple 48MP Pro Camera System with 4K 120fps Dolby Vision Video",
-      "Aerospace-Grade Titanium Frame + USB-C 10Gbps Fast Transfer",
-      "Factory Unlocked Worldwide — Works with MTN, Airtel, Glo & 9mobile 5G"
-    ],
-    "description": "Own the pinnacle of mobile technology with the factory-sealed Apple iPhone 17 Pro Max from Sky Gadgets. Guaranteed 100% genuine non-active Apple unit with valid serial verification before payment. Available for instant pickup in Port Harcourt (Choba) or insured nationwide delivery.",
-    "specs": {
-      "Display": "6.9\" Super Retina XDR OLED, 120Hz",
-      "Chip": "Apple A19 Pro",
-      "Cameras": "48MP Main + 48MP Ultra Wide + 48MP Telephoto",
-      "SIM": "Factory Unlocked (Physical SIM + eSIM / eSIM)",
-      "Charging": "USB-C Fast Charge + 25W MagSafe",
-      "Condition": "Brand New Non-Active Sealed",
-      "Warranty": "1 Year Official Apple Warranty"
-    },
-    "bundleIds": ["apple-20w-adapter", "airpods-pro-3"],
-    "reviews": [
-      { "name": "Samuel W. (Port Harcourt)", "rating": 5, "date": "1 week ago", "comment": "Verified the serial on Apple's site right at Sky Gadgets before paying. Genuine factory sealed phone, zero stories." }
-    ]
-  },
-  {
-    "id": "iphone-16-pro-max",
-    "sku": "SKY-IP16PM",
-    "title": "Apple iPhone 16 Pro Max 256GB / 512GB (Brand New & Clean UK Used – Titanium)",
-    "shortTitle": "Apple iPhone 16 Pro Max 256GB Titanium",
-    "brand": "Apple",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "iphones",
-    "condition": "Brand New / UK Used",
-    "price": 1890000,
-    "oldPrice": 2050000,
-    "discount": 8,
+    "condition": "Brand New / Clean",
+    "price": 995000,
+    "oldPrice": 1045000,
+    "discount": 5,
     "rating": 4.9,
-    "reviewsCount": 39,
-    "badge": "BEST SELLER",
-    "isFlashDeal": true,
-    "isBudgetPick": false,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 10,
-    "images": [
-      { "src": "assets/images/iphone-17-pro.jpg", "label": "Desert Titanium Front & Back" },
-      { "src": "assets/images/iphone-14-pro-purple.jpg", "label": "Pro Camera Detail" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "256GB", "priceDelta": 0 },
-        { "label": "512GB", "priceDelta": 260000 },
-        { "label": "1TB", "priceDelta": 540000 }
-      ],
-      "colors": [
-        { "name": "Desert Titanium", "hex": "#C2A58A" },
-        { "name": "Black Titanium", "hex": "#1F2937" },
-        { "name": "Natural Titanium", "hex": "#9CA3AF" }
-      ],
-      "conditions": [
-        { "label": "Brand New Sealed", "priceDelta": 0 },
-        { "label": "UK Used – Grade A (95%+ Battery)", "priceDelta": -240000 }
-      ]
-    },
-    "keyFeatures": [
-      "6.9-inch Super Retina XDR 120Hz Display with ultra-thin borders",
-      "Apple A18 Pro Chip + Dedicated Camera Control Button",
-      "48MP Fusion Camera + 5x Telephoto Optical Zoom",
-      "All-day flagship battery life with MagSafe & USB-C charging"
-    ],
-    "description": "Sleek Grade 5 Titanium meets pro-grade photography. Order the iPhone 16 Pro Max in Brand New Factory Sealed or Mint UK Used directly from Sky Gadgets with verified Face ID, True Tone, and battery health.",
-    "specs": {
-      "Display": "6.9\" Super Retina XDR OLED, 120Hz",
-      "Chip": "Apple A18 Pro",
-      "Storage": "256GB / 512GB / 1TB",
-      "Battery": "Up to 33 Hours Video Playback",
-      "Condition": "Brand New Sealed / UK Used Grade A",
-      "Warranty": "Sky Gadgets Verified Guarantee"
-    },
-    "bundleIds": ["apple-20w-adapter", "airpods-pro-2"],
-    "reviews": []
-  },
-  {
-    "id": "iphone-16-standard",
-    "sku": "SKY-IP16",
-    "title": "Apple iPhone 16 128GB / 256GB (Brand New Factory Sealed – Ultramarine / Black)",
-    "shortTitle": "Apple iPhone 16 128GB / 256GB Sealed",
-    "brand": "Apple",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "iphones",
-    "condition": "Brand New Sealed",
-    "price": 1195000,
-    "oldPrice": 1290000,
-    "discount": 7,
-    "rating": 4.9,
-    "reviewsCount": 22,
-    "badge": "HOT DEAL",
-    "isFlashDeal": false,
-    "isBudgetPick": false,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 12,
-    "images": [
-      { "src": "assets/images/iphone-16-lineup.jpg", "label": "Ultramarine & Black Lineup" },
-      { "src": "assets/images/iphone-13-11-clean.jpg", "label": "Side-by-Side Front View" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "128GB", "priceDelta": 0 },
-        { "label": "256GB", "priceDelta": 165000 }
-      ],
-      "colors": [
-        { "name": "Ultramarine", "hex": "#4F46E5" },
-        { "name": "Black", "hex": "#18181B" },
-        { "name": "Teal", "hex": "#0D9488" },
-        { "name": "White", "hex": "#F8FAFC" }
-      ]
-    },
-    "keyFeatures": [
-      "Apple A18 Chip built from the ground up for Apple Intelligence",
-      "Action Button + Camera Control tactile side button",
-      "48MP Fusion Camera with Macro Photography & Spatial Video",
-      "Color-infused Aerospace-grade Aluminum + Ceramic Shield"
-    ],
-    "description": "Fast, vibrant, and future-proof. The iPhone 16 delivers A18 speed, USB-C convenience, and stunning vertical dual-camera photography at a much sharper price than the Pro line.",
-    "specs": {
-      "Display": "6.1\" Super Retina XDR OLED",
-      "Chip": "Apple A18",
-      "Storage": "128GB / 256GB",
-      "Charging": "USB-C + MagSafe",
-      "Warranty": "1 Year Apple Limited Warranty"
-    },
-    "bundleIds": ["apple-20w-adapter", "airpods-4-anc"],
-    "reviews": []
-  },
-  {
-    "id": "iphone-15-pro-max",
-    "sku": "SKY-IP15PM",
-    "title": "UK Used Apple iPhone 15 Pro Max 256GB / 512GB (Natural Titanium – Clean Grade A)",
-    "shortTitle": "UK Used iPhone 15 Pro Max 256GB Titanium",
-    "brand": "Apple",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "iphones",
-    "condition": "UK Used – Grade A",
-    "price": 1280000,
-    "oldPrice": 1420000,
-    "discount": 10,
-    "rating": 4.9,
-    "reviewsCount": 46,
-    "badge": "DEALS OF THE MONTH",
-    "isFlashDeal": true,
-    "isBudgetPick": false,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 7,
-    "images": [
-      { "src": "assets/images/iphone-17-pro.jpg", "label": "Titanium Front & Back" },
-      { "src": "assets/images/iphone-14-pro-purple.jpg", "label": "Pro Camera View" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "256GB", "priceDelta": 0 },
-        { "label": "512GB", "priceDelta": 190000 }
-      ],
-      "colors": [
-        { "name": "Natural Titanium", "hex": "#9CA3AF" },
-        { "name": "Blue Titanium", "hex": "#334155" },
-        { "name": "Black Titanium", "hex": "#18181B" }
-      ],
-      "conditions": [
-        { "label": "UK Used – Grade A (eSIM)", "priceDelta": 0 },
-        { "label": "UK Used – Physical SIM + eSIM", "priceDelta": 95000 }
-      ]
-    },
-    "keyFeatures": [
-      "Brushed Titanium frame — lighter and stronger than stainless steel",
-      "Apple A17 Pro 3nm Chip + USB-C Fast Data Transfer",
-      "5x Telephoto Periscope Camera & Customizable Action Button",
-      "100% Original Screen, Face ID, True Tone & 90%+ Battery Health"
-    ],
-    "description": "Get flagship Titanium power and USB-C convenience at massive savings! Every UK Used iPhone 15 Pro Max at Sky Gadgets is strictly non-refurbished, water-seal intact, with verified original parts.",
-    "specs": {
-      "Display": "6.7\" Super Retina XDR 120Hz",
-      "Chip": "Apple A17 Pro",
-      "Storage": "256GB / 512GB",
-      "Battery Health": "90% – 98% Verified Original",
-      "Warranty": "Sky Gadgets 30-Day Replacement Guarantee"
-    },
-    "bundleIds": ["apple-20w-adapter", "airpods-pro-2"],
-    "reviews": []
-  },
-  {
-    "id": "iphone-15-clean",
-    "sku": "SKY-IP15",
-    "title": "UK Used Apple iPhone 15 128GB / 256GB (Dynamic Island, USB-C – Clean Grade A)",
-    "shortTitle": "UK Used iPhone 15 128GB Dynamic Island",
-    "brand": "Apple",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "iphones",
-    "condition": "UK Used – Grade A",
-    "price": 835000,
-    "oldPrice": 920000,
-    "discount": 9,
-    "rating": 4.8,
-    "reviewsCount": 31,
-    "badge": "BUDGET PICK",
-    "isFlashDeal": false,
-    "isBudgetPick": true,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 9,
-    "images": [
-      { "src": "assets/images/iphone-16-lineup.jpg", "label": "Blue & Black View" },
-      { "src": "assets/images/iphone-13-11-clean.jpg", "label": "Clean Front & Rear" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "128GB", "priceDelta": 0 },
-        { "label": "256GB", "priceDelta": 115000 }
-      ],
-      "colors": [
-        { "name": "Blue", "hex": "#3B82F6" },
-        { "name": "Black", "hex": "#18181B" },
-        { "name": "Pink", "hex": "#F472B6" }
-      ]
-    },
-    "keyFeatures": [
-      "Dynamic Island + Matte Textured Back Glass",
-      "48MP Main Camera with 2x Optical-Quality Telephoto",
-      "USB-C Charging — use the same cable as your MacBook & iPad",
-      "Factory Unlocked, Clean Grade A with 90%+ Battery Health"
-    ],
-    "description": "One of the smartest iPhone buys under ₦1,000,000! Dynamic Island, USB-C charging, and a crisp 48MP camera — carefully inspected and sold with confidence by Sky Gadgets.",
-    "specs": {
-      "Display": "6.1\" Super Retina XDR OLED",
-      "Chip": "Apple A16 Bionic",
-      "Storage": "128GB / 256GB",
-      "Charging": "USB-C + MagSafe",
-      "Warranty": "Sky Gadgets Warranty"
-    },
-    "bundleIds": ["apple-20w-adapter", "airpods-4-anc"],
-    "reviews": []
-  },
-  {
-    "id": "iphone-14-pro-max",
-    "sku": "SKY-IP14PM",
-    "title": "UK Used Apple iPhone 14 Pro Max 128GB / 256GB (Deep Purple / Space Black – Clean)",
-    "shortTitle": "UK Used iPhone 14 Pro Max 256GB Deep Purple",
-    "brand": "Apple",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "iphones",
-    "condition": "UK Used – Grade A",
-    "price": 940000,
-    "oldPrice": 1040000,
-    "discount": 10,
-    "rating": 4.9,
-    "reviewsCount": 52,
-    "badge": "DEALS OF THE MONTH",
-    "isFlashDeal": true,
-    "isBudgetPick": true,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 8,
-    "images": [
-      { "src": "assets/images/iphone-14-pro-purple.jpg", "label": "Deep Purple Front & Back" },
-      { "src": "assets/images/iphone-17-pro.jpg", "label": "Triple Pro Camera Angle" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "128GB", "priceDelta": -70000 },
-        { "label": "256GB", "priceDelta": 0 },
-        { "label": "512GB", "priceDelta": 130000 }
-      ],
-      "colors": [
-        { "name": "Deep Purple", "hex": "#581C87" },
-        { "name": "Space Black", "hex": "#18181B" },
-        { "name": "Gold", "hex": "#D4A373" }
-      ]
-    },
-    "keyFeatures": [
-      "6.7-inch ProMotion 120Hz Always-On Super Retina XDR Display",
-      "Dynamic Island + 48MP Triple Pro Camera System",
-      "Surgical-grade stainless steel frame — iconic Deep Purple finish",
-      "Verified 100% Original Screen, Face ID & True Tone Active"
-    ],
-    "description": "Still one of Nigeria's most loved flagship iPhones under ₦1 Million! Huge 6.7-inch 120Hz screen, monster battery life, and crisp 48MP photos verified 100% authentic by Sky Gadgets.",
-    "specs": {
-      "Display": "6.7\" Super Retina XDR 120Hz",
-      "Chip": "Apple A16 Bionic",
-      "Storage": "128GB / 256GB / 512GB",
-      "Condition": "UK Used – Direct Foreign Clean",
-      "Warranty": "Sky Gadgets Verified Warranty"
-    },
-    "bundleIds": ["apple-20w-adapter", "airpods-pro-2"],
-    "reviews": [
-      { "name": "Emeka C. (Rumuokoro, PH)", "rating": 5, "date": "2 weeks ago", "comment": "Cleanest 14 Pro Max I've seen in Port Harcourt. Zero boosted battery, original screen, True Tone intact!" }
-    ]
-  },
-  {
-    "id": "iphone-13-clean",
-    "sku": "SKY-IP13",
-    "title": "UK Used Apple iPhone 13 128GB / 256GB (Factory Unlocked – Midnight / Starlight)",
-    "shortTitle": "UK Used iPhone 13 128GB Factory Unlocked",
-    "brand": "Apple",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "iphones",
-    "condition": "UK Used – Grade A",
-    "price": 495000,
-    "oldPrice": 550000,
-    "discount": 10,
-    "rating": 4.9,
-    "reviewsCount": 64,
-    "badge": "BEST SELLER",
-    "isFlashDeal": true,
-    "isBudgetPick": true,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 15,
-    "images": [
-      { "src": "assets/images/iphone-13-11-clean.jpg", "label": "Midnight & Starlight" },
-      { "src": "assets/images/iphone-16-lineup.jpg", "label": "Display Detail" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "128GB", "priceDelta": 0 },
-        { "label": "256GB", "priceDelta": 75000 }
-      ],
-      "colors": [
-        { "name": "Midnight", "hex": "#0F172A" },
-        { "name": "Starlight", "hex": "#F1F5F9" },
-        { "name": "Blue", "hex": "#2563EB" },
-        { "name": "Pink", "hex": "#F9A8D4" }
-      ]
-    },
-    "keyFeatures": [
-      "Super Retina XDR OLED 6.1\" Display — bright, sharp & vivid",
-      "A15 Bionic Chip with Cinematic Mode 4K Dolby Vision Video",
-      "Physical SIM + eSIM Factory Unlocked — ready for any network",
-      "Direct UK Used Grade A — never opened, never repaired"
-    ],
-    "description": "The undisputed value champion under ₦500k. Smooth iOS updates for years to come, cinematic camera quality, and reliable all-day battery verified at Sky Gadgets.",
-    "specs": {
-      "Display": "6.1\" Super Retina XDR OLED",
-      "Chip": "Apple A15 Bionic",
-      "Storage": "128GB / 256GB",
-      "Condition": "Direct UK Used – Grade A",
-      "Warranty": "Sky Gadgets Verified Guarantee"
-    },
-    "bundleIds": ["apple-20w-adapter", "airpods-4-anc"],
-    "reviews": []
-  },
-  {
-    "id": "iphone-11-clean",
-    "sku": "SKY-IP11",
-    "title": "UK Used Apple iPhone 11 64GB / 128GB (Factory Unlocked – Clean Battery 88%+)",
-    "shortTitle": "UK Used iPhone 11 128GB Factory Unlocked",
-    "brand": "Apple",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "iphones",
-    "condition": "UK Used – Grade A",
-    "price": 295000,
-    "oldPrice": 340000,
-    "discount": 13,
-    "rating": 4.8,
-    "reviewsCount": 58,
-    "badge": "BUDGET PICK",
-    "isFlashDeal": false,
-    "isBudgetPick": true,
-    "isTopRated": false,
-    "inStock": true,
-    "stockCount": 11,
-    "images": [
-      { "src": "assets/images/iphone-13-11-clean.jpg", "label": "Clean Front & Dual Camera" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "64GB", "priceDelta": -35000 },
-        { "label": "128GB", "priceDelta": 0 }
-      ],
-      "colors": [
-        { "name": "Black", "hex": "#18181B" },
-        { "name": "White", "hex": "#F8FAFC" },
-        { "name": "Purple", "hex": "#C084FC" }
-      ]
-    },
-    "keyFeatures": [
-      "6.1-inch Liquid Retina HD Display with True Tone",
-      "Dual 12MP Wide & Ultra Wide Cameras with Night Mode & 4K 60fps",
-      "Face ID Working 100%, Factory Unlocked Physical SIM + eSIM",
-      "Verified Non-Boosted Original Battery & Unrepaired Motherboard"
-    ],
-    "description": "Looking for a clean, affordable iPhone that won't give you issues? Our UK Used iPhone 11 stock is hand-picked with genuine Face ID, clean body, and honest unboosted battery health.",
-    "specs": {
-      "Display": "6.1\" Liquid Retina HD",
-      "Chip": "Apple A13 Bionic",
-      "Storage": "64GB / 128GB",
-      "Condition": "Direct UK Used – Grade A",
-      "Warranty": "Sky Gadgets Verified Guarantee"
-    },
-    "bundleIds": ["apple-20w-adapter", "airpods-4-anc"],
-    "reviews": []
-  },
-  {
-    "id": "samsung-s24-ultra",
-    "sku": "SKY-SAM-S24U",
-    "title": "Samsung Galaxy S24 Ultra 5G 256GB / 512GB (12GB RAM, Titanium Gray, S Pen)",
-    "shortTitle": "Samsung Galaxy S24 Ultra 5G 256GB Titanium",
-    "brand": "Samsung",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "samsung",
-    "condition": "Brand New / UK Used",
-    "price": 1390000,
-    "oldPrice": 1520000,
-    "discount": 9,
-    "rating": 4.9,
-    "reviewsCount": 25,
-    "badge": "TOP RATED",
-    "isFlashDeal": false,
-    "isBudgetPick": false,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 6,
-    "images": [
-      { "src": "assets/images/samsung-s24-ultra.jpg", "label": "Titanium Gray & S Pen" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "12GB / 256GB", "priceDelta": 0 },
-        { "label": "12GB / 512GB", "priceDelta": 195000 }
-      ],
-      "colors": [
-        { "name": "Titanium Gray", "hex": "#71717A" },
-        { "name": "Titanium Black", "hex": "#18181B" },
-        { "name": "Titanium Violet", "hex": "#5B21B6" }
-      ]
-    },
-    "keyFeatures": [
-      "200MP Quad Telephoto Camera with 100x Space Zoom & ProVisual Engine",
-      "Built-in S Pen Stylus + Galaxy AI Live Translate & Circle to Search",
-      "6.8\" Anti-Reflective QHD+ 120Hz Dynamic AMOLED 2X Display",
-      "Snapdragon 8 Gen 3 for Galaxy + 5000mAh All-Day Battery"
-    ],
-    "description": "The ultimate Android flagship smartphone with Titanium armor, built-in S Pen, and unmatched 200MP zoom photography.",
-    "specs": {
-      "Display": "6.8\" Dynamic AMOLED 2X 120Hz",
-      "Processor": "Snapdragon 8 Gen 3",
-      "RAM / Storage": "12GB RAM / 256GB or 512GB",
-      "Camera": "200MP Main + 50MP 5x + 10MP 3x + 12MP UW",
-      "Battery": "5000mAh 45W Fast Charge"
-    },
-    "bundleIds": ["anker-65w-gan-charger"],
-    "reviews": []
-  },
-  {
-    "id": "airpods-pro-3",
-    "sku": "SKY-APP-3",
-    "title": "Apple AirPods Pro 3 (USB-C MagSafe Case, Next-Gen Active Noise Cancellation)",
-    "shortTitle": "Apple AirPods Pro 3 (USB-C MagSafe ANC)",
-    "brand": "Apple",
-    "category": "airpods",
-    "categoryLabel": "AIRPODS & AUDIO",
-    "subcategory": "airpods",
-    "condition": "Brand New Sealed",
-    "price": 365000,
-    "oldPrice": 399000,
-    "discount": 9,
-    "rating": 5.0,
-    "reviewsCount": 28,
-    "badge": "NEW ARRIVAL",
-    "isFlashDeal": true,
-    "isBudgetPick": true,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 16,
-    "images": [
-      { "src": "assets/images/airpods-pro.jpg", "label": "AirPods Pro & MagSafe Case" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "Brand New Sealed (USB-C)", "priceDelta": 0 }
-      ],
-      "colors": [
-        { "name": "Gloss White", "hex": "#F8FAFC" }
-      ]
-    },
-    "keyFeatures": [
-      "Up to 2x Stronger Active Noise Cancellation & Adaptive Transparency",
-      "Personalized Spatial Audio with Dynamic Head Tracking",
-      "USB-C MagSafe Charging Case with Precision Finding Speaker",
-      "100% Original Apple — Valid Serial Number on CheckCoverage"
-    ],
-    "description": "Block out traffic, generator noise, and crowded hallways instantly. Genuine sealed Apple AirPods Pro 3 from Sky Gadgets — zero clones, 100% verifiable serial number.",
-    "specs": {
-      "Audio": "Active Noise Cancellation + Adaptive Audio",
-      "Charging": "USB-C, MagSafe & Apple Watch Charger",
-      "Battery": "Up to 30 Hours with Case",
-      "Resistance": "IP54 Dust, Sweat & Water Resistant",
-      "Authenticity": "100% Genuine Apple Sealed"
-    },
-    "bundleIds": ["apple-20w-adapter"],
-    "reviews": [
-      { "name": "Favour N. (Uniport)", "rating": 5, "date": "4 days ago", "comment": "Original Apple AirPods Pro! Noise cancellation cancels generator sound completely. Worth every kobo." }
-    ]
-  },
-  {
-    "id": "airpods-pro-2",
-    "sku": "SKY-APP-2",
-    "title": "Apple AirPods Pro 2nd Generation (H2 Chip, USB-C MagSafe Charging Case)",
-    "shortTitle": "Apple AirPods Pro 2nd Gen (USB-C)",
-    "brand": "Apple",
-    "category": "airpods",
-    "categoryLabel": "AIRPODS & AUDIO",
-    "subcategory": "airpods",
-    "condition": "Brand New Sealed",
-    "price": 285000,
-    "oldPrice": 320000,
-    "discount": 11,
-    "rating": 4.9,
-    "reviewsCount": 44,
-    "badge": "BEST SELLER",
-    "isFlashDeal": false,
-    "isBudgetPick": true,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 18,
-    "images": [
-      { "src": "assets/images/airpods-pro.jpg", "label": "Open MagSafe Case View" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "USB-C MagSafe (Sealed)", "priceDelta": 0 }
-      ],
-      "colors": [
-        { "name": "Gloss White", "hex": "#F8FAFC" }
-      ]
-    },
-    "keyFeatures": [
-      "Apple H2 Headphone Chip for rich bass & crystal-clear calls",
-      "Conversation Awareness automatically lowers volume when you speak",
-      "Touch volume swipe directly on the AirPods stem",
-      "100% Authentic Sealed — Never Refurbished, Never Clone"
-    ],
-    "description": "The iconic AirPods Pro 2nd Gen with USB-C MagSafe case. Seamless instant pairing across your iPhone, iPad, and MacBook.",
-    "specs": {
-      "Chip": "Apple H2",
-      "Charging": "USB-C + MagSafe Wireless",
-      "Battery": "6 hrs listening / 30 hrs total",
-      "Condition": "Brand New Factory Sealed"
-    },
-    "bundleIds": ["apple-20w-adapter"],
-    "reviews": []
-  },
-  {
-    "id": "airpods-4-anc",
-    "sku": "SKY-AP4-ANC",
-    "title": "Apple AirPods 4 with Active Noise Cancellation (USB-C Wireless Case)",
-    "shortTitle": "Apple AirPods 4 (Active Noise Cancellation)",
-    "brand": "Apple",
-    "category": "airpods",
-    "categoryLabel": "AIRPODS & AUDIO",
-    "subcategory": "airpods",
-    "condition": "Brand New Sealed",
-    "price": 235000,
-    "oldPrice": 265000,
-    "discount": 11,
-    "rating": 4.8,
-    "reviewsCount": 19,
-    "badge": "BUDGET PICK",
-    "isFlashDeal": false,
-    "isBudgetPick": true,
-    "isTopRated": false,
-    "inStock": true,
-    "stockCount": 14,
-    "images": [
-      { "src": "assets/images/airpods-pro.jpg", "label": "AirPods 4 & Case" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "Standard Edition", "priceDelta": -50000 },
-        { "label": "Active Noise Cancellation Edition", "priceDelta": 0 }
-      ],
-      "colors": [
-        { "name": "White", "hex": "#F8FAFC" }
-      ]
-    },
-    "keyFeatures": [
-      "Open-ear comfort now with Active Noise Cancellation",
-      "Apple H2 Chip + Voice Isolation for clear outdoor phone calls",
-      "Smallest, sleekest USB-C wireless charging case ever from Apple"
-    ],
-    "description": "Prefer open-ear earbuds without silicone tips? Apple AirPods 4 bring H2 sound quality and Active Noise Cancellation in an ultra-comfortable fit.",
-    "specs": {
-      "Chip": "Apple H2",
-      "Fit": "Open-Ear Contoured",
-      "Charging": "USB-C + Wireless",
-      "Condition": "Brand New Sealed"
-    },
-    "bundleIds": ["apple-20w-adapter"],
-    "reviews": []
-  },
-  {
-    "id": "airpods-max-usbc",
-    "sku": "SKY-APM-USBC",
-    "title": "Apple AirPods Max (USB-C Edition – Midnight / Starlight Over-Ear Headphones)",
-    "shortTitle": "Apple AirPods Max (USB-C Over-Ear)",
-    "brand": "Apple",
-    "category": "airpods",
-    "categoryLabel": "AIRPODS & AUDIO",
-    "subcategory": "airpods",
-    "condition": "Brand New Sealed",
-    "price": 840000,
-    "oldPrice": 910000,
-    "discount": 8,
-    "rating": 5.0,
     "reviewsCount": 12,
-    "badge": "TOP RATED",
+    "badge": "BUDGET PICK",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/lenovo-thinkpad-t14s-gen2-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/lenovo-thinkpad-t14s-gen2-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/lenovo-thinkpad-t14s-gen2-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/lenovo-thinkpad-t14s-gen2-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "8gb/256gb ssd",
+          "priceDelta": 0
+        },
+        {
+          "label": "8gb/512gb ssd",
+          "priceDelta": 75000
+        }
+      ],
+      "colors": [
+        {
+          "name": "STORM GREY",
+          "hex": "#64748B"
+        },
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Processor: Intel® Core™ i5-1145G7 (11th Gen), 2.60GHz base speed, up to 4.40GHz",
+      "Memory: 8GB LPDDR4x-4266 RAM (Onboard, Non-Upgradable)",
+      "Storage: 256GB PCIe® NVMe Opal 2.0 SSD",
+      "Display: 14-inch Full HD IPS (1920×1080)",
+      "Graphics: Intel® Iris® Xe Graphics",
+      "Keyboard: Backlit Keyboard"
+    ],
+    "description": "Key Features: ThinkPad T14s Gen 2\nProcessor: Intel® Core™ i5-1145G7 (11th Gen), 2.60GHz base speed, up to 4.40GHz\nMemory: 8GB LPDDR4x-4266 RAM (Onboard, Non-Upgradable)\nStorage: 256GB PCIe® NVMe Opal 2.0 SSD\nDisplay: 14-inch Full HD IPS (1920×1080)\nGraphics: Intel® Iris® Xe Graphics\nKeyboard: Backlit Keyboard\nSecurity: Fingerprint Reader\nWireless: Wi-Fi 6\nOperating System: Windows 10 Pro\nColor: Storm Grey\nModel: 20WM007YUS\nWarranty: 1 Year Warranty\nClick here to View More",
+    "specs": {
+      "Processor": "Intel® Core™ i5-1145G7 (11th Gen), 2.60GHz base speed, up to 4.40GHz",
+      "Memory": "8GB LPDDR4x-4266 RAM (Onboard, Non-Upgradable)",
+      "Storage": "256GB PCIe® NVMe Opal 2.0 SSD",
+      "Display": "14-inch Full HD IPS (1920×1080)",
+      "Graphics": "Intel® Iris® Xe Graphics",
+      "Keyboard": "Backlit Keyboard",
+      "Security": "Fingerprint Reader",
+      "Wireless": "Wi-Fi 6",
+      "Brand": "Lenovo",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-ipad-10th-gen",
+    "sku": "SKY-APPLEIPAD1",
+    "title": "Apple iPad 10th Gen WiFi 4gb 10.9 inches 256gb iPadOS 15 7606mAh",
+    "shortTitle": "Apple iPad 10th Gen WiFi 4gb 10.9 inches 256gb iPadOS 15 7606mAh",
+    "brand": "Apple",
+    "category": "ipads",
+    "categoryLabel": "APPLE IPADS",
+    "subcategory": "apple-ipads",
+    "condition": "Brand New Sealed",
+    "price": 764138,
+    "oldPrice": 782775,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "BUDGET PICK",
     "isFlashDeal": false,
     "isBudgetPick": true,
-    "isTopRated": true,
+    "isTopRated": false,
     "inStock": true,
-    "stockCount": 4,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/airpods-max.jpg", "label": "Midnight Over-Ear View" }
+      {
+        "src": "assets/images/catalog/apple-ipad-10th-gen-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-10th-gen-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-10th-gen-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-10th-gen-3.jpg",
+        "label": "Alternate View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "USB-C Edition (Sealed)", "priceDelta": 0 }
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        }
       ],
       "colors": [
-        { "name": "Midnight", "hex": "#1E293B" },
-        { "name": "Starlight", "hex": "#E5DDD3" },
-        { "name": "Blue", "hex": "#3B82F6" }
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Pink",
+          "hex": "#EC4899"
+        },
+        {
+          "name": "Yellow",
+          "hex": "#EAB308"
+        }
       ]
     },
     "keyFeatures": [
-      "Pro-level Active Noise Cancellation in anodized aluminum ear cups",
-      "Custom Apple-designed 40mm dynamic driver for Hi-Fi studio clarity",
-      "Memory foam ear cushions & breathable knit-mesh canopy",
-      "USB-C Charging + Smart Case included in box"
+      "256GB Internal Storage",
+      "10.9-inch Liquid Retina Display",
+      "Apple A14 Bionic Chip",
+      "iPadOS 15",
+      "7606mAh Battery",
+      "Wi-Fi Connectivity"
     ],
-    "description": "Pure audiophile luxury for creators, travelers, and music lovers. Factory-sealed Apple AirPods Max with USB-C charging.",
+    "description": "256GB Internal Storage\n4GB RAM\n10.9-inch Liquid Retina Display\nApple A14 Bionic Chip\niPadOS 15\n7606mAh Battery\nWi-Fi Connectivity\nBluetooth Connectivity\n12MP Rear Camera\n12MP Ultra Wide Landscape Front Camera with Center Stage\nStereo Speakers\nUSB-C Charging Port\nSupports Apple Pencil (1st Generation with USB-C Adapter)\nSupports Magic Keyboard Folio\nSlim & Lightweight Design\nLong-Lasting Battery Life",
     "specs": {
-      "Style": "Over-Ear Studio Wireless",
-      "Battery": "Up to 20 Hours with ANC",
-      "Port": "USB-C",
-      "Condition": "Brand New Sealed"
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["apple-20w-adapter"],
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "anker-7in1-usbc-hub"
+    ],
     "reviews": []
   },
   {
-    "id": "ipad-10th-gen",
-    "sku": "SKY-IPAD10",
-    "title": "Apple iPad 10th Gen 10.9\" Liquid Retina (64GB / 256GB Wi-Fi – Blue / Silver)",
-    "shortTitle": "Apple iPad 10th Gen 10.9\" Liquid Retina",
+    "id": "apple-ipad-11th-gen",
+    "sku": "SKY-APPLEIPAD1",
+    "title": "Apple iPad 11th Gen WiFi only 6gb 11 inches 128gb iPadOS 18.3.2 7600mAh",
+    "shortTitle": "Apple iPad 11th Gen WiFi only 6gb 11 inches 128gb iPadOS...",
     "brand": "Apple",
     "category": "ipads",
     "categoryLabel": "APPLE IPADS",
     "subcategory": "apple-ipads",
     "condition": "Brand New Sealed",
-    "price": 495000,
-    "oldPrice": 545000,
-    "discount": 9,
+    "price": 656512,
+    "oldPrice": 672525,
+    "discount": 2,
     "rating": 4.9,
-    "reviewsCount": 33,
-    "badge": "BEST SELLER",
-    "isFlashDeal": true,
-    "isBudgetPick": true,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 9,
-    "images": [
-      { "src": "assets/images/ipad-10-11.svg", "label": "Sky Blue Front & Back" },
-      { "src": "assets/images/ipad-air-m3.svg", "label": "Landscape Display Angle" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "64GB Wi-Fi", "priceDelta": 0 },
-        { "label": "256GB Wi-Fi", "priceDelta": 175000 },
-        { "label": "64GB Wi-Fi + Cellular", "priceDelta": 95000 }
-      ],
-      "colors": [
-        { "name": "Sky Blue", "hex": "#0284C7" },
-        { "name": "Silver", "hex": "#CBD5E1" },
-        { "name": "Pink", "hex": "#EC4899" }
-      ]
-    },
-    "keyFeatures": [
-      "All-screen 10.9-inch Liquid Retina Display with True Tone",
-      "Apple A14 Bionic Chip — smooth multitasking, notes & drawing",
-      "Landscape 12MP Ultra Wide Front Camera with Center Stage",
-      "USB-C Port + Touch ID in Top Button + Apple Pencil Support"
-    ],
-    "description": "Apple's colorful, all-screen everyday iPad. Perfect for lectures, digital note-taking, Netflix, business presentations, and illustration — strictly genuine Apple iPad, never cheap Android clones.",
-    "specs": {
-      "Display": "10.9\" Liquid Retina IPS",
-      "Chip": "Apple A14 Bionic",
-      "Storage": "64GB / 256GB",
-      "Port": "USB-C",
-      "Condition": "Brand New Sealed",
-      "Warranty": "1 Year Apple Warranty"
-    },
-    "bundleIds": ["apple-20w-adapter", "airpods-4-anc"],
-    "reviews": []
-  },
-  {
-    "id": "ipad-11th-gen-a16",
-    "sku": "SKY-IPAD11",
-    "title": "Apple iPad 11th Gen 11\" A16 Chip (128GB / 256GB Wi-Fi – Brand New Sealed)",
-    "shortTitle": "Apple iPad 11th Gen (A16 Chip, 128GB)",
-    "brand": "Apple",
-    "category": "ipads",
-    "categoryLabel": "APPLE IPADS",
-    "subcategory": "apple-ipads",
-    "condition": "Brand New Sealed",
-    "price": 585000,
-    "oldPrice": 635000,
-    "discount": 8,
-    "rating": 5.0,
-    "reviewsCount": 21,
-    "badge": "NEW ARRIVAL",
-    "isFlashDeal": true,
+    "reviewsCount": 12,
+    "badge": "BUDGET PICK",
+    "isFlashDeal": false,
     "isBudgetPick": true,
     "isTopRated": true,
     "inStock": true,
     "stockCount": 8,
     "images": [
-      { "src": "assets/images/ipad-10-11.svg", "label": "Blue Aluminum Front & Edge" },
-      { "src": "assets/images/ipad-air-m3.svg", "label": "Ultra-Slim Profile" }
+      {
+        "src": "assets/images/catalog/apple-ipad-11th-gen-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-11th-gen-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-11th-gen-3.jpg",
+        "label": "Side & Detail View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "128GB Wi-Fi", "priceDelta": 0 },
-        { "label": "256GB Wi-Fi", "priceDelta": 150000 }
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 145294
+        }
       ],
       "colors": [
-        { "name": "Blue", "hex": "#0284C7" },
-        { "name": "Silver", "hex": "#CBD5E1" },
-        { "name": "Yellow", "hex": "#EAB308" }
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Pink",
+          "hex": "#EC4899"
+        },
+        {
+          "name": "Yellow",
+          "hex": "#EAB308"
+        }
       ]
     },
     "keyFeatures": [
-      "Upgraded Apple A16 Chip — double the base storage at 128GB!",
-      "11-inch Liquid Retina Display with crisp color accuracy",
-      "12MP Landscape Center Stage Camera + Stereo Landscape Speakers",
-      "All-day 10-hour battery + USB-C Fast Charging"
+      "128GB Internal Storage",
+      "11-inch Liquid Retina Display",
+      "Apple A16 Chip",
+      "iPadOS 18.3.2",
+      "7600mAh Battery",
+      "Wi-Fi Only"
     ],
-    "description": "The newest base Apple iPad 11th Gen gives you 128GB starting storage and a blazing A16 chip for study, art, trading charts, and media.",
+    "description": "128GB Internal Storage\n6GB RAM\n11-inch Liquid Retina Display\nApple A16 Chip\niPadOS 18.3.2\n7600mAh Battery\nWi-Fi Only\n12MP Rear Camera\n12MP Ultra Wide Landscape Front Camera with Center Stage\nStereo Speakers\nBluetooth Connectivity\nUSB-C Charging Port\nSupports Apple Pencil (USB-C & Apple Pencil 1st Generation)\nSupports Magic Keyboard Folio\nSlim & Lightweight Design\nLong-Lasting Battery Life",
     "specs": {
-      "Display": "11\" Liquid Retina",
-      "Chip": "Apple A16",
-      "Storage": "128GB / 256GB",
-      "Condition": "Brand New Factory Sealed",
-      "Warranty": "1 Year Apple Warranty"
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["apple-20w-adapter", "airpods-pro-2"],
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "anker-7in1-usbc-hub"
+    ],
     "reviews": []
   },
   {
-    "id": "ipad-air-13-m3",
-    "sku": "SKY-IPADAIR-M3",
-    "title": "Apple iPad Air 13-Inch M3 Chip (128GB / 256GB Wi-Fi Only – Space Gray / Starlight)",
-    "shortTitle": "Apple iPad Air 13\" M3 Chip 128GB Wi-Fi",
+    "id": "apple-ipad-air-13-m3",
+    "sku": "SKY-APPLEIPADA",
+    "title": "Apple iPad Air 13 inch M3 128gb Wifi Only 8gb 9705mah iPadOS 18.3.2",
+    "shortTitle": "Apple iPad Air 13 inch M3 128gb Wifi Only 8gb 9705mah iPadOS...",
     "brand": "Apple",
     "category": "ipads",
     "categoryLabel": "APPLE IPADS",
     "subcategory": "apple-ipads",
     "condition": "Brand New Sealed",
-    "price": 1194000,
-    "oldPrice": 1250000,
-    "discount": 4,
-    "rating": 5.0,
-    "reviewsCount": 14,
+    "price": 1194638,
+    "oldPrice": 1218525,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 12,
     "badge": "HOT DEAL",
     "isFlashDeal": true,
     "isBudgetPick": false,
-    "isTopRated": true,
+    "isTopRated": false,
     "inStock": true,
-    "stockCount": 5,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/ipad-air-m3.svg", "label": "13\" iPad Air M3 & Pencil View" },
-      { "src": "assets/images/ipad-10-11.svg", "label": "Liquid Retina Display" }
+      {
+        "src": "assets/images/catalog/apple-ipad-air-13-m3-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-air-13-m3-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-air-13-m3-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-air-13-m3-3.jpg",
+        "label": "Alternate View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "128GB Wi-Fi", "priceDelta": 0 },
-        { "label": "256GB Wi-Fi", "priceDelta": 165000 }
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        }
       ],
       "colors": [
-        { "name": "Space Gray", "hex": "#4B5563" },
-        { "name": "Blue", "hex": "#38BDF8" },
-        { "name": "Starlight", "hex": "#E5DDD3" }
+        {
+          "name": "Space Gray",
+          "hex": "#4B5563"
+        },
+        {
+          "name": "Starlight",
+          "hex": "#E5DDD3"
+        },
+        {
+          "name": "Purple",
+          "hex": "#6B21A8"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2563EB"
+        }
       ]
     },
     "keyFeatures": [
-      "Expansive 13-inch Liquid Retina Display with P3 Wide Color",
-      "Desktop-class Apple M3 Chip with Hardware Ray Tracing",
-      "Compatible with Apple Pencil Pro & Magic Keyboard",
-      "Wi-Fi 6E + USB-C 10Gbps for External Displays & SSDs"
+      "128GB Internal Storage",
+      "13-inch Liquid Retina Display",
+      "Apple M3 Chip",
+      "iPadOS 18.3.2",
+      "9705mAh Battery",
+      "Wi-Fi 6E Connectivity"
     ],
-    "description": "MacBook-grade M3 power inside a razor-thin 13-inch iPad Air. Built for architects, illustrators, video editors, and multi-window productivity.",
+    "description": "128GB Internal Storage\n8GB RAM\n13-inch Liquid Retina Display\nApple M3 Chip\niPadOS 18.3.2\n9705mAh Battery\nWi-Fi 6E Connectivity\nBluetooth 5.3\nUSB-C Charging Port\n12MP Rear Camera\n12MP Ultra Wide Landscape Front Camera with Center Stage\nTrue Tone & P3 Wide Color Display\nSupports Apple Pencil Pro & Apple Pencil (USB-C)\nSupports Magic Keyboard\nStereo Speakers\nPremium Aluminum Design\nLong-Lasting Battery Life\nlearn more",
     "specs": {
-      "Display": "13\" Liquid Retina Anti-Reflective",
-      "Chip": "Apple M3 (8-Core CPU, 9-Core GPU)",
-      "Storage": "128GB / 256GB",
-      "Condition": "Brand New Factory Sealed",
-      "Warranty": "1 Year Apple Warranty"
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["anker-7in1-usbc-hub", "airpods-pro-3"],
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "anker-7in1-usbc-hub"
+    ],
     "reviews": []
   },
   {
-    "id": "ps5-slim-disc-1tb",
-    "sku": "SKY-PS5-SLIM-D",
-    "title": "Sony PlayStation 5 Slim Console (Disc Edition 1TB SSD + 1 DualSense Wireless Controller)",
-    "shortTitle": "Sony PlayStation 5 Slim (Disc Edition 1TB)",
-    "brand": "Sony",
-    "category": "gaming",
-    "categoryLabel": "PS5 & GAMING",
-    "subcategory": "ps5",
+    "id": "apple-ipad-pro-11-m4",
+    "sku": "SKY-APPLEIPADP",
+    "title": "Apple iPad Pro 11 inch M4 wifi only 8160mAh iPadOS 17.5.1",
+    "shortTitle": "Apple iPad Pro 11 inch M4 wifi only 8160mAh iPadOS 17.5.1",
+    "brand": "Apple",
+    "category": "ipads",
+    "categoryLabel": "APPLE IPADS",
+    "subcategory": "apple-ipads",
     "condition": "Brand New Sealed",
-    "price": 895000,
-    "oldPrice": 980000,
-    "discount": 9,
-    "rating": 5.0,
-    "reviewsCount": 38,
-    "badge": "DEALS OF THE MONTH",
+    "price": 1622250,
+    "oldPrice": 1732500,
+    "discount": 6,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
     "isFlashDeal": true,
-    "isBudgetPick": true,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 7,
-    "images": [
-      { "src": "assets/images/ps5-slim.jpg", "label": "PS5 Slim Console & Controller" },
-      { "src": "assets/images/ps5-controller.jpg", "label": "DualSense Wireless Controller" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "PS5 Slim Disc (1 Controller)", "priceDelta": 0 },
-        { "label": "PS5 Slim Disc + Extra DualSense Pad", "priceDelta": 110000 },
-        { "label": "PS5 Slim Digital Edition (1TB)", "priceDelta": -105000 }
-      ],
-      "colors": [
-        { "name": "Glacier White / Black", "hex": "#F8FAFC" }
-      ]
-    },
-    "keyFeatures": [
-      "Ultra-High-Speed 1TB NVMe SSD — near-instant game loading",
-      "4K 120Hz Gaming + Hardware Ray Tracing + HDR10 Support",
-      "Detachable Ultra HD Blu-ray Disc Drive (play Disc & Digital games)",
-      "Includes Original DualSense Wireless Controller with Haptic Feedback"
-    ],
-    "description": "Level up your gaming setup with the sleeker, lighter Sony PlayStation 5 Slim (1TB SSD). Play FC 25/26, GTA, Call of Duty, and Spider-Man 2 in silky-smooth 4K 120fps. Factory sealed original Sony hardware from Sky Gadgets.",
-    "specs": {
-      "Storage": "1TB Custom NVMe SSD",
-      "Output": "Up to 4K 120Hz / 8K Output, HDR",
-      "Edition": "Disc Edition (Ultra HD Blu-ray) / Digital Option",
-      "In the Box": "PS5 Slim Console, DualSense Controller, HDMI 2.1, Power Cable",
-      "Warranty": "Sky Gadgets Verified Brand New Guarantee"
-    },
-    "bundleIds": ["ps5-dualsense-controller"],
-    "reviews": [
-      { "name": "Victor B. (Port Harcourt)", "rating": 5, "date": "1 week ago", "comment": "Bought the PS5 Slim with an extra pad for my lounge. Brand new sealed, tested and delivered straight to GRA!" }
-    ]
-  },
-  {
-    "id": "ps5-pro-2tb",
-    "sku": "SKY-PS5-PRO",
-    "title": "Sony PlayStation 5 Pro Console (2TB Ultra-Fast SSD, PSSR AI Upscaling, Wi-Fi 7)",
-    "shortTitle": "Sony PlayStation 5 Pro Console (2TB SSD)",
-    "brand": "Sony",
-    "category": "gaming",
-    "categoryLabel": "PS5 & GAMING",
-    "subcategory": "ps5",
-    "condition": "Brand New Sealed",
-    "price": 1350000,
-    "oldPrice": 1460000,
-    "discount": 8,
-    "rating": 5.0,
-    "reviewsCount": 14,
-    "badge": "NEW ARRIVAL",
-    "isFlashDeal": false,
     "isBudgetPick": false,
-    "isTopRated": true,
+    "isTopRated": false,
     "inStock": true,
-    "stockCount": 4,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/ps5-slim.jpg", "label": "PS5 Pro Console View" },
-      { "src": "assets/images/ps5-controller.jpg", "label": "DualSense Controller" }
+      {
+        "src": "assets/images/catalog/apple-ipad-pro-11-m4-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-pro-11-m4-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-pro-11-m4-3.jpg",
+        "label": "Side & Detail View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "2TB Console Only (1 Pad)", "priceDelta": 0 },
-        { "label": "2TB Console + Extra DualSense Pad", "priceDelta": 110000 }
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 582750
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 1517250
+        },
+        {
+          "label": "2TB",
+          "priceDelta": 1595738
+        }
       ],
       "colors": [
-        { "name": "White / Obsidian", "hex": "#F1F5F9" }
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Space Gray",
+          "hex": "#4B5563"
+        }
       ]
     },
     "keyFeatures": [
-      "Massive 2TB Internal SSD — store twice as many AAA titles",
-      "PlayStation Spectral Super Resolution (PSSR) AI 4K Clarity",
-      "Advanced Ray Tracing at 60fps & 120fps Enhanced Modes",
-      "Wi-Fi 7 Ultra-Fast Online Multiplayer Connectivity"
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "The most powerful PlayStation console ever built. Huge 2TB storage and stunning ray-traced 4K gameplay — brand new sealed from Sky Gadgets.",
+    "description": "$43",
     "specs": {
-      "Storage": "2TB Custom SSD",
-      "GPU": "Upgraded RDNA Pro GPU + PSSR AI",
-      "Networking": "Wi-Fi 7 & Gigabit Ethernet",
-      "Condition": "Brand New Factory Sealed"
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
-    "bundleIds": ["ps5-dualsense-controller"],
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "anker-7in1-usbc-hub"
+    ],
     "reviews": []
   },
   {
-    "id": "ps5-dualsense-controller",
-    "sku": "SKY-PS5-PAD",
-    "title": "Sony PS5 DualSense Wireless Controller (Original Haptic Feedback & Adaptive Triggers)",
-    "shortTitle": "Sony PS5 DualSense Wireless Controller",
-    "brand": "Sony",
-    "category": "gaming",
-    "categoryLabel": "PS5 & GAMING",
-    "subcategory": "ps5",
+    "id": "apple-airpods-pro-3",
+    "sku": "SKY-APPLEAIRPO",
+    "title": "Apple AirPods Pro 3",
+    "shortTitle": "Apple AirPods Pro 3",
+    "brand": "Apple",
+    "category": "airpods",
+    "categoryLabel": "AIRPODS & AUDIO",
+    "subcategory": "airpods",
     "condition": "Brand New Sealed",
-    "price": 115000,
-    "oldPrice": 130000,
+    "price": 370000,
+    "oldPrice": 420000,
     "discount": 12,
     "rating": 4.9,
-    "reviewsCount": 31,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-airpods-pro-3-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-pro-3-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-pro-3-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Active Noise Cancellation (ANC)",
+      "Adaptive Transparency Mode",
+      "Personalized Spatial Audio",
+      "High-Fidelity Audio",
+      "Bluetooth® 5.3 Connectivity",
+      "USB-C MagSafe Charging Case"
+    ],
+    "description": "Key Features for Apple AirPods Pro 3\nActive Noise Cancellation (ANC)\nAdaptive Transparency Mode\nPersonalized Spatial Audio\nHigh-Fidelity Audio\nBluetooth® 5.3 Connectivity\nUSB-C MagSafe Charging Case\nUp to 30 Hours Battery Life\nFast Charging Support\nAdaptive EQ\nVoice Isolation Microphones\nTouch Controls\nSiri Voice Assistant\nIP54 Water, Sweat & Dust Resistance\nSeamless Apple Device Pairing\nComfortable In-Ear Design",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [],
+    "reviews": []
+  },
+  {
+    "id": "apple-airpods-4-anc",
+    "sku": "SKY-APPLEAIRPO",
+    "title": "AirPods 4 (2024 Active Noise Cancellation )",
+    "shortTitle": "AirPods 4 (2024 Active Noise Cancellation )",
+    "brand": "Apple",
+    "category": "airpods",
+    "categoryLabel": "AIRPODS & AUDIO",
+    "subcategory": "airpods",
+    "condition": "Brand New Sealed",
+    "price": 278250,
+    "oldPrice": 278250,
+    "discount": 0,
+    "rating": 4.9,
+    "reviewsCount": 12,
     "badge": "BUDGET PICK",
     "isFlashDeal": false,
     "isBudgetPick": true,
     "isTopRated": false,
     "inStock": true,
-    "stockCount": 20,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/ps5-controller.jpg", "label": "Original DualSense Pad" }
+      {
+        "src": "assets/images/catalog/apple-airpods-4-anc-0.jpg",
+        "label": "Main View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "Original Sony Sealed", "priceDelta": 0 }
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
       ],
       "colors": [
-        { "name": "White", "hex": "#F8FAFC" },
-        { "name": "Midnight Black", "hex": "#18181B" },
-        { "name": "Cobalt Blue", "hex": "#1D4ED8" }
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        }
       ]
     },
     "keyFeatures": [
-      "Immersive Haptic Feedback & Dynamic Adaptive Triggers",
-      "Built-in Microphone + 3.5mm Headset Jack",
-      "USB-C Rechargeable — Compatible with PS5, PC, Mac & iPhone"
+      "Apple AirPods 4 (2024) with Active Noise Cancellation",
+      "Apple H2 chip for enhanced audio performance",
+      "Active Noise Cancellation (ANC)",
+      "Transparency Mode",
+      "Adaptive Audio",
+      "Conversation Awareness"
     ],
-    "description": "Add a second player for FC and Mortal Kombat sessions with a 100% genuine sealed Sony DualSense controller.",
+    "description": "Apple AirPods 4 (2024) with Active Noise Cancellation\nApple H2 chip for enhanced audio performance\nActive Noise Cancellation (ANC)\nTransparency Mode\nAdaptive Audio\nConversation Awareness\nPersonalized Spatial Audio with dynamic head tracking\nAdaptive EQ for optimized sound quality\nVoice Isolation for crystal-clear calls\nBluetooth wireless connectivity\nIntuitive touch controls\nUSB-C charging case\nWireless charging compatible\nBuilt-in speaker with Find My support\nUp to 5 hours of listening time with ANC enabled\nUp to 30 hours of total battery life with the charging case\nFast charging support\nIP54 sweat-, water-, and dust-resistant\nAutomatic pairing and seamless switching across Apple devices\nCompatible with iPhone, iPad, Mac, Apple Watch,...",
     "specs": {
-      "Compatibility": "PS5, Windows PC, Mac, iOS",
-      "Connectivity": "Bluetooth 5.1 + USB-C",
-      "Condition": "Brand New Original Sony"
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [],
+    "reviews": []
+  },
+  {
+    "id": "apple-airpods-3rd-gen",
+    "sku": "SKY-APPLEAIRPO",
+    "title": "Apple Airpod 3rd Gen Apple H1 Chip",
+    "shortTitle": "Apple Airpod 3rd Gen Apple H1 Chip",
+    "brand": "Apple",
+    "category": "airpods",
+    "categoryLabel": "AIRPODS & AUDIO",
+    "subcategory": "airpods",
+    "condition": "Brand New Sealed",
+    "price": 346552,
+    "oldPrice": 367500,
+    "discount": 6,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "BUDGET PICK",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-airpods-3rd-gen-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-3rd-gen-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-3rd-gen-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-3rd-gen-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Personalized Spatial Audio with Dynamic Head Tracking",
+      "Apple H1 Chip",
+      "Adaptive EQ",
+      "True Wireless Bluetooth Connectivity",
+      "Up to 6 Hours Listening Time",
+      "Up to 30 Hours with Charging Case"
+    ],
+    "description": "Personalized Spatial Audio with Dynamic Head Tracking\nApple H1 Chip\nAdaptive EQ\nTrue Wireless Bluetooth Connectivity\nUp to 6 Hours Listening Time\nUp to 30 Hours with Charging Case\nMagSafe, Qi Wireless & Lightning Charging\nIPX4 Sweat and Water Resistance\nDual Beamforming Microphones\nForce Sensor Controls\nHands-Free \"Hey Siri\" Support\nAutomatic Device Switching\nQuick Pairing with Apple Devices\nLightweight Ergonomic Design\nPremium Apple Audio Experience\nView more",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [],
+    "reviews": []
+  },
+  {
+    "id": "apple-airpods-max-usbc",
+    "sku": "SKY-APPLEAIRPO",
+    "title": "Apple AirPods Max (2024) Wireless Over-Ear Bluetooth Headphones",
+    "shortTitle": "Apple AirPods Max (2024) Wireless Over-Ear Bluetooth Headphones",
+    "brand": "Apple",
+    "category": "airpods",
+    "categoryLabel": "AIRPODS & AUDIO",
+    "subcategory": "airpods",
+    "condition": "Brand New Sealed",
+    "price": 829500,
+    "oldPrice": 829500,
+    "discount": 0,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "BUDGET PICK",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-airpods-max-usbc-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-max-usbc-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-max-usbc-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-max-usbc-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Premium over-ear wireless Bluetooth headphones",
+      "USB-C charging for faster and more convenient charging",
+      "Industry-leading Active Noise Cancellation (ANC)",
+      "Transparency Mode lets you hear your surroundings naturally",
+      "Personalized Spatial Audio with dynamic head tracking",
+      "Apple H1 chip in each ear cup for powerful audio processing"
+    ],
+    "description": "Premium over-ear wireless Bluetooth headphones\nUSB-C charging for faster and more convenient charging\nIndustry-leading Active Noise Cancellation (ANC)\nTransparency Mode lets you hear your surroundings naturally\nPersonalized Spatial Audio with dynamic head tracking\nApple H1 chip in each ear cup for powerful audio processing\nAdaptive EQ for rich, balanced sound\nHigh-fidelity audio with deep bass and detailed clarity\nComfortable knit mesh canopy and memory foam ear cushions\nDigital Crown for precise volume and playback control\nSeamless pairing and automatic device switching across Apple devices\nSiri voice assistant support\nUp to 20 hours of listening time with ANC and Spatial Audio enabled\nSmart Case helps preserve battery life when not in use",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [],
+    "reviews": []
+  },
+  {
+    "id": "sony-ps5-slim-1tb",
+    "sku": "SKY-SONYPS5SLI",
+    "title": "Sony  PlayStation 5 Slim Console (PS5) 1TB – White",
+    "shortTitle": "Sony  PlayStation 5 Slim Console (PS5) 1TB – White",
+    "brand": "Sony",
+    "category": "gaming",
+    "categoryLabel": "PS5 & GAMING",
+    "subcategory": "ps5",
+    "condition": "Brand New Sealed",
+    "price": 1500000,
+    "oldPrice": 1672000,
+    "discount": 10,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/sony-ps5-slim-1tb-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/sony-ps5-slim-1tb-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/sony-ps5-slim-1tb-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Sony hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+    ],
+    "description": "$42",
+    "specs": {
+      "Brand": "Sony",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "sony-ps5-dualsense"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "sony-ps5-pro-2tb",
+    "sku": "SKY-SONYPS5PRO",
+    "title": "Sony PLAYSTATION 5 PRO 2TB (PS5 Pro) Console",
+    "shortTitle": "Sony PLAYSTATION 5 PRO 2TB (PS5 Pro) Console",
+    "brand": "Sony",
+    "category": "gaming",
+    "categoryLabel": "PS5 & GAMING",
+    "subcategory": "ps5",
+    "condition": "Brand New Sealed",
+    "price": 2790000,
+    "oldPrice": 3100000,
+    "discount": 10,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/sony-ps5-pro-2tb-0.jpg",
+        "label": "Main View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Advanced Ray Tracing Architecture Provides dynamic ray-traced reflections, refractions, and real-time shadows at double or triple the speed of the baseline PS5 hardware",
+      "Expanded 2TB Custom Solid-State Drive Massive internal high-speed PCIe Gen 4 NVMe SSD provides double the base storage capacity for games, media, and system updates"
+    ],
+    "description": "Key Features\nUpgraded GPU Architecture Features 67% more Compute Units and 28% faster memory than the standard PS5, delivering up to 45% faster rendering for ultra-smooth high-frame-rate gameplay\nPlayStation Spectral Super Resolution (PSSR) AI-driven upscaling technology that uses machine learning to provide pixel-precise image clarity and crisp 4K detail without sacrificing frame rates\nAdvanced Ray Tracing Architecture Provides dynamic ray-traced reflections, refractions, and real-time shadows at double or triple the speed of the baseline PS5 hardware\nExpanded 2TB Custom Solid-State Drive Massive internal high-speed PCIe Gen 4 NVMe SSD provides double the base storage capacity for games, media, and system updates",
+    "specs": {
+      "Upgraded GPU Architecture": "Features 67% more Compute Units and 28% faster memory than the standard PS5, delivering up to 45% faster rende",
+      "Brand": "Sony",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "sony-ps5-dualsense"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "sony-ps5-dualsense",
+    "sku": "SKY-SONYPS5DUA",
+    "title": "PlayStation DualSense™ Wireless Controller",
+    "shortTitle": "PlayStation DualSense™ Wireless Controller",
+    "brand": "Sony",
+    "category": "gaming",
+    "categoryLabel": "PS5 & GAMING",
+    "subcategory": "ps5",
+    "condition": "Brand New Sealed",
+    "price": 138600,
+    "oldPrice": 277200,
+    "discount": 50,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/sony-ps5-dualsense-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/sony-ps5-dualsense-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/sony-ps5-dualsense-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/sony-ps5-dualsense-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Haptic feedback for realistic in-game sensations",
+      "Adaptive triggers with dynamic resistance",
+      "Wireless connectivity for flexible gaming",
+      "Built-in microphone for easy communication",
+      "Create button for capturing and sharing content",
+      "Precise analog sticks for accurate control"
+    ],
+    "description": "Key Features\nHaptic feedback for realistic in-game sensations\nAdaptive triggers with dynamic resistance\nWireless connectivity for flexible gaming\nBuilt-in microphone for easy communication\nCreate button for capturing and sharing content\nPrecise analog sticks for accurate control\nMotion sensor technology for immersive gameplay\nErgonomic design for comfortable gaming sessions\nBuilt-in rechargeable battery\nUSB-C charging support\nIntegrated headset jack\nPremium PlayStation 5 gaming accessory\nView More",
+    "specs": {
+      "Brand": "Sony",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [],
     "reviews": []
   },
   {
     "id": "anker-7in1-usbc-hub",
-    "sku": "SKY-ANK-7IN1",
-    "title": "Anker 7-in-1 USB-C Hub Adapter for MacBook & iPad (4K HDMI, 100W PD, SD/TF, USB 3.0)",
-    "shortTitle": "Anker 7-in-1 USB-C Hub (4K HDMI, 100W PD)",
+    "sku": "SKY-ANKER7IN1U",
+    "title": "Anker 343 USB-C Hub - 7-in-1 Dual 4K HDMI",
+    "shortTitle": "Anker 343 USB-C Hub - 7-in-1 Dual 4K HDMI",
     "brand": "Anker",
     "category": "accessories",
     "categoryLabel": "ACCESSORIES",
     "subcategory": "chargers-hubs",
     "condition": "Brand New Sealed",
-    "price": 65000,
-    "oldPrice": 78000,
-    "discount": 17,
+    "price": 225500,
+    "oldPrice": 249700,
+    "discount": 10,
     "rating": 4.9,
-    "reviewsCount": 26,
-    "badge": "BUNDLE FAVORITE",
-    "isFlashDeal": false,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
     "isBudgetPick": true,
-    "isTopRated": true,
+    "isTopRated": false,
     "inStock": true,
-    "stockCount": 25,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/anker-hub-charger.svg", "label": "Anker Hub & Charger" }
+      {
+        "src": "assets/images/catalog/anker-7in1-usbc-hub-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/anker-7in1-usbc-hub-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/anker-7in1-usbc-hub-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/anker-7in1-usbc-hub-3.jpg",
+        "label": "Alternate View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "7-in-1 Aluminum Hub", "priceDelta": 0 }
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
       ],
       "colors": [
-        { "name": "Space Gray", "hex": "#4B5563" }
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
       ]
     },
     "keyFeatures": [
-      "Expands 1 USB-C port into 4K HDMI, 100W Pass-Through Power, 2x USB-A & SD/MicroSD",
-      "Perfect daily companion for MacBook Air, MacBook Pro & iPad Air",
-      "Anodized aluminum heat-dissipating body"
+      "Genuine Anker hardware verified by Sky Gadgets Hub",
+      "Thoroughly inspected before pickup or nationwide dispatch",
+      "Available for Choba, Port Harcourt pickup & nationwide waybill",
+      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "Must-have accessory for every MacBook owner. Connect projectors, flash drives, external monitors, and SD cards seamlessly.",
+    "description": "Key Features\n7-in-1 USB-C hub\nDual 4K HDMI output\nSupports up to 4K at 60Hz\nUp to 5Gbps data transfer\nTwo USB-A 3.2 Gen 1 ports\nOne USB-C 3.2 Gen 1 data port\nUp to 85W pass-through charging\nCompact and portable design\nCompatible with Windows and macOS\nIdeal for work and travel. View More",
     "specs": {
-      "Ports": "4K HDMI, 100W PD USB-C, USB-C Data, 2x USB-A, SD, MicroSD",
-      "Compatibility": "All MacBooks, iPad USB-C, Windows Laptops"
+      "Brand": "Anker ",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [],
     "reviews": []
   },
   {
-    "id": "anker-65w-gan-charger",
-    "sku": "SKY-ANK-65W",
-    "title": "Anker 65W GaN II 3-Port Fast Charger (Charge MacBook, iPhone & AirPods Together)",
-    "shortTitle": "Anker 65W GaN 3-Port Fast USB-C Charger",
+    "id": "anker-65w-3port-charger",
+    "sku": "SKY-ANKER65W3P",
+    "title": "Anker  3port USB Charger 65W  Black",
+    "shortTitle": "Anker  3port USB Charger 65W  Black",
     "brand": "Anker",
     "category": "accessories",
     "categoryLabel": "ACCESSORIES",
     "subcategory": "chargers-hubs",
     "condition": "Brand New Sealed",
-    "price": 48000,
-    "oldPrice": 56000,
-    "discount": 14,
+    "price": 96800,
+    "oldPrice": 121000,
+    "discount": 20,
     "rating": 4.9,
-    "reviewsCount": 20,
-    "badge": "BUDGET PICK",
-    "isFlashDeal": false,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
     "isBudgetPick": true,
     "isTopRated": false,
     "inStock": true,
-    "stockCount": 22,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/anker-hub-charger.svg", "label": "65W GaN Charger" }
+      {
+        "src": "assets/images/catalog/anker-65w-3port-charger-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/anker-65w-3port-charger-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/anker-65w-3port-charger-3.jpg",
+        "label": "Side & Detail View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "65W 3-Port (2 USB-C + 1 USB-A)", "priceDelta": 0 }
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
       ],
       "colors": [
-        { "name": "Obsidian Black", "hex": "#18181B" }
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
       ]
     },
     "keyFeatures": [
-      "65W High-Speed GaN Power — fast charges MacBook Air/Pro & iPhones",
-      "3 Ports (2x USB-C + 1x USB-A) replace 3 bulky bricks",
-      "ActiveShield 2.0 surge & temperature protection"
+      "Up to 65W powerful charging",
+      "Three charging ports",
+      "Two USB C ports",
+      "One USB A port",
+      "Anker PowerIQ 3.0 technology",
+      "Fast and efficient charging"
     ],
-    "description": "One pocket-sized charger for your entire Apple & laptop desk setup.",
+    "description": "Key Features\nUp to 65W powerful charging\nThree charging ports\nTwo USB C ports\nOne USB A port\nAnker PowerIQ 3.0 technology\nFast and efficient charging\nCompact portable design\nSuitable for smartphones tablets and laptops\nIdeal for home office and travel\nPremium black finish\nReliable Anker charging technology\nLearn more",
     "specs": {
-      "Output": "65W Max Power Delivery",
-      "Ports": "2x USB-C, 1x USB-A",
-      "Safety": "Anker ActiveShield 2.0"
+      "Brand": "Anker ",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [],
     "reviews": []
   },
   {
-    "id": "apple-20w-adapter",
-    "sku": "SKY-APP-20W",
-    "title": "Original Apple 20W USB-C Fast Power Adapter (For iPhone 11–17, iPad & AirPods)",
-    "shortTitle": "Original Apple 20W USB-C Power Adapter",
-    "brand": "Apple",
+    "id": "anker-20w-usbc-charger",
+    "sku": "SKY-ANKER20WUS",
+    "title": "Anker Usb-c 20w Ultra Fast Wall Charger With Usb-c Cable - White",
+    "shortTitle": "Anker Usb-c 20w Ultra Fast Wall Charger With Usb-c Cable - White",
+    "brand": "Anker",
     "category": "accessories",
     "categoryLabel": "ACCESSORIES",
     "subcategory": "chargers-hubs",
     "condition": "Brand New Sealed",
-    "price": 28000,
-    "oldPrice": 34000,
-    "discount": 18,
+    "price": 37950,
+    "oldPrice": 41745,
+    "discount": 9,
     "rating": 4.9,
-    "reviewsCount": 49,
-    "badge": "ESSENTIAL",
-    "isFlashDeal": false,
-    "isBudgetPick": true,
-    "isTopRated": true,
-    "inStock": true,
-    "stockCount": 35,
-    "images": [
-      { "src": "assets/images/anker-hub-charger.svg", "label": "20W Fast Adapter" }
-    ],
-    "variants": {
-      "storage": [
-        { "label": "UK 3-Pin Plug (Original)", "priceDelta": 0 }
-      ],
-      "colors": [
-        { "name": "White", "hex": "#F8FAFC" }
-      ]
-    },
-    "keyFeatures": [
-      "Genuine Apple 20W USB-C Fast Charging — 0% to 50% in ~30 minutes",
-      "Protects your iPhone battery health from cheap fake charger damage",
-      "UK 3-Pin Nigerian Socket Ready"
-    ],
-    "description": "Protect your iPhone's battery health with a 100% genuine Apple 20W USB-C power adapter.",
-    "specs": {
-      "Power": "20W USB-C PD",
-      "Plug": "UK 3-Pin (Nigeria Standard)",
-      "Authenticity": "100% Genuine Apple"
-    },
-    "bundleIds": [],
-    "reviews": []
-  },
-  {
-    "id": "tomtoc-360-sleeve",
-    "sku": "SKY-TOM-SLV",
-    "title": "Tomtoc 360° Protective MacBook & Ultrabook Laptop Sleeve (13\" / 14\" Water-Resistant)",
-    "shortTitle": "Tomtoc 360° Protective Laptop Sleeve (13\"–14\")",
-    "brand": "Tomtoc",
-    "category": "accessories",
-    "categoryLabel": "ACCESSORIES",
-    "subcategory": "chargers-hubs",
-    "condition": "Brand New",
-    "price": 42000,
-    "oldPrice": 50000,
-    "discount": 16,
-    "rating": 4.9,
-    "reviewsCount": 18,
-    "badge": "BUNDLE FAVORITE",
-    "isFlashDeal": false,
+    "reviewsCount": 12,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
     "isBudgetPick": true,
     "isTopRated": false,
     "inStock": true,
-    "stockCount": 19,
+    "stockCount": 8,
     "images": [
-      { "src": "assets/images/laptop-sleeve.svg", "label": "Midnight Navy Sleeve" }
+      {
+        "src": "assets/images/catalog/anker-20w-usbc-charger-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/anker-20w-usbc-charger-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/anker-20w-usbc-charger-2.jpg",
+        "label": "Side & Detail View"
+      }
     ],
     "variants": {
       "storage": [
-        { "label": "13\" – 14\" MacBook / Ultrabook", "priceDelta": 0 },
-        { "label": "15\" – 16\" MacBook Pro", "priceDelta": 6000 }
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
       ],
       "colors": [
-        { "name": "Midnight Navy", "hex": "#1E3A5F" },
-        { "name": "Charcoal Gray", "hex": "#334155" }
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
       ]
     },
     "keyFeatures": [
-      "CornerArmor military-grade drop-protection cushions",
-      "Water-resistant spill-proof exterior + ultra-soft fleece interior",
-      "Dedicated front organizer pocket for charger, hub & mouse"
+      "Anker USB-C 20W wall charger",
+      "Up to 20W fast charging power",
+      "USB-C Power Delivery technology",
+      "Includes USB-C charging cable",
+      "Compact and lightweight design",
+      "White finish"
     ],
-    "description": "Keep your MacBook or ultrabook safe from drops, rain, and scratches on the go.",
+    "description": "Key Features\nAnker USB-C 20W wall charger\nUp to 20W fast charging power\nUSB-C Power Delivery technology\nIncludes USB-C charging cable\nCompact and lightweight design\nWhite finish\nFast charging for compatible devices\nSuitable for smartphones and tablets\nIdeal for home office and travel\nReliable everyday charging solution. Learn More",
     "specs": {
-      "Compatibility": "MacBook Air/Pro 13-16\", HP EliteBook, Dell XPS",
-      "Material": "Water-Resistant Cordura + Fleece Lining"
+      "Brand": "Anker ",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [],
     "reviews": []
