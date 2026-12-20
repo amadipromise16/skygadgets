@@ -3,7 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Sky Gadgets — Choba, Port Harcourt &amp; Nationwide Tech Hub</title>
+  <title>About Sky Gadgets — Shop AA14, Everyday Supermarket, Choba, PH</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com; connect-src 'self';">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Sky Gadgets Hub — Choba, Port Harcourt">
+  <meta property="og:description" content="Visit Shop AA14, Everyday Supermarket, Choba, Port Harcourt for verified laptops, iPhones, Samsung Ultra, Apple iPads, AirPods &amp; PS5.">
+  <meta property="og:url" content="https://amadipromise16.github.io/skygadgets/about.html">
+  <meta property="og:image" content="https://amadipromise16.github.io/skygadgets/assets/images/og-logo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://amadipromise16.github.io/skygadgets/assets/images/og-logo.jpg">
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,7 +42,7 @@
           <span class="pill-brand">OUR STORY</span>
           <h2 style="font-size:1.45rem;font-weight:800;margin:10px 0 12px;color:#0B132B;">Reliable Gadgets. Honest Specs. Zero Stories.</h2>
           <p style="font-size:0.92rem;color:#334155;line-height:1.75;margin-bottom:12px;">
-            <strong>Sky Gadgets Hub</strong> was founded in <strong>Choba, Port Harcourt, Rivers State</strong> with one simple mission: make buying premium UK Used and Brand New tech stress-free, transparent, and trustworthy for students, developers, creators, and professionals across Nigeria.
+            <strong>Sky Gadgets Hub</strong> is located at <strong>Shop AA14, Everyday Supermarket, Choba, Port Harcourt</strong> with one simple mission: make buying premium UK Used and Brand New tech stress-free, transparent, and trustworthy for students, developers, creators, and professionals across Nigeria.
           </p>
           <p style="font-size:0.92rem;color:#334155;line-height:1.75;margin-bottom:16px;">
             Unlike generic marketplaces flooded with clones, low-grade gadgets, and boosted iPhone batteries, Sky Gadgets focuses strictly on high-demand, verified hardware: <strong>Apple MacBooks, clean iPhones, Samsung Galaxy Ultra, Apple iPads, AirPods, HP/Dell/Lenovo laptops, and Sony PlayStation 5 consoles</strong>.
@@ -57,8 +66,8 @@
       </div>
       <div class="trust-card">
         <span class="trust-bar"></span>
-        <h3>Choba, Port Harcourt Base</h3>
-        <p>Serving UNIPORT, Choba, GRA, Rumuokoro, Trans-Amadi, and all of Rivers State with fast in-person pickup and same-day rider dispatch.</p>
+        <h3>Shop AA14, Everyday Supermarket</h3>
+        <p>Visit us in Choba, Port Harcourt — serving UNIPORT, Choba, GRA, Rumuokoro, Trans-Amadi, and all of Rivers State with in-person pickup and same-day rider dispatch.</p>
       </div>
       <div class="trust-card">
         <span class="trust-bar"></span>
@@ -71,12 +80,17 @@
         <p>Every gadget comes with clear warranty coverage and responsive human support directly on 0812 080 6046 or Skygadgetshub@gmail.com.</p>
       </div>
     </section>
+    <div id="about-store-map"></div>
   </main>
 
   <div id="sky-footer-mount"></div>
 
   <script src="assets/js/api.js"></script>
+  <script src="assets/js/auth.js"></script>
   <script src="assets/js/app.js"></script>
-  <script>SkyApp.renderChrome('about');</script>
+  <script>
+    SkyApp.renderChrome('about');
+    SkyApp.renderStoreMapCard('about-store-map');
+  </script>
 </body>
 </html>

@@ -2771,3 +2771,411 @@ button {
   0% { background-position: 200% 0; }
   100% { background-position: -200% 0; }
 }
+
+/* ==========================================================================
+   HEADER USER AVATAR & AUTH MODAL (Sign In / Create Account / Forgot / Social)
+   ========================================================================== */
+.brand-logo img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .brand-logo img { height: 50px; }
+}
+
+.footer-brand-badge img {
+  height: 40px;
+  width: auto;
+}
+
+.header-user-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--grad-brand);
+  color: var(--white);
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.03em;
+}
+
+.auth-modal-box {
+  width: min(440px, 100%);
+  padding: 0;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.auth-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 22px 16px;
+  border-bottom: 1px solid var(--slate-100);
+}
+
+.auth-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.auth-modal-logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.auth-header-divider {
+  width: 1px;
+  height: 34px;
+  background: var(--slate-200);
+}
+
+.auth-title {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--navy-950);
+  line-height: 1.2;
+}
+
+.auth-subtitle {
+  font-size: 0.78rem;
+  color: var(--slate-500);
+  margin-top: 2px;
+}
+
+.auth-close-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--slate-100);
+  color: var(--slate-600);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.auth-close-btn:hover { background: var(--slate-200); color: var(--navy-950); }
+
+.auth-modal-body {
+  padding: 20px 22px 18px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-field label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--slate-700);
+}
+
+.auth-field input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--slate-200);
+  background: var(--slate-50);
+  color: var(--navy-950);
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color var(--transition), background var(--transition), box-shadow var(--transition);
+}
+
+.auth-field input:focus {
+  border-color: var(--sky-500);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.14);
+}
+
+.auth-pw-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.auth-pw-wrap input { padding-right: 44px; }
+
+.auth-pw-eye {
+  position: absolute;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  color: var(--slate-500);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-pw-eye:hover,
+.auth-pw-eye.revealed { color: var(--sky-700); }
+
+.auth-options-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.82rem;
+}
+
+.auth-remember {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--slate-600);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-remember input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--sky-600);
+}
+
+.auth-text-link {
+  color: var(--sky-700);
+  font-weight: 700;
+  font-size: 0.83rem;
+}
+
+.auth-text-link:hover { text-decoration: underline; }
+
+.auth-submit-btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 12px;
+  font-size: 0.94rem;
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 14px;
+  color: var(--slate-400);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--slate-200);
+}
+
+.auth-social-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.auth-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1.5px solid var(--slate-200);
+  background: var(--white);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--navy-900);
+  transition: all var(--transition);
+}
+
+.auth-social-btn:hover {
+  border-color: var(--sky-400);
+  background: var(--sky-50);
+}
+
+.auth-switch-line {
+  text-align: center;
+  font-size: 0.83rem;
+  color: var(--slate-600);
+  margin-top: 16px;
+}
+
+.auth-modal-footer {
+  padding: 13px 20px;
+  border-top: 1px solid var(--slate-100);
+  background: var(--slate-50);
+  text-align: center;
+  font-size: 0.74rem;
+  color: var(--slate-500);
+}
+
+.auth-legal-link {
+  color: var(--slate-700);
+  font-weight: 700;
+  text-decoration: underline;
+  font-size: inherit;
+}
+
+.auth-alert {
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.81rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.auth-alert-error {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  color: #B91C1C;
+}
+
+.auth-alert-success {
+  background: #DCFCE7;
+  border: 1px solid #BBF7D0;
+  color: #166534;
+}
+
+.account-avatar-lg {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--grad-brand);
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.account-avatar-sm {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--sky-100);
+  color: var(--sky-800);
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.saved-social-account {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--slate-200);
+  border-radius: 12px;
+  background: var(--white);
+  margin-bottom: 8px;
+  transition: all var(--transition);
+}
+
+.saved-social-account:hover {
+  border-color: var(--sky-500);
+  background: var(--sky-50);
+}
+
+/* ==========================================================================
+   COMPACT INTERACTIVE STORE MAP CARD (Shop AA14, Everyday Supermarket, Choba)
+   ========================================================================== */
+.store-map-card {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 18px;
+  margin: 26px 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  align-items: center;
+  box-shadow: var(--shadow-xs);
+}
+
+@media (min-width: 820px) {
+  .store-map-card {
+    grid-template-columns: 1.05fr 0.95fr;
+    padding: 24px 26px;
+    gap: 24px;
+  }
+}
+
+.store-map-title {
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--navy-950);
+  margin: 8px 0 6px;
+  line-height: 1.28;
+}
+
+.store-map-desc {
+  font-size: 0.84rem;
+  color: var(--slate-600);
+  line-height: 1.58;
+  margin-bottom: 14px;
+}
+
+.store-map-eta {
+  background: var(--sky-50);
+  border: 1px solid var(--sky-200);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.81rem;
+  color: var(--navy-900);
+  margin-bottom: 12px;
+}
+
+.store-map-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.store-map-frame-wrap {
+  width: 100%;
+  height: 230px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1.5px solid var(--slate-200);
+  background: var(--slate-100);
+}
+
+@media (min-width: 820px) {
+  .store-map-frame-wrap { height: 245px; }
+}
+
+.store-map-frame-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+

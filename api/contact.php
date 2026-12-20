@@ -7,6 +7,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     json_response(['success' => false, 'message' => 'Method not allowed'], 405);
 }
 
+enforce_rate_limit('contact_submit', 8, 900);
+
 $data    = get_json_body();
 $name    = clean_str($data['name'] ?? '', 120);
 $phone   = clean_str($data['phone'] ?? '', 40);

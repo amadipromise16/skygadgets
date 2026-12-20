@@ -10,6 +10,7 @@ const SkyApp = (() => {
     search: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`,
     heart: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
     heartFill: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
+    user: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
     cart: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>`,
     cartSm: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>`,
     menu: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>`,
@@ -88,6 +89,10 @@ const SkyApp = (() => {
                 <span class="badge-count empty" id="wishlist-badge">0</span>
               </button>
 
+              <button type="button" class="icon-btn" id="open-account-btn" aria-label="Sign in to your account">
+                ${ICONS.user}
+              </button>
+
               <button type="button" class="icon-btn" id="open-cart-btn" aria-label="Open Cart">
                 ${ICONS.cart}
                 <span class="badge-count empty" id="cart-badge">0</span>
@@ -113,8 +118,9 @@ const SkyApp = (() => {
                   </ul>
 
                   <div class="nav-drop-divider"></div>
-                  <div class="nav-drop-group-label">Customer Care &amp; Info</div>
+                  <div class="nav-drop-group-label">Account &amp; Support</div>
                   <ul class="nav-drop-list">
+                    <li><button type="button" class="nav-drop-link" id="nav-auth-trigger" style="width:100%;"><span>Sign In / My Account</span>${ICONS.chevronRight}</button></li>
                     <li><a class="nav-drop-link ${activePage === 'track' ? 'active' : ''}" href="track-order.html"><span>Track Your Order</span>${ICONS.chevronRight}</a></li>
                     <li><a class="nav-drop-link ${activePage === 'about' ? 'active' : ''}" href="about.html"><span>About Sky Gadgets</span>${ICONS.chevronRight}</a></li>
                     <li><a class="nav-drop-link ${activePage === 'help' ? 'active' : ''}" href="help.html"><span>Help Center &amp; FAQ</span>${ICONS.chevronRight}</a></li>
@@ -168,9 +174,9 @@ const SkyApp = (() => {
                   <img src="assets/images/logo-skygadgets-nav.png" alt="Sky Gadgets">
                 </a>
                 <p style="font-size:0.84rem;color:#94A3B8;margin-bottom:14px;line-height:1.6;">
-                  Sky Gadgets Hub is your trusted Port Harcourt (Choba) and nationwide destination for verified UK Used &amp; Brand New MacBooks, iPhones, Samsung Galaxy Ultra, Apple iPads, AirPods, HP/Dell/Lenovo laptops, and PlayStation 5 consoles.
+                  Sky Gadgets Hub is your trusted Port Harcourt and nationwide destination for verified UK Used &amp; Brand New MacBooks, iPhones, Samsung Galaxy Ultra, Apple iPads, AirPods, HP/Dell/Lenovo laptops, and PlayStation 5 consoles.
                 </p>
-                <div class="footer-contact-item"><strong>Location:</strong> <span>${cfg.location}</span></div>
+                <div class="footer-contact-item"><strong>Shop Address:</strong> <span>${cfg.location}</span></div>
                 <div class="footer-contact-item"><strong>Phone / WhatsApp:</strong> <a href="tel:${cfg.whatsappRaw}">${cfg.whatsappDisplay}</a></div>
                 <div class="footer-contact-item"><strong>Email:</strong> <a href="mailto:${cfg.email}">${cfg.email}</a></div>
               </div>
@@ -211,10 +217,10 @@ const SkyApp = (() => {
             </div>
 
             <div class="footer-bottom">
-              <div>&copy; ${new Date().getFullYear()} Sky Gadgets Hub. All rights reserved. Port Harcourt, Nigeria.</div>
+              <div>&copy; ${new Date().getFullYear()} Sky Gadgets Hub. All rights reserved. • Built by <strong style="color:#38BDF8;">${cfg.agencyCredit}</strong></div>
               <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">
+                <span>Shop AA14, Everyday Supermarket, Choba, PH</span>
                 <span>100% Genuine Hardware</span>
-                <span>Port Harcourt &amp; Nationwide Delivery</span>
               </div>
             </div>
           </div>
@@ -237,6 +243,7 @@ const SkyApp = (() => {
     mountDrawersAndModals();
     bindChromeEvents();
     updateHeaderBadges();
+    if (window.SkyAuth) SkyAuth.updateAccountButton();
   }
 
   function mountDrawersAndModals() {
@@ -341,6 +348,13 @@ const SkyApp = (() => {
     document.getElementById('close-cart-btn')?.addEventListener('click', closeAllDrawers);
     document.getElementById('open-wishlist-btn')?.addEventListener('click', openWishlistDrawer);
     document.getElementById('close-wishlist-btn')?.addEventListener('click', closeAllDrawers);
+    document.getElementById('open-account-btn')?.addEventListener('click', () => {
+      if (window.SkyAuth) SkyAuth.openModal('signin');
+    });
+    document.getElementById('nav-auth-trigger')?.addEventListener('click', () => {
+      setNavOpen(false);
+      if (window.SkyAuth) SkyAuth.openModal('signin');
+    });
     document.getElementById('sky-drawer-backdrop')?.addEventListener('click', closeAllDrawers);
 
     ['sky-quickview-modal', 'sky-checkout-modal', 'sky-lightbox-modal'].forEach(id => {
@@ -733,6 +747,7 @@ const SkyApp = (() => {
     const modal = document.getElementById('sky-checkout-modal');
     const content = document.getElementById('checkout-modal-content');
     if (!modal || !content) return;
+    const activeUser = window.SkyAuth ? SkyAuth.getCurrentUser() : null;
 
     content.innerHTML = `
       <button type="button" class="modal-close-btn" onclick="document.getElementById('sky-checkout-modal').classList.remove('open')">✕</button>
@@ -760,23 +775,23 @@ const SkyApp = (() => {
         <div class="form-grid two-col">
           <div class="form-field">
             <label for="co-name">Full Name *</label>
-            <input id="co-name" name="customerName" required placeholder="e.g. Promise Amadi">
+            <input id="co-name" name="customerName" required placeholder="e.g. Promise Amadi" value="${escapeHtml(activeUser?.name || '')}">
           </div>
           <div class="form-field">
             <label for="co-phone">Phone / WhatsApp Number *</label>
-            <input id="co-phone" name="phone" required placeholder="e.g. 0812 080 6046">
+            <input id="co-phone" name="phone" required placeholder="e.g. 0812 080 6046" value="${escapeHtml(activeUser?.phone || '')}">
           </div>
         </div>
         <div class="form-grid two-col">
           <div class="form-field">
             <label for="co-email">Email Address *</label>
-            <input id="co-email" type="email" name="email" required placeholder="you@example.com">
+            <input id="co-email" type="email" name="email" required placeholder="you@example.com" value="${escapeHtml(activeUser?.email || '')}">
           </div>
           <div class="form-field">
             <label for="co-method">Delivery / Pickup Method *</label>
             <select id="co-method" name="deliveryMethod">
               <option value="Port Harcourt Express Rider">Port Harcourt Express Rider (Same Day)</option>
-              <option value="Choba Store Pickup (PH)">Pickup at Sky Gadgets (Choba, PH)</option>
+              <option value="Shop AA14 Everyday Supermarket Pickup (Choba, PH)">Pickup at Shop AA14, Everyday Supermarket, Choba, PH</option>
               <option value="Nationwide Insured Waybill">Nationwide Insured Waybill (24–48 hrs)</option>
             </select>
           </div>
@@ -866,11 +881,92 @@ const SkyApp = (() => {
       .replace(/'/g, '&#39;');
   }
 
+  function renderStoreMapCard(mountId) {
+    const host = document.getElementById(mountId);
+    if (!host) return;
+    const cfg = SkyAPI.STORE_CONFIG;
+    const embedSrc = `https://maps.google.com/maps?q=${encodeURIComponent(cfg.mapQuery)}&t=&z=16&ie=UTF8&iwloc=&output=embed`;
+    const directMapUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(cfg.mapQuery)}&travelmode=driving`;
+
+    host.innerHTML = `
+      <section class="store-map-card" aria-label="Sky Gadgets Hub Physical Shop Location">
+        <div class="store-map-info">
+          <span class="pill-brand">VISIT OUR PHYSICAL SHOP</span>
+          <h2 class="store-map-title">Shop AA14, Everyday Supermarket, Choba, PH</h2>
+          <p class="store-map-desc">Walk into our store inside Everyday Supermarket, Choba, Port Harcourt to inspect your MacBook, iPhone, Samsung Ultra, Apple iPad, AirPods, or PS5 in person. Tap below to turn on your location and see live driving/walking minutes straight to our door.</p>
+          <div id="${mountId}-eta" class="store-map-eta" style="display:none;"></div>
+          <div class="store-map-actions">
+            <button type="button" class="btn btn-primary" id="${mountId}-gps-btn">Get Live Directions &amp; Travel Time</button>
+            <a class="btn btn-outline-sky" href="${directMapUrl}" target="_blank" rel="noopener">Open in Google Maps</a>
+          </div>
+        </div>
+        <div class="store-map-frame-wrap">
+          <iframe
+            title="Map to Shop AA14, Everyday Supermarket, Choba, Port Harcourt"
+            src="${embedSrc}"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </section>
+    `;
+
+    document.getElementById(`${mountId}-gps-btn`)?.addEventListener('click', () => {
+      const etaBox = document.getElementById(`${mountId}-eta`);
+      if (!navigator.geolocation) {
+        window.open(directMapUrl, '_blank', 'noopener');
+        return;
+      }
+      if (etaBox) {
+        etaBox.style.display = 'block';
+        etaBox.textContent = 'Detecting your live location to calculate travel time to Everyday Supermarket, Choba...';
+      }
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          const lat1 = pos.coords.latitude;
+          const lon1 = pos.coords.longitude;
+          const lat2 = cfg.shopCoords.lat;
+          const lon2 = cfg.shopCoords.lng;
+          // Haversine road-adjusted distance & realistic PH travel ETA
+          const R = 6371;
+          const dLat = (lat2 - lat1) * Math.PI / 180;
+          const dLon = (lon2 - lon1) * Math.PI / 180;
+          const a = Math.sin(dLat / 2) ** 2 +
+            Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLon / 2) ** 2;
+          const straightKm = R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+          const roadKm = Math.max(0.2, straightKm * 1.28);
+          const driveMin = Math.max(2, Math.round((roadKm / 30) * 60));
+          const walkMin = Math.max(3, Math.round((roadKm / 4.8) * 60));
+          const navUrl = `https://www.google.com/maps/dir/?api=1&origin=${lat1},${lon1}&destination=${encodeURIComponent(cfg.mapQuery)}&travelmode=driving`;
+
+          if (etaBox) {
+            etaBox.style.display = 'block';
+            etaBox.innerHTML = `
+              <strong>Estimated Distance: ${roadKm.toFixed(1)} km</strong> — approx. <strong>${driveMin} min drive</strong>${roadKm <= 5 ? ` (${walkMin} min walk)` : ''} to Shop AA14, Everyday Supermarket, Choba.
+              <div style="margin-top:6px;"><a href="${navUrl}" target="_blank" rel="noopener" style="color:#0369A1;font-weight:800;text-decoration:underline;">Launch Turn-by-Turn Google Maps Navigation →</a></div>
+            `;
+          }
+          window.open(navUrl, '_blank', 'noopener');
+        },
+        () => {
+          if (etaBox) {
+            etaBox.style.display = 'block';
+            etaBox.innerHTML = `Location permission not granted — opening Google Maps directly so your phone can calculate live travel minutes. <a href="${directMapUrl}" target="_blank" rel="noopener" style="color:#0369A1;font-weight:800;text-decoration:underline;">Open Google Maps →</a>`;
+          }
+          window.open(directMapUrl, '_blank', 'noopener');
+        },
+        { enableHighAccuracy: true, timeout: 8000 }
+      );
+    });
+  }
+
   return {
     WA_SVG,
     ICONS,
     renderChrome,
     renderProductCard,
+    renderStoreMapCard,
     addToCart,
     updateCartQty,
     removeCartItem,

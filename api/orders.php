@@ -7,6 +7,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     json_response(['success' => false, 'message' => 'Method not allowed'], 405);
 }
 
+enforce_rate_limit('orders_create', 10, 900);
+
 $data = get_json_body();
 
 $customerName     = clean_str($data['customerName'] ?? '', 120);
