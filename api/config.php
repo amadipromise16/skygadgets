@@ -5,7 +5,7 @@ declare(strict_types=1);
  * Sky Gadgets Hub — Hardened PHP Backend Configuration & Security Utilities
  * Store Contact: Skygadgetshub@gmail.com | WhatsApp: 08120806046
  * Shop Address: Shop AA14, Everyday Supermarket, Choba, Port Harcourt
- * Built by: DD Amadi.media
+ * Built by: digimadi.media
  */
 
 define('SKY_BRAND', 'Sky Gadgets Hub');

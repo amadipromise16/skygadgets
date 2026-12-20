@@ -16,7 +16,7 @@ const SkyAPI = (() => {
     location: 'Shop AA14, Everyday Supermarket, Choba, Port Harcourt',
     mapQuery: 'Everyday Supermarket, Choba, Port Harcourt, Rivers State, Nigeria',
     shopCoords: Object.freeze({ lat: 4.8965, lng: 6.9125 }),
-    agencyCredit: 'DD Amadi.media'
+    agencyCredit: 'digimadi.media'
   });
 
   let phpBackendAvailable = null;
