@@ -317,3 +317,4 @@ const SkyAPI = (() => {
     buildWhatsAppUrl
   };
 })();
+window.SkyAPI = SkyAPI;

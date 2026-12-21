@@ -316,10 +316,12 @@ const SkyAuth = (() => {
 
   function closeModal() {
     document.getElementById('sky-auth-modal')?.classList.remove('open');
+    document.body.style.overflow = '';
   }
 
   function openModal(view = 'signin', prefill = {}) {
     const user = getCurrentUser();
+    document.body.style.overflow = 'hidden';
     if (user && (view === 'signin' || view === 'account')) {
       renderAccountView(user);
       return;
@@ -833,3 +835,4 @@ const SkyAuth = (() => {
     updateAccountButton
   };
 })();
+window.SkyAuth = SkyAuth;

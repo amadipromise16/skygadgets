@@ -243,7 +243,7 @@ const SkyApp = (() => {
     mountDrawersAndModals();
     bindChromeEvents();
     updateHeaderBadges();
-    if (window.SkyAuth) SkyAuth.updateAccountButton();
+    if (typeof SkyAuth !== 'undefined') SkyAuth.updateAccountButton();
   }
 
   function mountDrawersAndModals() {
@@ -348,12 +348,16 @@ const SkyApp = (() => {
     document.getElementById('close-cart-btn')?.addEventListener('click', closeAllDrawers);
     document.getElementById('open-wishlist-btn')?.addEventListener('click', openWishlistDrawer);
     document.getElementById('close-wishlist-btn')?.addEventListener('click', closeAllDrawers);
-    document.getElementById('open-account-btn')?.addEventListener('click', () => {
-      if (window.SkyAuth) SkyAuth.openModal('signin');
+    document.getElementById('open-account-btn')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof SkyAuth !== 'undefined') SkyAuth.openModal('signin');
     });
-    document.getElementById('nav-auth-trigger')?.addEventListener('click', () => {
+    document.getElementById('nav-auth-trigger')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
       setNavOpen(false);
-      if (window.SkyAuth) SkyAuth.openModal('signin');
+      if (typeof SkyAuth !== 'undefined') SkyAuth.openModal('signin');
     });
     document.getElementById('sky-drawer-backdrop')?.addEventListener('click', closeAllDrawers);
 
@@ -678,6 +682,7 @@ const SkyApp = (() => {
 
   function closeAllModals() {
     document.querySelectorAll('.modal-overlay.open').forEach(m => m.classList.remove('open'));
+    document.body.style.overflow = '';
   }
 
   /* ========================================================================
@@ -747,7 +752,7 @@ const SkyApp = (() => {
     const modal = document.getElementById('sky-checkout-modal');
     const content = document.getElementById('checkout-modal-content');
     if (!modal || !content) return;
-    const activeUser = window.SkyAuth ? SkyAuth.getCurrentUser() : null;
+    const activeUser = typeof SkyAuth !== 'undefined' ? SkyAuth.getCurrentUser() : null;
 
     content.innerHTML = `
       <button type="button" class="modal-close-btn" onclick="document.getElementById('sky-checkout-modal').classList.remove('open')">✕</button>
@@ -981,3 +986,4 @@ const SkyApp = (() => {
     escapeHtml
   };
 })();
+window.SkyApp = SkyApp;
