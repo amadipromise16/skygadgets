@@ -2,50 +2,65 @@
   {
     "name": "Apple",
     "slug": "apple",
+    "logo": "assets/images/brands/apple.svg",
     "tagline": "MacBooks, iPhones, Apple iPads & AirPods",
-    "accent": "#0284C7",
+    "accent": "#0F172A",
     "featured": true
   },
   {
     "name": "Samsung",
     "slug": "samsung",
-    "tagline": "Galaxy S21 to S25 Ultra Flagship Phones",
-    "accent": "#0EA5E9",
+    "logo": "assets/images/brands/samsung.svg",
+    "tagline": "Galaxy S21 to S26 Ultra & Z Fold / Flip",
+    "accent": "#1428A0",
+    "featured": true
+  },
+  {
+    "name": "Google",
+    "slug": "google",
+    "logo": "assets/images/brands/google.svg",
+    "tagline": "Google Pixel 7 to Pixel 11 Pro XL & Fold",
+    "accent": "#2563EB",
     "featured": true
   },
   {
     "name": "HP",
     "slug": "hp",
+    "logo": "assets/images/brands/hp.svg",
     "tagline": "EliteBook Executive Business Laptops",
-    "accent": "#0369A1",
+    "accent": "#0096D6",
     "featured": true
   },
   {
     "name": "Dell",
     "slug": "dell",
+    "logo": "assets/images/brands/dell.svg",
     "tagline": "XPS & Latitude Pro Ultrabooks",
-    "accent": "#1D4ED8",
+    "accent": "#007DB8",
     "featured": true
   },
   {
     "name": "Lenovo",
     "slug": "lenovo",
-    "tagline": "ThinkPad Business & Productivity Series",
-    "accent": "#0F172A",
+    "logo": "assets/images/brands/lenovo.svg",
+    "tagline": "ThinkPad X1 Carbon & Business Series",
+    "accent": "#E2231A",
     "featured": true
   },
   {
     "name": "Sony",
     "slug": "sony",
+    "logo": "assets/images/brands/sony.svg",
     "tagline": "PlayStation 5 Slim, PS5 Pro & DualSense",
-    "accent": "#2563EB",
+    "accent": "#003791",
     "featured": true
   },
   {
     "name": "Anker",
     "slug": "anker",
+    "logo": "assets/images/brands/anker.svg",
     "tagline": "GaN Fast Chargers & USB-C Hubs",
-    "accent": "#0284C7",
+    "accent": "#00A7E1",
     "featured": true
   }
 ]

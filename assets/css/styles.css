@@ -3180,3 +3180,202 @@ button {
   display: block;
 }
 
+/* ==========================================================================
+   MENU SIGN IN CTA, SOCIAL LINKS, BRAND LOGOS, HELP CENTER & ABOUT REVIEWS
+   ========================================================================== */
+.nav-drop-cta-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.nav-drop-auth-cta {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 12px;
+  border-radius: 10px;
+  background: var(--grad-brand);
+  color: var(--white);
+  font-size: 0.84rem;
+  font-weight: 800;
+  box-shadow: var(--shadow-sky);
+  transition: filter var(--transition), transform var(--transition);
+}
+
+.nav-drop-auth-cta:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.nav-drop-wa-cta {
+  margin-top: 0;
+}
+
+.footer-social-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.footer-social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--white);
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.footer-social-pill:hover {
+  background: var(--sky-600);
+  border-color: var(--sky-400);
+}
+
+.brand-logo-strip-img {
+  height: 44px;
+  width: auto;
+  max-width: 96px;
+  object-fit: contain;
+  margin-bottom: 4px;
+}
+
+.brand-dir-logo-box {
+  width: 96px;
+  height: 68px;
+  border-radius: 14px;
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  overflow: hidden;
+}
+
+.brand-dir-logo-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Need Help Support Cards */
+.help-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 24px;
+}
+
+@media (min-width: 820px) {
+  .help-quick-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+}
+
+.help-quick-card {
+  background: var(--white);
+  border: 1.5px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: all var(--transition);
+}
+
+.help-quick-card:hover {
+  border-color: var(--sky-500);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.help-quick-card h3 {
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: var(--navy-950);
+}
+
+.help-quick-card p {
+  font-size: 0.8rem;
+  color: var(--slate-600);
+  line-height: 1.45;
+}
+
+.help-quick-action {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--sky-700);
+}
+
+/* About Page Customer Reviews */
+.store-reviews-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 860px) {
+  .store-reviews-grid { grid-template-columns: 1.25fr 0.85fr; align-items: start; }
+}
+
+.review-card-item {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.review-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.review-author-name {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--navy-950);
+}
+
+.review-meta-date {
+  font-size: 0.74rem;
+  color: var(--slate-500);
+  font-weight: 600;
+}
+
+.recent-tokens-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.token-pill-btn {
+  padding: 5px 11px;
+  border-radius: 99px;
+  background: var(--sky-50);
+  border: 1px solid var(--sky-200);
+  color: var(--sky-800);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.token-pill-btn:hover {
+  background: var(--sky-600);
+  color: var(--white);
+  border-color: var(--sky-600);
+}
+
+

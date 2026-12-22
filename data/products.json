@@ -4279,5 +4279,2445 @@
     },
     "bundleIds": [],
     "reviews": []
+  },
+  {
+    "id": "google-pixel-11-pro-xl",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 11 Pro XL",
+    "shortTitle": "Google Pixel 11 Pro XL",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "Brand New Sealed",
+    "price": 1530000,
+    "oldPrice": 1600000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-11-pro-xl-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-11-pro-xl-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-11-pro-xl-3.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-11-pro-xl-4.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 350000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Canyon",
+          "hex": "#475569"
+        },
+        {
+          "name": "Olive",
+          "hex": "#475569"
+        },
+        {
+          "name": "Fog",
+          "hex": "#475569"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Google hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "Key Features: Google Pixel 11 Pro XL\nDisplay: 6.8-inch Super Actua LTPO OLED display.\nResolution: 1344 × 2992 pixels.\nRefresh Rate: Adaptive 1–120Hz Smooth Display.\nProcessor: Google Tensor G6 chipset.\nRAM: 12GB / 16GB.\nStorage: 256GB / 512GB .\nOS: Android 17, up to 7 major OS updates\nRear Camera: 50MP wide + 48MP ultrawide + 48MP telephoto.\nFront Camera: 42MP Dual PD selfie camera with autofocus.\nZoom: 5x optical zoom and up to 120x Pro Zoom.\nBattery: 5,115mAh typical capacity.\nCharging: 45W wired fast charging and up to 25W Pixelsnap wireless charging.\nOperating System: Android 17.\nNetwork: 5G connectivity.\nSIM: Nano-SIM + eSIM (regional availability applies).\nProtection: IP68 dust and water resistance.\nSecurity: Titan M3 security...",
+    "specs": {
+      "Brand": "Google Pixel",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "google-pixel-11-pro-fold",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 11 Pro Fold",
+    "shortTitle": "Google Pixel 11 Pro Fold",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "Brand New Sealed",
+    "price": 2090000,
+    "oldPrice": 2150000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-11-pro-fold-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-11-pro-fold-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-11-pro-fold-3.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-11-pro-fold-4.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Olive",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Google hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "Key Features: Google Pixel 11 Pro Fold\nDisplay: 6.5-inch Super Actua OLED cover display and 8-inch Super Actua Flex foldable OLED inner display.\nRefresh Rate: Smooth Display with adaptive 1–120Hz refresh rate.\nProcessor: Google Tensor G6 chipset.\nRAM: 16GB.\nStorage: 256GB \nOS: Android 17, up to 7 major OS updates\nRear Camera: 48MP wide + 10.5MP ultrawide + 10.8MP 5x telephoto camera.\nFront Camera: 10MP selfie camera.\nZoom: Up to 30x Super Zoom.\nBattery: 4,806mAh typical capacity.\nCharging: 30W wired fast charging and up to 25W Qi2.2 wireless charging.\nOperating System: Android 17.\nNetwork: 5G connectivity.\nSIM: Nano-SIM + eSIM.\nSecurity: Titan M3 security chip, fingerprint and face unlock.\nProtection: IP68 dust and water resistance.",
+    "specs": {
+      "Brand": "Google Pixel",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "google-pixel-10-pro-xl",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 10 Pro XL",
+    "shortTitle": "Google Pixel 10 Pro XL",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "Brand New Sealed",
+    "price": 1270000,
+    "oldPrice": 1305000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-10-pro-xl-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-10-pro-xl-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-10-pro-xl-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-10-pro-xl-4.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB 16GB RAM",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 110000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Moonstone",
+          "hex": "#475569"
+        },
+        {
+          "name": "Jade",
+          "hex": "#475569"
+        },
+        {
+          "name": "Porcelain",
+          "hex": "#F1F5F9"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Google hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$42",
+    "specs": {
+      "Brand": "Google Pixel",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "google-pixel-10-pro",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 10 Pro",
+    "shortTitle": "Google Pixel 10 Pro",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "Brand New Sealed",
+    "price": 1210000,
+    "oldPrice": 1250000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-10-pro-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-10-pro-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-10-pro-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 140000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Moonstone",
+          "hex": "#475569"
+        },
+        {
+          "name": "Jade",
+          "hex": "#475569"
+        },
+        {
+          "name": "Porcelain",
+          "hex": "#F1F5F9"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Google hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$42",
+    "specs": {
+      "Brand": "Google Pixel",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "google-pixel-10",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 10",
+    "shortTitle": "Google Pixel 10",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "Brand New Sealed",
+    "price": 890000,
+    "oldPrice": 940000,
+    "discount": 5,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-10-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-10-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-10-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-10-4.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB 12GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB 12GB",
+          "priceDelta": 130000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Indigo",
+          "hex": "#475569"
+        },
+        {
+          "name": "Frost",
+          "hex": "#475569"
+        },
+        {
+          "name": "Lemon grass",
+          "hex": "#475569"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Brand: Google",
+      "Model: Pixel 10",
+      "Display: 6.3-inch Actua OLED",
+      "Resolution: Full HD+",
+      "Refresh Rate: 120Hz",
+      "Processor: Google Tensor G5"
+    ],
+    "description": "Key Features: Google Pixel 10\nBrand: Google\nModel: Pixel 10\nDisplay: 6.3-inch Actua OLED\nResolution: Full HD+\nRefresh Rate: 120Hz\nProcessor: Google Tensor G5\nRear Camera: Advanced AI-powered dual-camera system\nFront Camera: High-resolution front camera\nConnectivity: 5G\nCharging: Fast charging and wireless charging\nBattery: All-day battery life\nWater and Dust Resistance: IP68\nOperating System: Android\nAI Features: Magic Editor, Best Take and Circle to Search",
+    "specs": {
+      "Brand": "Google",
+      "Model": "Pixel 10",
+      "Display": "6.3-inch Actua OLED",
+      "Resolution": "Full HD+",
+      "Refresh Rate": "120Hz",
+      "Processor": "Google Tensor G5",
+      "Rear Camera": "Advanced AI-powered dual-camera system",
+      "Front Camera": "High-resolution front camera",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "google-pixel-9-pro-xl",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 9 Pro XL 5G Smartphone",
+    "shortTitle": "Google Pixel 9 Pro XL 5G Smartphone",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "Brand New / Clean",
+    "price": 970000,
+    "oldPrice": 1000000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-9-pro-xl-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-9-pro-xl-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-9-pro-xl-3.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-9-pro-xl-4.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 140000
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 320000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Porcelain",
+          "hex": "#F1F5F9"
+        },
+        {
+          "name": "Rose Quartz",
+          "hex": "#F472B6"
+        },
+        {
+          "name": "Hazel",
+          "hex": "#64748B"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Google hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$41",
+    "specs": {
+      "Brand": "Google Pixel",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "google-pixel-9-pro-fold",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 9 Pro",
+    "shortTitle": "Google Pixel 9 Pro",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "Brand New Sealed",
+    "price": 910000,
+    "oldPrice": 940000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-9-pro-fold-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-9-pro-fold-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-9-pro-fold-4.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256gb",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Porcelain",
+          "hex": "#F1F5F9"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Google hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "Key Features: Google Pixel 9 Pro\n6.3-inch Super Actual LTPO OLED display.\n1280 × 2856 pixels resolution.\nAdaptive 1–120Hz refresh rate.\nGoogle Tensor G4 processor.\n16GB RAM for smooth multitasking.\nStorage options: 256GB.\n50MP wide rear camera.\n48MP ultrawide camera with Macro Focus.\n48MP telephoto camera with 5x optical zoom.\n42MP front camera with autofocus.\n4,700mAh battery capacity.\nFast wired and wireless charging.\nAndroid operating system with Google AI features.\n5G network connectivity.\nIP68 water and dust resistance.\nSeven years of OS, security and Pixel Drop updates.\nCorning Gorilla Glass Victus 2 protection.\nDual SIM support (Nano SIM and eSIM).",
+    "specs": {
+      "Brand": "Google Pixel",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "google-pixel-9",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 9 12gb Ram 128gb Rom Android 14",
+    "shortTitle": "Google Pixel 9 12gb Ram 128gb Rom Android 14",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "Brand New / Clean",
+    "price": 740000,
+    "oldPrice": 770000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-9-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-9-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-9-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-9-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "12gb Ram 128gb Rom",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Peony",
+          "hex": "#475569"
+        },
+        {
+          "name": "Wintergreen",
+          "hex": "#15803D"
+        },
+        {
+          "name": "Porcelain",
+          "hex": "#F1F5F9"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Google hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "Key Features Of Google Pixel 9 \nDisplay: 6.3-inch Actua OLED display with a 120Hz refresh rate and up to 2,700 nits peak brightness, protected by Corning® Gorilla® Glass Victus® 2.\nPerformance: Powered by the Google Tensor G4 chip and 12GB of RAM for fast multitasking and on-device AI.\nCameras: 50MP main wide camera and a 48MP ultra-wide lens, plus a 10.5MP front camera.\nBattery: 4,700 mAh battery supporting fast wired charging, wireless charging, and Battery Share.\nDurability & Support: IP68 dust and water resistance backed by advanced hardware security and long-term updates.",
+    "specs": {
+      "Display": "6.3-inch Actua OLED display with a 120Hz refresh rate and up to 2,700 nits peak brightness, protected by Corni",
+      "Performance": "Powered by the Google Tensor G4 chip and 12GB of RAM for fast multitasking and on-device AI.",
+      "Cameras": "50MP main wide camera and a 48MP ultra-wide lens, plus a 10.5MP front camera.",
+      "Battery": "4,700 mAh battery supporting fast wired charging, wireless charging, and Battery Share.",
+      "Durability & Support": "IP68 dust and water resistance backed by advanced hardware security and long-term updates.",
+      "Brand": "Google Pixel",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "google-pixel-8",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 8 8gb Ram 128gb Rom 6.2 Inch  4575 mAh Android 14",
+    "shortTitle": "Google Pixel 8 8gb Ram 128gb Rom 6.2 Inch  4575 mAh Android 14",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "UK Used / Clean",
+    "price": 480000,
+    "oldPrice": 505000,
+    "discount": 5,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-8-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-8-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-8-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-8-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 80000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Hazel",
+          "hex": "#64748B"
+        },
+        {
+          "name": "Rose",
+          "hex": "#F472B6"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Processor:Google Tensor G3",
+      "Display:6.2-inch Actua Display with up to 120Hz refresh rate",
+      "Battery:24+ hours of battery life",
+      "Up to 72 hours with Extreme Battery Saver mode",
+      "Cameras:50MP Main Camera",
+      "12MP Ultrawide Camera with Macro Focus"
+    ],
+    "description": "Key Features of  Google Pixel 8\nProcessor:Google Tensor G3\n\nDisplay:6.2-inch Actua Display with up to 120Hz refresh rate\n\nBattery:24+ hours of battery life\nUp to 72 hours with Extreme Battery Saver mode\n\nCameras:50MP Main Camera\n12MP Ultrawide Camera with Macro Focus\n\nSecurity:Titan M2 security coprocessor\nVPN by Google One\n\nSoftware Updates:Up to 7 years of Android OS updates\nUp to 7 years of security updates\nUp to 7 years of Pixel Feature Drops\n\nSee more.",
+    "specs": {
+      "Brand": "Google Pixel",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "google-pixel-7-pro",
+    "sku": "SKY-GOOGLEPIXE",
+    "title": "Google Pixel 7 Pro 5G Smartphone",
+    "shortTitle": "Google Pixel 7 Pro 5G Smartphone",
+    "brand": "Google",
+    "category": "iphones",
+    "categoryLabel": "GOOGLE PIXEL & PHONES",
+    "subcategory": "google-pixel",
+    "condition": "UK Used / Clean",
+    "price": 470000,
+    "oldPrice": 550000,
+    "discount": 15,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/google-pixel-7-pro-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-7-pro-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-7-pro-3.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/google-pixel-7-pro-4.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 70000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Obsidian",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Snow",
+          "hex": "#475569"
+        },
+        {
+          "name": "Hazel",
+          "hex": "#64748B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Google hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Google Pixel",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-s26-ultra",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "Samsung Galaxy S26 Ultra 12gb Ram 256gb 6.9 Dual SIM 5000 mAh 5G",
+    "shortTitle": "Samsung Galaxy S26 Ultra 12gb Ram 256gb 6.9 Dual SIM 5000 mAh 5G",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "SAMSUNG & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New Sealed",
+    "price": 1340000,
+    "oldPrice": 1400000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s26-ultra-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s26-ultra-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s26-ultra-3.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s26-ultra-4.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "12GB 256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "12GB 512GB",
+          "priceDelta": 240000
+        },
+        {
+          "label": "16GB 1TB",
+          "priceDelta": 1100000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Cobalt Violet",
+          "hex": "#475569"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Silver Shadow",
+          "hex": "#CBD5E1"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.9-inch Dynamic AMOLED 2X Quad HD+",
+      "Refresh Rate: Adaptive 120Hz",
+      "RAM: 12GB",
+      "Storage: 256GB",
+      "Operating System: Android 16 with Samsung One UI 8.5",
+      "Network: 5G connectivity"
+    ],
+    "description": "Key Features: Samsung Galaxy S26 Ultra\nDisplay: 6.9-inch Dynamic AMOLED 2X Quad HD+\nRefresh Rate: Adaptive 120Hz\nRAM: 12GB\nStorage: 256GB\nOperating System: Android 16 with Samsung One UI 8.5\nNetwork: 5G connectivity\nSIM: Dual SIM (Nano-SIM + eSIM)\nBattery: 5,000mAh\nCharging: Fast charging support\nConnectivity: USB Type-C 3.2, DisplayPort 1.2 and USB OTG\nFeatures: Samsung Galaxy AI\nSoftware Support: Up to 7 major Android OS upgrades\nWarranty: Nigeria warranty",
+    "specs": {
+      "Display": "6.9-inch Dynamic AMOLED 2X Quad HD+",
+      "Refresh Rate": "Adaptive 120Hz",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Operating System": "Android 16 with Samsung One UI 8.5",
+      "Network": "5G connectivity",
+      "SIM": "Dual SIM (Nano-SIM + eSIM)",
+      "Battery": "5,000mAh",
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-s26-plus",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "Samsung Galaxy S26 plus 5G 12GB RAM 256GB ROM 6.7\" Android 16 4900mAh",
+    "shortTitle": "Samsung Galaxy S26 plus 5G 12GB RAM 256GB ROM 6.7\" Android...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "SAMSUNG & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New Sealed",
+    "price": 1525000,
+    "oldPrice": 1557000,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s26-plus-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s26-plus-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s26-plus-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s26-plus-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB 12GB RAM",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB 12GB RAM",
+          "priceDelta": 255000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Cobalt Violet",
+          "hex": "#475569"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Silver Shadow",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Pink Gold",
+          "hex": "#D4A373"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Samsung hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$42",
+    "specs": {
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-z-fold-8-ultra",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "Samsung Galaxy Z Fold 8 5G Ultra 16gb Ram 1TB Rom 5000mAh Andriod 17",
+    "shortTitle": "Samsung Galaxy Z Fold 8 5G Ultra 16gb Ram 1TB Rom 5000mAh...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "SAMSUNG & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New Sealed",
+    "price": 2475375,
+    "oldPrice": 2583000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-8-ultra-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-8-ultra-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-8-ultra-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-8-ultra-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 139913
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 861000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#475569"
+        },
+        {
+          "name": "Cream",
+          "hex": "#475569"
+        },
+        {
+          "name": "Violet",
+          "hex": "#475569"
+        },
+        {
+          "name": "Shadow",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Samsung Galaxy Z Fold 8 Ultra Foldable Smartphone",
+      "Android 17 with One UI",
+      "12GB RAM + 256GB ROM",
+      "12GB RAM + 512GB ROM",
+      "16GB RAM + 1TB ROM",
+      "Powerful Flagship Processor"
+    ],
+    "description": "Key Features: Samsung Galaxy Z Fold 8 Ultra\nSamsung Galaxy Z Fold 8 Ultra Foldable Smartphone\nAndroid 17 with One UI\n12GB RAM + 256GB ROM\n12GB RAM + 512GB ROM\n16GB RAM + 1TB ROM\nPowerful Flagship Processor\nLarge Dynamic AMOLED 2X Foldable Display\n120Hz Smooth Refresh Rate\n5,000mAh Long-Lasting Battery\nFast Charging & Wireless Charging Support\nAdvanced AI Camera System\nPremium Foldable Design\n5G Connectivity\nEnhanced Multitasking Performance\nHigh-Speed Storage Performance\nPremium Business & Productivity Smartphone\nNext-Generation Samsung Fold Technology\nView more",
+    "specs": {
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-z-fold-7",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "Samsung Galaxy Z Fold 7 256GB Rom 12GB Ram  Dual 5G",
+    "shortTitle": "Samsung Galaxy Z Fold 7 256GB Rom 12GB Ram  Dual 5G",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "SAMSUNG & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New Sealed",
+    "price": 3078075,
+    "oldPrice": 3099600,
+    "discount": 1,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-7-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-7-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-7-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256gb",
+          "priceDelta": 0
+        },
+        {
+          "label": "512gb",
+          "priceDelta": 209869
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 667275
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Processor: Qualcomm Snapdragon 8 Elite for Galaxy",
+      "RAM: 12GB",
+      "Storage: 256GB",
+      "Main Display: 8.0-inch Dynamic AMOLED 2X, 120Hz",
+      "Cover Display: 6.5-inch Dynamic AMOLED 2X, 120Hz",
+      "Rear Cameras: 200MP + 12MP + 10MP"
+    ],
+    "description": "Key Features: Samsung Galaxy Z Fold 7\nProcessor: Qualcomm Snapdragon 8 Elite for Galaxy\nRAM: 12GB\nStorage: 256GB\nMain Display: 8.0-inch Dynamic AMOLED 2X, 120Hz\nCover Display: 6.5-inch Dynamic AMOLED 2X, 120Hz\nRear Cameras: 200MP + 12MP + 10MP\nFront Cameras: Dual 10MP\nNetwork: 5G connectivity\nSIM: Dual SIM\nBattery: 4,400mAh\nCharging: Fast wired charging, wireless charging and Wireless PowerShare\nOperating System: Android with Samsung One UI\nFeatures: Galaxy AI, fingerprint sensor and face recognition\nConnectivity: Wi-Fi, Bluetooth, NFC, GPS and USB Type-C",
+    "specs": {
+      "Processor": "Qualcomm Snapdragon 8 Elite for Galaxy",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Main Display": "8.0-inch Dynamic AMOLED 2X, 120Hz",
+      "Cover Display": "6.5-inch Dynamic AMOLED 2X, 120Hz",
+      "Rear Cameras": "200MP + 12MP + 10MP",
+      "Front Cameras": "Dual 10MP",
+      "Network": "5G connectivity",
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-z-flip-7",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "Samsung Galaxy Z Flip 7 12gb Ram 512gb Rom 6.9 inch Android 16 Dual Sim 5G",
+    "shortTitle": "Samsung Galaxy Z Flip 7 12gb Ram 512gb Rom 6.9 inch Android...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "SAMSUNG & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New Sealed",
+    "price": 1765050,
+    "oldPrice": 1829625,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-flip-7-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-flip-7-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-flip-7-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256gb",
+          "priceDelta": 0
+        },
+        {
+          "label": "512gb",
+          "priceDelta": 236775
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Samsung hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$42",
+    "specs": {
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-z-fold-6",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "SAMSUNG GALAXY Z FOLD 6 12GB RAM 256GB ROM 7.6\" Android 14 4400mAh",
+    "shortTitle": "SAMSUNG GALAXY Z FOLD 6 12GB RAM 256GB ROM 7.6\" Android 14...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "SAMSUNG & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New / Clean",
+    "price": 1120000,
+    "oldPrice": 1200000,
+    "discount": 7,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-6-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-6-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-6-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-z-fold-6-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB 12GB RAM",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB 12GB RAM",
+          "priceDelta": 60000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Navy",
+          "hex": "#475569"
+        },
+        {
+          "name": "Silver Shadow",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Pink",
+          "hex": "#EC4899"
+        },
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Model: Samsung Galaxy Z Fold 6",
+      "RAM: 12GB",
+      "Internal Storage: 256GB ROM",
+      "Main Display: 7.6-inch foldable display",
+      "Operating System: Android 14",
+      "Battery Capacity: 4400 mAh"
+    ],
+    "description": "Key Features of SAMSUNG GALAXY Z Fold 6\nModel: Samsung Galaxy Z Fold 6\nRAM: 12GB\nInternal Storage: 256GB ROM\nMain Display: 7.6-inch foldable display\nOperating System: Android 14\nBattery Capacity: 4400 mAh\nDesign: Premium foldable smartphone\nMultitasking: Run multiple apps simultaneously on the large foldable screen\nEntertainment: Enjoy movies, games, videos, and apps on an expansive display\nProductivity: Ideal for business, browsing, document viewing, and multitasking",
+    "specs": {
+      "Model": "Samsung Galaxy Z Fold 6",
+      "RAM": "12GB",
+      "Internal Storage": "256GB ROM",
+      "Main Display": "7.6-inch foldable display",
+      "Operating System": "Android 14",
+      "Battery Capacity": "4400 mAh",
+      "Design": "Premium foldable smartphone",
+      "Multitasking": "Run multiple apps simultaneously on the large foldable screen",
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "samsung-galaxy-s24-plus",
+    "sku": "SKY-SAMSUNGGAL",
+    "title": "SAMSUNG S24 PLUS 12GB RAM 512GB ROM 6.7\" Android 14 4900mAh DUAL SIM",
+    "shortTitle": "SAMSUNG S24 PLUS 12GB RAM 512GB ROM 6.7\" Android 14 4900mAh...",
+    "brand": "Samsung",
+    "category": "iphones",
+    "categoryLabel": "SAMSUNG & PHONES",
+    "subcategory": "samsung",
+    "condition": "Brand New / Clean",
+    "price": 770000,
+    "oldPrice": 800000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s24-plus-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s24-plus-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s24-plus-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/samsung-galaxy-s24-plus-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "512GB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Onyx Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Marble Grey",
+          "hex": "#64748B"
+        },
+        {
+          "name": "Cobalt Violet",
+          "hex": "#475569"
+        },
+        {
+          "name": "Amber Yellow",
+          "hex": "#475569"
+        },
+        {
+          "name": "Jade Green",
+          "hex": "#15803D"
+        },
+        {
+          "name": "Sandstone Orange",
+          "hex": "#EA580C"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Samsung hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$42",
+    "specs": {
+      "Brand": "Samsung",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-15-plus",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 15 Plus 6GB RAM 128GB / 256GB 6.7 Inch Physical SIM + eSIM 4383mAh",
+    "shortTitle": "Apple iPhone 15 Plus 6GB RAM 128GB / 256GB 6.7 Inch Physical...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / Clean",
+    "price": 998400,
+    "oldPrice": 1040000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-15-plus-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-plus-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-plus-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-plus-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 145600
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Green",
+          "hex": "#15803D"
+        },
+        {
+          "name": "Yellow",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.7 inch Super Retina XDR OLED",
+      "Processor: Apple A16 Bionic chip",
+      "RAM: 6GB",
+      "Storage Options: 128GB and 256GB",
+      "Battery: 4383mAh",
+      "SIM: Physical Nano SIM + eSIM"
+    ],
+    "description": "Key Features: Apple iPhone 15 Plus\nDisplay: 6.7 inch Super Retina XDR OLED\nProcessor: Apple A16 Bionic chip\nRAM: 6GB\nStorage Options: 128GB and 256GB\nBattery: 4383mAh\nSIM: Physical Nano SIM + eSIM\nNetwork: 5G connectivity\nRear Cameras: Dual camera system with 48MP Main and 12MP Ultra Wide cameras\nFront Camera: 12MP TrueDepth camera\nPhotography: Night Mode, Portrait Mode and 2x optical quality zoom\nVideo Recording: 4K Dolby Vision HDR and Cinematic Mode\nFeatures: Dynamic Island, Face ID, USB C and wireless charging",
+    "specs": {
+      "Display": "6.7 inch Super Retina XDR OLED",
+      "Processor": "Apple A16 Bionic chip",
+      "RAM": "6GB",
+      "Storage Options": "128GB and 256GB",
+      "Battery": "4383mAh",
+      "SIM": "Physical Nano SIM + eSIM",
+      "Network": "5G connectivity",
+      "Rear Cameras": "Dual camera system with 48MP Main and 12MP Ultra Wide cameras",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-pro-2021-m1-pro-16",
+    "sku": "SKY-MACBOOKPRO",
+    "title": "Uk used Macbook Pro 2021 M1 Pro 16gb Ram 512gb Ssd 16 Inches",
+    "shortTitle": "Uk used Macbook Pro 2021 M1 Pro 16gb Ram 512gb Ssd 16 Inches",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "UK Used – Grade A",
+    "price": 1530000,
+    "oldPrice": 1610000,
+    "discount": 5,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-pro-2021-m1-pro-16-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2021-m1-pro-16-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2021-m1-pro-16-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "16GB/512GB SSD",
+          "priceDelta": 0
+        },
+        {
+          "label": "32GB/512GB SSD",
+          "priceDelta": 50000
+        },
+        {
+          "label": "32GB/1TB SSD",
+          "priceDelta": 200000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-pro-2023-m2-pro-14",
+    "sku": "SKY-MACBOOKPRO",
+    "title": "Uk used MacBook Pro M2 Pro 2023 14 Inches 16gb Ram 512gb Ssd",
+    "shortTitle": "Uk used MacBook Pro M2 Pro 2023 14 Inches 16gb Ram 512gb Ssd",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "UK Used – Grade A",
+    "price": 1770000,
+    "oldPrice": 1800000,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "UK USED GRADE A",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-pro-2023-m2-pro-14-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2023-m2-pro-14-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2023-m2-pro-14-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "16GB/512GB SSD",
+          "priceDelta": 0
+        },
+        {
+          "label": "16GB/1TB SSD",
+          "priceDelta": 120000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Brand: Apple",
+      "Model: MacBook Pro M2 Pro 2023",
+      "Condition: UK Used",
+      "Display: 14.2-Inch Liquid Retina XDR",
+      "Processor: Apple M2 Pro Chip",
+      "Memory: 16GB Unified RAM"
+    ],
+    "description": "Key Features: Uk used MacBook Pro M2 Pro 2023 14 Inches 16gb Ram 512gb Ssd\nBrand: Apple\nModel: MacBook Pro M2 Pro 2023\nCondition: UK Used\nDisplay: 14.2-Inch Liquid Retina XDR\nProcessor: Apple M2 Pro Chip\nMemory: 16GB Unified RAM\nStorage: 512GB SSD\nGraphics: Integrated Apple GPU\nKeyboard: Backlit Magic Keyboard\nCamera: 1080p FaceTime HD Camera\nAudio: Six-Speaker Sound System\nCharging: MagSafe 3\nConnectivity: Thunderbolt 4, HDMI, SDXC Card Slot and 3.5mm Headphone Jack",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-air-2025-m4-13",
+    "sku": "SKY-MACBOOKAIR",
+    "title": "Uk Used Macbook Air 2025 M4 Chip 13 Inch 16gb Ram 512gb Ssd",
+    "shortTitle": "Uk Used Macbook Air 2025 M4 Chip 13 Inch 16gb Ram 512gb Ssd",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "UK Used – Grade A",
+    "price": 1450000,
+    "oldPrice": 1500000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-air-2025-m4-13-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-air-2025-m4-13-2.jpg",
+        "label": "Angle / Color View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "16GB/512GB SSD",
+          "priceDelta": 130000
+        },
+        {
+          "label": "16GB/256GB SSD",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Original Finish",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$42",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-pro-2025-m5-14",
+    "sku": "SKY-MACBOOKPRO",
+    "title": "Apple MacBook Pro 2025 M5 14 inches 16GB-24GB",
+    "shortTitle": "Apple MacBook Pro 2025 M5 14 inches 16GB-24GB",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "Brand New Sealed",
+    "price": 2475375,
+    "oldPrice": 2535750,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-pro-2025-m5-14-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2025-m5-14-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2025-m5-14-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2025-m5-14-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "512GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "1TB",
+          "priceDelta": 430500
+        }
+      ],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "$43",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "macbook-pro-2026-m5-max-16",
+    "sku": "SKY-MACBOOKPRO",
+    "title": "Apple MacBook Pro 2026 M5 Max 16 inches 36GB Ram 2TB SSD",
+    "shortTitle": "Apple MacBook Pro 2026 M5 Max 16 inches 36GB Ram 2TB SSD",
+    "brand": "Apple",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "macbooks",
+    "condition": "Brand New Sealed",
+    "price": 6110475,
+    "oldPrice": 6229125,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/macbook-pro-2026-m5-max-16-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/macbook-pro-2026-m5-max-16-1.jpg",
+        "label": "Angle / Color View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "2TB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Space Black",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Apple hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "Key Features: Apple MacBook Pro 2026 M5 Max 16 inches\nApple M5 Max Chip\nHigh-Performance Multi-Core CPU\nAdvanced Apple Integrated GPU\n16-Core Neural Engine\n36GB Unified Memory\n2TB PCIe SSD Storage\n16.2-inch Liquid Retina XDR Display\n3456 × 2234 Native Resolution\nProMotion Technology (Up to 120Hz)\nWide Color (P3)\nTrue Tone Technology\nXDR HDR Display\nSupport for 1 Billion Colors\nApple Intelligence Ready\nHardware-Accelerated Ray Tracing\nAdvanced Media Engine (H.264, HEVC, ProRes & ProRes RAW)\nActive Cooling System\n12MP Center Stage Camera\n view more",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "hp-elitebook-840-g9",
+    "sku": "SKY-HPELITEBOO",
+    "title": "HP EliteBook 840 G9 32GB DDR5 512GB PCIe SSD 14 inch Windows 11 Pro",
+    "shortTitle": "HP EliteBook 840 G9 32GB DDR5 512GB PCIe SSD 14 inch Windows...",
+    "brand": "HP",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "uk-used-laptops",
+    "condition": "Brand New Sealed",
+    "price": 1607830,
+    "oldPrice": 1639050,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/hp-elitebook-840-g9-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/hp-elitebook-840-g9-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/hp-elitebook-840-g9-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/hp-elitebook-840-g9-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "512GB/32GB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine HP hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "Key Features: HP EliteBook 840 G9\nBrand: HP\nModel: HP EliteBook 840 G9\nPart Number: A1XS8U8#ABA\nProcessor: 12th Gen Intel Core i7-1265U\nBase Frequency: 1.80GHz\nMaximum Turbo Frequency: Up to 4.80GHz\nRAM: 32GB DDR5-4800\nStorage: 512GB NVMe SSD\nDisplay: 14-Inch WUXGA\nResolution: 1920 × 1200\nGraphics: Intel Integrated Graphics\nKeyboard: Backlit keyboard\nSecurity: Integrated fingerprint reader\nWebcam: No webcam\nOperating System: Windows 11 Pro\nWarranty: One year\nlearn more",
+    "specs": {
+      "Brand": "HP",
+      "Model": "HP EliteBook 840 G9",
+      "Part Number": "A1XS8U8#ABA",
+      "Processor": "12th Gen Intel Core i7-1265U",
+      "Base Frequency": "1.80GHz",
+      "Maximum Turbo Frequency": "Up to 4.80GHz",
+      "RAM": "32GB DDR5-4800",
+      "Storage": "512GB NVMe SSD",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "dell-xps-13-9350",
+    "sku": "SKY-DELLXPS139",
+    "title": "Dell XPS 13 9350 Intel Core Ultra 9 288V Processor 32GB LPDDR5X-8533 1TB PCIe Windows 11 Pro 13-Inch",
+    "shortTitle": "Dell XPS 13 9350 Intel Core Ultra 9 288V Processor 32GB...",
+    "brand": "Dell",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "uk-used-laptops",
+    "condition": "Brand New Sealed",
+    "price": 3106425,
+    "oldPrice": 3202500,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/dell-xps-13-9350-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/dell-xps-13-9350-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/dell-xps-13-9350-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/dell-xps-13-9350-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "32GB/1TB",
+          "priceDelta": 0
+        },
+        {
+          "label": "32GB/2TB",
+          "priceDelta": 413943
+        }
+      ],
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Intel® Core™ Ultra 9 288V Processor",
+      "AI-Enabled Architecture",
+      "8 Cores with up to 5.10GHz Speed",
+      "32GB LPDDR5X-8533 RAM (Onboard – Non-Upgradeable)",
+      "1TB PCIe NVMe SSD Storage (Upgradeable)",
+      "13.4-inch 3K OLED Touchscreen Display"
+    ],
+    "description": "Key Features: Dell XPS 13 9350 Laptop\nIntel® Core™ Ultra 9 288V Processor\nAI-Enabled Architecture\n8 Cores with up to 5.10GHz Speed\n32GB LPDDR5X-8533 RAM (Onboard – Non-Upgradeable)\n1TB PCIe NVMe SSD Storage (Upgradeable)\n13.4-inch 3K OLED Touchscreen Display\n400 Nits Brightness\nInfinityEdge Display Design\nLow Blue Light Technology\nIntel® Arc™ Graphics\nFingerprint Reader Security\nBacklit Keyboard\nWi-Fi 7 Connectivity\nBluetooth® 5.4\nWindows 11 Pro Operating System\nPremium Graphite Finish\n1-Year Warranty\nModel: XPS ULTRA9 93501TB\n View more",
+    "specs": {
+      "Brand": "Dell",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "lenovo-thinkpad-x1-carbon-g12",
+    "sku": "SKY-LENOVOTHIN",
+    "title": "Lenovo Thinkpad X1 Carbon Gen 12 Intel Core Ultra 7 155u 32gb Ddr5-5600 Ram 512gb Ssd 14 Inch Win 11 Pro",
+    "shortTitle": "Lenovo Thinkpad X1 Carbon Gen 12 Intel Core Ultra 7 155u...",
+    "brand": "Lenovo",
+    "category": "laptops",
+    "categoryLabel": "LAPTOPS & MACBOOKS",
+    "subcategory": "uk-used-laptops",
+    "condition": "Brand New Sealed",
+    "price": 2546250,
+    "oldPrice": 2625000,
+    "discount": 3,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/lenovo-thinkpad-x1-carbon-g12-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/lenovo-thinkpad-x1-carbon-g12-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/lenovo-thinkpad-x1-carbon-g12-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/lenovo-thinkpad-x1-carbon-g12-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "32GB/512GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "32GB/1TB",
+          "priceDelta": 281360
+        },
+        {
+          "label": "32GB/2TB",
+          "priceDelta": 690145
+        },
+        {
+          "label": "32GB/4TB",
+          "priceDelta": 1422228
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black Paint",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Genuine Lenovo hardware verified by Sky Gadgets Hub",
+      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
+      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+    ],
+    "description": "Key Features: Lenovo Thinkpad X1 Carbon Gen 12\nProcessor: Intel Core Ultra 7 155U Evo Platform\nSpeed: Up to 4.8GHz\nRAM: 32GB DDR5 Onboard\nStorage: 512GB PCIe NVMe M.2 SSD\nDisplay: 14\" WUXGA IPS Touchscreen\nResolution: 1920 × 1200\nKeyboard: Backlit\nSecurity: Fingerprint Reader\nOS: Windows 11 Pro\nColor: Black Paint\nWarranty: 1 Year\nPN: 21KC00A7US\nlearn more",
+    "specs": {
+      "Brand": "Lenovo",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-7in1-usbc-hub",
+      "anker-65w-3port-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-ipad-9th-gen",
+    "sku": "SKY-APPLEIPAD9",
+    "title": "Apple iPad 9th Gen wifi only 3gb 10.2 inches 64gb iPadOS 15",
+    "shortTitle": "Apple iPad 9th Gen wifi only 3gb 10.2 inches 64gb iPadOS 15",
+    "brand": "Apple",
+    "category": "ipads",
+    "categoryLabel": "APPLE IPADS",
+    "subcategory": "apple-ipads",
+    "condition": "Brand New Sealed",
+    "price": 577710,
+    "oldPrice": 630000,
+    "discount": 8,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "HOT DEAL",
+    "isFlashDeal": true,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-ipad-9th-gen-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-9th-gen-2.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-9th-gen-3.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-9th-gen-4.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "64GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Space Gray",
+          "hex": "#4B5563"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "64GB / 256GB Internal Storage",
+      "10.2-inch Retina Display with True Tone",
+      "Apple A13 Bionic Chip",
+      "iPadOS 15",
+      "Wi-Fi Only",
+      "8MP Rear Camera"
+    ],
+    "description": "64GB / 256GB Internal Storage\n3GB RAM\n10.2-inch Retina Display with True Tone\nApple A13 Bionic Chip\niPadOS 15\nWi-Fi Only\n8MP Rear Camera\n12MP Ultra Wide Front Camera with Center Stage\nStereo Speakers\nBluetooth Connectivity\nLightning Charging Port\nSupports Apple Pencil (1st Generation)\nSupports Smart Keyboard\nLong-Lasting Battery Life\nSlim & Lightweight Design",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-ipad-air-13-m4",
+    "sku": "SKY-APPLEIPADA",
+    "title": "Apple iPad Air 13 inch M4 128gb 256gb Wifi Only 12gb 9705mah iPadOS 26.3",
+    "shortTitle": "Apple iPad Air 13 inch M4 128gb 256gb Wifi Only 12gb 9705mah...",
+    "brand": "Apple",
+    "category": "ipads",
+    "categoryLabel": "APPLE IPADS",
+    "subcategory": "apple-ipads",
+    "condition": "Brand New Sealed",
+    "price": 1102080,
+    "oldPrice": 1223775,
+    "discount": 10,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-ipad-air-13-m4-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-air-13-m4-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-air-13-m4-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 264758
+        }
+      ],
+      "colors": [
+        {
+          "name": "Space Gray",
+          "hex": "#4B5563"
+        },
+        {
+          "name": "Starlight",
+          "hex": "#E5DDD3"
+        },
+        {
+          "name": "Purple",
+          "hex": "#6B21A8"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2563EB"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "128GB---256GB Internal Storage",
+      "12GB RAM",
+      "13-inch Liquid Retina Display",
+      "Apple M4 Chip",
+      "iPadOS 26.3",
+      "9705mAh Battery"
+    ],
+    "description": "128GB---256GB Internal Storage\n12GB RAM\n13-inch Liquid Retina Display\nApple M4 Chip\niPadOS 26.3\n9705mAh Battery\nWi-Fi 6E Connectivity\nBluetooth 5.3\nUSB-C Charging Port\n12MP Rear Camera\n12MP Ultra Wide Landscape Front Camera with Center Stage\nTrue Tone & P3 Wide Color Display\nSupports Apple Pencil Pro & Apple Pencil (USB-C)\nSupports Magic Keyboard\nStereo Speakers\nPremium Aluminum Design\nLong-Lasting Battery Life\nLearn More",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-ipad-pro-13-m5",
+    "sku": "SKY-APPLEIPADP",
+    "title": "Apple iPad Pro 13 inch M5 256gb Wifi Only 12gb 10290mAh iPadOS 26",
+    "shortTitle": "Apple iPad Pro 13 inch M5 256gb Wifi Only 12gb 10290mAh...",
+    "brand": "Apple",
+    "category": "ipads",
+    "categoryLabel": "APPLE IPADS",
+    "subcategory": "apple-ipads",
+    "condition": "Brand New Sealed",
+    "price": 1872675,
+    "oldPrice": 1918350,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-ipad-pro-13-m5-2.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-pro-13-m5-0.jpg",
+        "label": "Alternate View"
+      },
+      {
+        "src": "assets/images/catalog/apple-ipad-pro-13-m5-3.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "#CBD5E1"
+        },
+        {
+          "name": "Space Black",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "256GB Internal Storage",
+      "12GB RAM",
+      "13-inch Ultra Retina XDR OLED Display",
+      "Apple M5 Chip",
+      "iPadOS 26",
+      "10290mAh Battery"
+    ],
+    "description": "256GB Internal Storage\n12GB RAM\n13-inch Ultra Retina XDR OLED Display\nApple M5 Chip\niPadOS 26\n10290mAh Battery\nWi-Fi Only\nWi-Fi 7 Connectivity\nBluetooth 5.4\nThunderbolt / USB 4 (USB-C)\nProMotion 120Hz Refresh Rate\nTrue Tone & P3 Wide Color\n12MP Wide Rear Camera\n12MP Ultra Wide Front Camera with Center Stage\nQuad Speaker Audio System\nSupports Apple Pencil Pro & Apple Pencil (USB-C)\nSupports Magic Keyboard\nUltra-Thin Premium Aluminum Design\nlearn more",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-airpods-4-standard",
+    "sku": "SKY-APPLEAIRPO",
+    "title": "Apple AirPods 4 (2024) Regular Edition True Wireless Earbuds with USB-C Charging Case",
+    "shortTitle": "Apple AirPods 4 (2024) Regular Edition True Wireless Earbuds...",
+    "brand": "Apple",
+    "category": "airpods",
+    "categoryLabel": "AIRPODS & AUDIO",
+    "subcategory": "airpods",
+    "condition": "Brand New Sealed",
+    "price": 215250,
+    "oldPrice": 215250,
+    "discount": 0,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-airpods-4-standard-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-4-standard-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-airpods-4-standard-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "Standard Configuration",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Apple AirPods 4th Generation",
+      "True Wireless Stereo (TWS) earbuds",
+      "Apple H2 chip for enhanced performance",
+      "Personalized Spatial Audio with dynamic head tracking",
+      "Adaptive EQ for optimized sound",
+      "Voice Isolation for clearer calls"
+    ],
+    "description": "Apple AirPods 4th Generation\nTrue Wireless Stereo (TWS) earbuds\nApple H2 chip for enhanced performance\nPersonalized Spatial Audio with dynamic head tracking\nAdaptive EQ for optimized sound\nVoice Isolation for clearer calls\nBluetooth wireless connectivity\nTouch controls for music, calls, and Siri\nUSB-C charging case\nFast charging support\nUp to 5 hours of listening time on a single charge\nUp to 30 hours of total listening time with the charging case\nIP54 sweat, water, and dust resistance\nAutomatic pairing and device switching across Apple devices\nCompatible with iPhone, iPad, Mac, Apple Watch, Apple TV, and other Bluetooth-enabled devices",
+    "specs": {
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger"
+    ],
+    "reviews": []
   }
 ]

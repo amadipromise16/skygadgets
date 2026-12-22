@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 80" width="160" height="80">
+  <rect width="160" height="80" rx="16" fill="#F8FAFC"/>
+  <rect x="14" y="18" width="132" height="44" rx="8" fill="#E2231A"/>
+  <text x="80" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" fill="#FFFFFF" letter-spacing="0.4">Lenovo</text>
+</svg>

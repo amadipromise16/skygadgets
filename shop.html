@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shop Gadgets — Sky Gadgets Hub</title>
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com; connect-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com https://accounts.google.com https://www.facebook.com; connect-src 'self' https://accounts.google.com https://graph.facebook.com;">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Shop MacBooks, iPhones, Samsung, iPads &amp; PS5 — Sky Gadgets Hub">
   <meta property="og:description" content="Shop AA14, Everyday Supermarket, Choba, Port Harcourt. Authentic MacBooks, iPhones (13 to 18 Pro Max), Samsung Ultra, Apple iPads, AirPods &amp; PS5.">
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
 </head>
 <body>
   <div id="sky-header-mount"></div>
@@ -42,6 +42,8 @@
       <button type="button" class="filter-chip" data-cat="apple">Apple Store</button>
       <button type="button" class="filter-chip" data-cat="laptops">Laptops &amp; MacBooks</button>
       <button type="button" class="filter-chip" data-cat="iphones">iPhones &amp; Phones</button>
+      <button type="button" class="filter-chip" data-cat="google-pixel">Google Pixel</button>
+      <button type="button" class="filter-chip" data-cat="samsung">Samsung Galaxy</button>
       <button type="button" class="filter-chip" data-cat="ipads">Apple iPads</button>
       <button type="button" class="filter-chip" data-cat="airpods">AirPods &amp; Audio</button>
       <button type="button" class="filter-chip" data-cat="gaming">PS5 &amp; Gaming</button>
@@ -60,6 +62,7 @@
           <option value="all">All Brands</option>
           <option value="Apple">Apple</option>
           <option value="Samsung">Samsung</option>
+          <option value="Google">Google Pixel</option>
           <option value="HP">HP</option>
           <option value="Dell">Dell</option>
           <option value="Lenovo">Lenovo</option>
@@ -89,9 +92,10 @@
 
   <div id="sky-footer-mount"></div>
 
-  <script src="assets/js/api.js?v=3"></script>
-  <script src="assets/js/auth.js?v=3"></script>
-  <script src="assets/js/app.js?v=3"></script>
+  <script src="assets/js/api.js?v=4"></script>
+  <script src="assets/js/oauth-config.js?v=4"></script>
+  <script src="assets/js/auth.js?v=4"></script>
+  <script src="assets/js/app.js?v=4"></script>
   <script>
     (async () => {
       const params = new URLSearchParams(location.search);
@@ -114,7 +118,9 @@
         laptops: ['Laptops & MacBooks', 'UK Used & Brand New Apple MacBook Air/Pro (2020 to M5), HP EliteBook, Dell XPS & Lenovo ThinkPad.'],
         macbooks: ['Apple MacBooks', 'UK Used 2020 M1, 2021 M1 Pro, 2022 M2, M3 & Brand New M4/M5 MacBooks with multi-angle verification.'],
         'uk-used-laptops': ['Business & Executive Laptops', 'HP EliteBook, Dell XPS & Lenovo ThinkPad laptops backed by Sky Gadgets Hub.'],
-        iphones: ['iPhones & Flagship Phones', 'Apple iPhones (13 to 18 Pro Max & Duo) and Samsung Galaxy S21 to S25 Ultra.'],
+        iphones: ['iPhones & Flagship Phones', 'Apple iPhones (13 to 18 Pro Max & Duo), Samsung Galaxy S & Fold/Flip, and Google Pixel 7 to 11 Pro XL.'],
+        'google-pixel': ['Google Pixel Smartphones', 'Verified Google Pixel 7 Pro, Pixel 8, Pixel 9 / Pro Fold, Pixel 10 & Pixel 11 Pro XL.'],
+        samsung: ['Samsung Galaxy Flagships', 'Samsung Galaxy S21 to S26 Ultra, S24/S26 Plus, Galaxy Z Fold 6/7/8 & Z Flip 7.'],
         ipads: ['Apple iPads', 'Genuine Apple iPad 10th Gen, iPad 11th Gen, iPad Air 13" M3 & iPad Pro M4.'],
         airpods: ['AirPods & Apple Audio', '100% Genuine Apple AirPods Pro 3, AirPods 4 ANC, AirPods 3rd Gen & AirPods Max.'],
         gaming: ['PS5 & Console Gaming', 'Factory-sealed Sony PlayStation 5 Slim, PS5 Pro 2TB & DualSense controllers.'],

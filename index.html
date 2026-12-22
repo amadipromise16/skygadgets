@@ -6,7 +6,7 @@
   <title>Sky Gadgets Hub — Authentic MacBooks, iPhones, Samsung, AirPods, Apple iPads &amp; PS5</title>
   <meta name="description" content="Shop verified UK Used &amp; Brand New MacBooks, iPhones, Samsung Galaxy Ultra, Apple iPads, AirPods, HP/Dell/Lenovo laptops, and PS5 consoles at Sky Gadgets Hub — Shop AA14, Everyday Supermarket, Choba, Port Harcourt.">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com; connect-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com https://accounts.google.com https://www.facebook.com; connect-src 'self' https://accounts.google.com https://graph.facebook.com;">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sky Gadgets Hub">
   <meta property="og:title" content="Sky Gadgets Hub — Laptops, iPhones, Samsung, iPads, AirPods &amp; PS5">
@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
 </head>
 <body>
   <div id="sky-header-mount"></div>
@@ -113,8 +113,12 @@
             <span class="category-tile-label">iPhones</span>
           </a>
           <a class="category-tile" href="shop.html?brand=Samsung">
-            <div class="category-tile-img"><img src="assets/images/catalog/samsung-galaxy-s25-ultra-0.jpg" alt="Samsung Galaxy Ultra"></div>
-            <span class="category-tile-label">Samsung Ultra</span>
+            <div class="category-tile-img"><img src="assets/images/catalog/samsung-galaxy-s26-ultra-0.jpg" alt="Samsung Galaxy Ultra"></div>
+            <span class="category-tile-label">Samsung Galaxy</span>
+          </a>
+          <a class="category-tile" href="shop.html?brand=Google">
+            <div class="category-tile-img"><img src="assets/images/catalog/google-pixel-10-pro-xl-0.jpg" alt="Google Pixel Phones"></div>
+            <span class="category-tile-label">Google Pixel</span>
           </a>
           <a class="category-tile" href="shop.html?category=uk-used-laptops">
             <div class="category-tile-img"><img src="assets/images/catalog/hp-elitebook-840-aero-g8-0.jpg" alt="HP, Dell and Lenovo Laptops"></div>
@@ -251,9 +255,10 @@
 
   <div id="sky-footer-mount"></div>
 
-  <script src="assets/js/api.js?v=3"></script>
-  <script src="assets/js/auth.js?v=3"></script>
-  <script src="assets/js/app.js?v=3"></script>
+  <script src="assets/js/api.js?v=4"></script>
+  <script src="assets/js/oauth-config.js?v=4"></script>
+  <script src="assets/js/auth.js?v=4"></script>
+  <script src="assets/js/app.js?v=4"></script>
   <script>
     function scrollStrip(id, amount) {
       document.getElementById(id)?.scrollBy({ left: amount, behavior: 'smooth' });
@@ -309,12 +314,13 @@
         budgetGrid.innerHTML = budgetPicks.map(p => SkyApp.renderProductCard(p)).join('');
       }
 
-      // Brand Strip
+      // Brand Strip with Real Official Brand Logos
       const brandStrip = document.getElementById('home-brand-strip');
       if (brandStrip) {
         brandStrip.innerHTML = brands.map(b => `
           <a class="brand-pill-card" href="shop.html?brand=${encodeURIComponent(b.name)}">
-            <span class="brand-wordmark" style="color:${b.accent};">${SkyApp.escapeHtml(b.name)}</span>
+            ${b.logo ? `<img class="brand-logo-strip-img" src="${b.logo}" alt="${SkyApp.escapeHtml(b.name)} logo" loading="lazy">` : `<span class="brand-wordmark" style="color:${b.accent};">${SkyApp.escapeHtml(b.name)}</span>`}
+            <span style="font-size:0.84rem;font-weight:800;color:#0F172A;">${SkyApp.escapeHtml(b.name)}</span>
             <span class="brand-count">${b.count} ${b.count === 1 ? 'gadget' : 'gadgets'}</span>
           </a>
         `).join('');

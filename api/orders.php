@@ -11,18 +11,19 @@ enforce_rate_limit('orders_create', 10, 900);
 
 $data = get_json_body();
 
-$customerName     = clean_str($data['customerName'] ?? '', 120);
-$phone            = clean_str($data['phone'] ?? '', 40);
+$customerName     = clean_str($data['customerName'] ?? 'WhatsApp Customer', 120);
+$phone            = clean_str($data['phone'] ?? SKY_WHATSAPP, 40);
 $email            = clean_str($data['email'] ?? '', 120);
 $deliveryMethod   = clean_str($data['deliveryMethod'] ?? 'Port Harcourt Express Rider', 100);
-$deliveryLocation = clean_str($data['deliveryLocation'] ?? '', 250);
+$deliveryLocation = clean_str($data['deliveryLocation'] ?? 'Port Harcourt / Nationwide', 250);
 $paymentMethod    = clean_str($data['paymentMethod'] ?? 'Bank Transfer', 100);
+$channel          = clean_str($data['channel'] ?? 'web', 30);
 $rawItems         = is_array($data['items'] ?? null) ? $data['items'] : [];
 
-if ($customerName === '' || $phone === '' || $deliveryLocation === '' || count($rawItems) === 0) {
+if ($customerName === '' || $phone === '' || count($rawItems) === 0) {
     json_response([
         'success' => false,
-        'message' => 'Please provide your name, phone number, delivery address, and at least one gadget.'
+        'message' => 'Please provide your name, phone number, and at least one gadget.'
     ], 422);
 }
 
@@ -84,8 +85,9 @@ foreach ($rawItems as $item) {
 $orderId = 'SKY-' . random_int(100000, 999999);
 $order = [
     'orderId'          => $orderId,
-    'status'           => 'Order Confirmed',
+    'status'           => $channel === 'whatsapp' ? 'WhatsApp Order Token Issued' : 'Order Confirmed',
     'stepIndex'        => 1,
+    'channel'          => $channel,
     'createdAt'        => gmdate('c'),
     'customerName'     => $customerName,
     'phone'            => $phone,

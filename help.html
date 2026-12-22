@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Help Center, FAQ &amp; Warranty — Sky Gadgets Hub</title>
+  <title>Need Help? Support Center, FAQ &amp; Warranty — Sky Gadgets Hub</title>
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com; connect-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com https://accounts.google.com https://www.facebook.com; connect-src 'self' https://accounts.google.com https://graph.facebook.com;">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Help Center &amp; Warranty — Sky Gadgets Hub">
-  <meta property="og:description" content="Answers on pickup at Shop AA14, Everyday Supermarket, Choba PH, nationwide shipping, warranty &amp; swaps.">
+  <meta property="og:title" content="Need Help? Support Center — Sky Gadgets Hub">
+  <meta property="og:description" content="Get quick help on order tracking tokens, WhatsApp orders, Shop AA14 Everyday Supermarket Choba pickup, nationwide waybill, warranty &amp; swaps.">
   <meta property="og:url" content="https://amadipromise16.github.io/skygadgets/help.html">
   <meta property="og:image" content="https://amadipromise16.github.io/skygadgets/assets/images/og-logo.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,56 +17,121 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
 </head>
 <body>
   <div id="sky-header-mount"></div>
 
   <main class="container">
+    <!-- Need Help Hero with Live Search -->
     <section class="page-hero-strip">
       <div class="page-hero-card">
         <nav class="breadcrumb">
           <a href="index.html">Home</a>
           <span>›</span>
-          <span class="current">Help Center &amp; FAQ</span>
+          <span class="current">Need Help / Support Center</span>
         </nav>
-        <h1 class="page-hero-title">Help Center, FAQ &amp; Warranty</h1>
+        <h1 class="page-hero-title">How Can We Help You?</h1>
         <div class="page-hero-accent-line"></div>
-        <p class="page-hero-subtitle">Everything you need to know about ordering, delivery, warranty, UK Used inspection standards, and device swaps at Sky Gadgets.</p>
+        <p class="page-hero-subtitle">Search answers about WhatsApp order tokens, delivery, pickup at Shop AA14 Everyday Supermarket Choba, warranty, returns, or contact our team directly.</p>
+
+        <div class="search-box" style="max-width:540px;background:#fff;margin-top:16px;">
+          <input type="search" id="help-faq-search" placeholder="Search help topics (e.g. tracking token, delivery, warranty, swap, password)...">
+        </div>
       </div>
     </section>
 
+    <!-- 4 Quick-Action Support Cards -->
+    <section class="help-quick-grid" aria-label="Quick Support Options">
+      <a class="help-quick-card" href="track-order.html">
+        <span class="trust-bar"></span>
+        <h3>Track Your Order</h3>
+        <p>Check live delivery status using your SKY-XXXXXX checkout or WhatsApp order tracking token.</p>
+        <span class="help-quick-action">Open Order Tracker →</span>
+      </a>
+
+      <a class="help-quick-card" href="https://wa.me/2348120806046?text=Hello%20Sky%20Gadgets%20Hub!%20I%20need%20help%20from%20your%20Support%20Center." target="_blank" rel="noopener">
+        <span class="trust-bar"></span>
+        <h3>WhatsApp Live Support</h3>
+        <p>Chat directly with our Port Harcourt team on 0812 080 6046 for instant device videos &amp; support.</p>
+        <span class="help-quick-action" style="color:#15803D;">Chat on WhatsApp →</span>
+      </a>
+
+      <a class="help-quick-card" href="mailto:Skygadgetshub@gmail.com">
+        <span class="trust-bar"></span>
+        <h3>Email Support</h3>
+        <p>Send bulk laptop quotes, corporate invoices, or detailed enquiries to Skygadgetshub@gmail.com.</p>
+        <span class="help-quick-action">Send Email →</span>
+      </a>
+
+      <a class="help-quick-card" href="contact.html">
+        <span class="trust-bar"></span>
+        <h3>Visit Our Physical Shop</h3>
+        <p>Shop AA14, Everyday Supermarket, Choba, Port Harcourt — walk in for live hardware inspection.</p>
+        <span class="help-quick-action">View Map &amp; Directions →</span>
+      </a>
+    </section>
+
+    <!-- Inline Order Token Shortcut -->
+    <section class="info-card" style="background:#F0F9FF;border-color:#BAE6FD;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+        <div>
+          <span class="pill-brand">QUICK ORDER STATUS</span>
+          <h2 style="font-size:1.12rem;font-weight:800;margin-top:6px;color:#0B132B;">Have an Order or WhatsApp Tracking Token?</h2>
+          <p style="font-size:0.83rem;color:#475569;">Enter your token (e.g. SKY-202601) to jump straight to live tracking.</p>
+        </div>
+        <form id="help-quick-track-form" style="display:flex;gap:8px;flex:1;min-width:250px;max-width:420px;">
+          <input id="help-track-code" type="text" required placeholder="SKY-XXXXXX" style="flex:1;padding:10px 13px;border-radius:10px;border:1.5px solid #BAE6FD;background:#fff;font-weight:700;text-transform:uppercase;">
+          <button type="submit" class="btn btn-primary" style="flex-shrink:0;">Track</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Searchable FAQ Section -->
     <section class="info-card" id="faq">
       <h2 style="font-size:1.25rem;font-weight:800;margin-bottom:14px;">Frequently Asked Questions</h2>
 
-      <div class="faq-item open">
-        <button type="button" class="faq-question">Where is Sky Gadgets Hub located? Can I pick up in person? <span>+</span></button>
-        <div class="faq-answer">Yes! Sky Gadgets Hub is located at <strong>Shop AA14, Everyday Supermarket, Choba, Port Harcourt</strong>. You can walk in, inspect your MacBook, iPhone, Samsung, iPad, AirPods, or PS5 in person, check serial numbers and battery health live, and pay on the spot.</div>
-      </div>
+      <div id="help-faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-question">Where is Sky Gadgets Hub located? Can I pick up in person? <span>+</span></button>
+          <div class="faq-answer">Yes! Sky Gadgets Hub is located at <strong>Shop AA14, Everyday Supermarket, Choba, Port Harcourt</strong>. You can walk in, inspect your MacBook, iPhone, Google Pixel, Samsung, iPad, AirPods, or PS5 in person, check serial numbers and battery health live, and pay on the spot.</div>
+        </div>
 
-      <div class="faq-item">
-        <button type="button" class="faq-question">How do you deliver to buyers outside Port Harcourt? <span>+</span></button>
-        <div class="faq-answer">Before we ship anywhere outside Port Harcourt (Lagos, Abuja, Owerri, Uyo, Enugu, Warri, Ibadan, etc.), we send you a live WhatsApp video showing the exact serial number, battery cycle/health, and condition of your unit. Once confirmed, we dispatch via insured express waybill (24–48 hours) and send your tracking receipt.</div>
-      </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">How do WhatsApp Order Tracking Tokens work? <span>+</span></button>
+          <div class="faq-answer">Every time you tap <strong>Order via WhatsApp</strong> on any product, bundle, or cart, Sky Gadgets Hub automatically generates a unique Tracking Token (e.g. <strong>SKY-482917</strong>), saves it to our order system, and attaches it directly inside your WhatsApp message to 0812 080 6046. Paste that exact token anytime on the <a href="track-order.html" style="color:#0284C7;font-weight:700;text-decoration:underline;">Track Your Order</a> page to see your order status.</div>
+        </div>
 
-      <div class="faq-item">
-        <button type="button" class="faq-question">Are your UK Used MacBooks &amp; iPhones refurbished or original? <span>+</span></button>
-        <div class="faq-answer">We strictly sell direct foreign (UK/US) Grade-A clean units — never locally refurbished, never boosted batteries, and never swapped aftermarket screens. Every device passes our 24-point diagnostic check.</div>
-      </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">How do you deliver to buyers outside Port Harcourt? <span>+</span></button>
+          <div class="faq-answer">Before we ship anywhere outside Port Harcourt (Lagos, Abuja, Owerri, Uyo, Enugu, Warri, Ibadan, etc.), we send you a live WhatsApp video showing the exact serial number, battery cycle/health, and condition of your unit. Once confirmed, we dispatch via insured express waybill (24–48 hours) and send your waybill receipt.</div>
+        </div>
 
-      <div class="faq-item">
-        <button type="button" class="faq-question">Do you offer Pay on Delivery or Swap / Trade-In? <span>+</span></button>
-        <div class="faq-answer">Yes! Pay on Delivery is available within Port Harcourt (Choba, UNIPORT, GRA, Rumuokoro, Ada George &amp; environs). We also accept clean MacBook &amp; iPhone trade-ins/swaps — chat with us on WhatsApp (<strong>0812 080 6046</strong>) with photos of your current device for an instant swap quote.</div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">Are your UK Used MacBooks, iPhones &amp; Pixels original? <span>+</span></button>
+          <div class="faq-answer">We strictly sell direct foreign (UK/US) Grade-A clean units — never locally refurbished, never boosted batteries, and never swapped aftermarket screens. Every device passes our 24-point diagnostic audit before sale.</div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">Do you offer Pay on Delivery or Device Swap / Trade-In? <span>+</span></button>
+          <div class="faq-answer">Yes! Pay on Delivery is available within Port Harcourt (Choba, UNIPORT, GRA, Rumuokoro, Ada George &amp; environs). We also accept clean MacBook, iPhone, Samsung &amp; Google Pixel swaps — message us on WhatsApp (<strong>0812 080 6046</strong>) with photos of your current gadget for an instant trade-in quote.</div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">How do I reset my account password if I forget it? <span>+</span></button>
+          <div class="faq-answer">Tap the Account icon at the top of the page (or <strong>Sign In / Create Account</strong> at the bottom of the menu), then tap <strong>Forgot password?</strong>. Enter your registered email to receive a 6-digit verification code and set a brand-new password immediately.</div>
+        </div>
       </div>
     </section>
 
+    <!-- Returns & Warranty Policy -->
     <section class="info-card" id="returns">
       <span class="pill-brand">RETURNS &amp; WARRANTY POLICY</span>
       <h2 style="font-size:1.25rem;font-weight:800;margin:10px 0;">Sky Gadgets Protection Guarantee</h2>
       <ul class="key-features-list">
-        <li><strong>7-Day Hassle-Free Swap Window:</strong> If any verified UK Used laptop or iPhone develops a hardware defect not caused by physical drop or liquid spill within 7 days, we replace or resolve it promptly.</li>
+        <li><strong>7-Day Hassle-Free Swap Window:</strong> If any verified UK Used laptop or smartphone develops a hardware defect not caused by physical drop or liquid spill within 7 days, we replace or resolve it promptly.</li>
         <li><strong>3-Month Hardware Warranty on UK Used Laptops:</strong> Covers motherboard, RAM, SSD, and charging hardware faults.</li>
-        <li><strong>1-Year Official Apple Warranty:</strong> All Brand New Factory-Sealed Apple MacBooks, iPhones, iPads &amp; AirPods carry verifiable Apple serial coverage.</li>
+        <li><strong>1-Year Official Manufacturer Warranty:</strong> All Brand New Factory-Sealed Apple MacBooks, iPhones, iPads, AirPods, Google Pixels, Samsung flagships &amp; PS5 consoles carry verifiable coverage.</li>
       </ul>
       <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
         <a href="https://wa.me/2348120806046?text=Hello%20Sky%20Gadgets!%20I%20have%20a%20warranty%20or%20support%20question." target="_blank" rel="noopener" class="btn btn-whatsapp">Chat Support on WhatsApp</a>
@@ -77,13 +142,30 @@
 
   <div id="sky-footer-mount"></div>
 
-  <script src="assets/js/api.js?v=3"></script>
-  <script src="assets/js/auth.js?v=3"></script>
-  <script src="assets/js/app.js?v=3"></script>
+  <script src="assets/js/api.js?v=4"></script>
+  <script src="assets/js/oauth-config.js?v=4"></script>
+  <script src="assets/js/auth.js?v=4"></script>
+  <script src="assets/js/app.js?v=4"></script>
   <script>
     SkyApp.renderChrome('help');
+
     document.querySelectorAll('.faq-question').forEach(btn => {
       btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
+    });
+
+    document.getElementById('help-faq-search')?.addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      document.querySelectorAll('#help-faq-list .faq-item').forEach(item => {
+        const match = !q || item.textContent.toLowerCase().includes(q);
+        item.style.display = match ? '' : 'none';
+        if (q && match) item.classList.add('open');
+      });
+    });
+
+    document.getElementById('help-quick-track-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const code = document.getElementById('help-track-code').value.trim();
+      if (code) window.location.href = `track-order.html?id=${encodeURIComponent(code)}`;
     });
   </script>
 </body>

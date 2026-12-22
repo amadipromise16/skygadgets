@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>All Brands — Sky Gadgets Hub</title>
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com; connect-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com https://accounts.google.com https://www.facebook.com; connect-src 'self' https://accounts.google.com https://graph.facebook.com;">
   <meta property="og:type" content="website">
   <meta property="og:title" content="All Brands — Sky Gadgets Hub">
-  <meta property="og:description" content="Shop genuine Apple, Samsung, HP, Dell, Lenovo, Sony PS5 &amp; Anker gadgets at Shop AA14, Everyday Supermarket, Choba, PH.">
+  <meta property="og:description" content="Shop genuine Apple, Samsung, Google Pixel, HP, Dell, Lenovo, Sony PS5 &amp; Anker gadgets at Shop AA14, Everyday Supermarket, Choba, PH.">
   <meta property="og:url" content="https://amadipromise16.github.io/skygadgets/brands.html">
   <meta property="og:image" content="https://amadipromise16.github.io/skygadgets/assets/images/og-logo.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
 </head>
 <body>
   <div id="sky-header-mount"></div>
@@ -32,12 +32,12 @@
         </nav>
         <h1 class="page-hero-title">All Brands</h1>
         <div class="page-hero-accent-line"></div>
-        <p class="page-hero-subtitle">We stock only verified world-class laptop, smartphone, iPad, audio, and gaming brands.</p>
+        <p class="page-hero-subtitle">We stock only verified world-class laptop, smartphone, Google Pixel, iPad, audio, and gaming brands.</p>
       </div>
     </section>
 
     <div class="search-box" style="max-width:460px;background:#fff;margin-bottom:18px;">
-      <input type="search" id="brand-filter-input" placeholder="Search brands (e.g. Apple, Samsung, HP, Sony, Dell)...">
+      <input type="search" id="brand-filter-input" placeholder="Search brands (e.g. Apple, Samsung, Google, HP, Sony, Dell)...">
     </div>
 
     <section class="brands-directory-grid" id="brands-directory-grid"></section>
@@ -45,9 +45,10 @@
 
   <div id="sky-footer-mount"></div>
 
-  <script src="assets/js/api.js?v=3"></script>
-  <script src="assets/js/auth.js?v=3"></script>
-  <script src="assets/js/app.js?v=3"></script>
+  <script src="assets/js/api.js?v=4"></script>
+  <script src="assets/js/oauth-config.js?v=4"></script>
+  <script src="assets/js/auth.js?v=4"></script>
+  <script src="assets/js/app.js?v=4"></script>
   <script>
     (async () => {
       SkyApp.renderChrome('brands');
@@ -60,7 +61,9 @@
         );
         grid.innerHTML = list.map(b => `
           <a class="brand-dir-card" href="shop.html?brand=${encodeURIComponent(b.name)}">
-            <div class="brand-dir-badge" style="color:${b.accent};">${SkyApp.escapeHtml(b.name.slice(0, 2).toUpperCase())}</div>
+            <div class="brand-dir-logo-box">
+              <img src="${b.logo}" alt="${SkyApp.escapeHtml(b.name)} logo" loading="lazy">
+            </div>
             <div>
               <h2 style="font-size:1.1rem;font-weight:800;color:#0B132B;">${SkyApp.escapeHtml(b.name)}</h2>
               <p style="font-size:0.78rem;color:#64748B;margin-top:3px;">${SkyApp.escapeHtml(b.tagline)}</p>

@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Track Your Order — Sky Gadgets Hub</title>
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com; connect-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com https://accounts.google.com https://www.facebook.com; connect-src 'self' https://accounts.google.com https://graph.facebook.com;">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Track Your Order — Sky Gadgets Hub">
-  <meta property="og:description" content="Track your Sky Gadgets Hub order status in real time.">
+  <meta property="og:description" content="Track your Sky Gadgets Hub checkout or WhatsApp order token in real time.">
   <meta property="og:url" content="https://amadipromise16.github.io/skygadgets/track-order.html">
   <meta property="og:image" content="https://amadipromise16.github.io/skygadgets/assets/images/og-logo.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
 </head>
 <body>
   <div id="sky-header-mount"></div>
@@ -32,32 +32,73 @@
         </nav>
         <h1 class="page-hero-title">Track Your Order</h1>
         <div class="page-hero-accent-line"></div>
-        <p class="page-hero-subtitle">Enter your Sky Gadgets Tracking ID (e.g. <strong>SKY-202601</strong> or your recent checkout code) to check real-time fulfillment status.</p>
+        <p class="page-hero-subtitle">Enter your Sky Gadgets Tracking Token (from website Checkout or <strong>Order via WhatsApp</strong>) to check live fulfillment progress.</p>
       </div>
     </section>
 
-    <section class="info-card" style="max-width:760px;margin:0 auto 24px;">
+    <section class="info-card" style="max-width:780px;margin:0 auto 24px;">
       <form id="track-form" style="display:flex;gap:10px;flex-wrap:wrap;">
-        <input id="track-input" type="text" required placeholder="Enter Tracking ID (e.g. SKY-202601)" style="flex:1;min-width:210px;padding:12px 14px;border-radius:10px;border:1.5px solid #CBD5E1;font-weight:700;text-transform:uppercase;">
+        <input id="track-input" type="text" required placeholder="Enter Order Token (e.g. SKY-202601)" style="flex:1;min-width:210px;padding:12px 14px;border-radius:10px;border:1.5px solid #CBD5E1;font-weight:700;text-transform:uppercase;">
         <button type="submit" class="btn btn-primary" style="padding:12px 24px;">Track Order</button>
       </form>
+
+      <div id="recent-tokens-section" style="margin-top:12px;"></div>
+
       <div style="font-size:0.78rem;color:#64748B;margin-top:10px;">
-        Demo codes to try:
+        Sample tracking tokens:
         <button type="button" onclick="runTrack('SKY-202601')" style="color:#0284C7;font-weight:700;text-decoration:underline;margin-left:4px;">SKY-202601</button> •
         <button type="button" onclick="runTrack('SKY-PH8842')" style="color:#0284C7;font-weight:700;text-decoration:underline;">SKY-PH8842</button>
       </div>
 
       <div id="track-result" style="margin-top:22px;"></div>
     </section>
+
+    <!-- Generate a Quick WhatsApp Order Token -->
+    <section class="info-card" style="max-width:780px;margin:0 auto 24px;background:#F8FAFC;">
+      <span class="pill-brand">WHATSAPP ORDER TOKEN GENERATOR</span>
+      <h2 style="font-size:1.1rem;font-weight:800;margin:8px 0 6px;color:#0B132B;">Ordering Directly on WhatsApp?</h2>
+      <p style="font-size:0.84rem;color:#475569;margin-bottom:14px;">Ordering any gadget via our WhatsApp buttons automatically creates a live Tracking Token. You can also generate one below for a custom gadget request and send it straight to <strong>0812 080 6046</strong>.</p>
+      <form id="wa-token-gen-form" class="form-grid two-col">
+        <div class="form-field">
+          <label for="wt-name">Your Name *</label>
+          <input id="wt-name" name="customerName" required placeholder="e.g. Promise Amadi">
+        </div>
+        <div class="form-field">
+          <label for="wt-item">Gadget You Want to Order *</label>
+          <input id="wt-item" name="itemTitle" required placeholder="e.g. iPhone 17 Pro Max 256GB / MacBook Air M1">
+        </div>
+        <div style="grid-column:1 / -1;">
+          <button type="submit" class="btn btn-whatsapp" style="width:100%;">Generate Tracking Token &amp; Send to WhatsApp</button>
+        </div>
+      </form>
+      <div id="wa-token-created" style="margin-top:12px;"></div>
+    </section>
   </main>
 
   <div id="sky-footer-mount"></div>
 
-  <script src="assets/js/api.js?v=3"></script>
-  <script src="assets/js/auth.js?v=3"></script>
-  <script src="assets/js/app.js?v=3"></script>
+  <script src="assets/js/api.js?v=4"></script>
+  <script src="assets/js/oauth-config.js?v=4"></script>
+  <script src="assets/js/auth.js?v=4"></script>
+  <script src="assets/js/app.js?v=4"></script>
   <script>
     SkyApp.renderChrome('track');
+
+    function renderRecentTokens() {
+      const orders = SkyAPI.getRecentOrders();
+      const box = document.getElementById('recent-tokens-section');
+      if (!box || !orders.length) return;
+      box.innerHTML = `
+        <div style="font-size:0.74rem;font-weight:800;color:#475569;letter-spacing:0.04em;">YOUR RECENT ORDER TOKENS:</div>
+        <div class="recent-tokens-wrap">
+          ${orders.slice(0, 6).map(o => `
+            <button type="button" class="token-pill-btn" onclick="runTrack('${SkyApp.escapeHtml(o.orderId)}')">
+              ${SkyApp.escapeHtml(o.orderId)}
+            </button>
+          `).join('')}
+        </div>
+      `;
+    }
 
     async function runTrack(orderId) {
       const input = document.getElementById('track-input');
@@ -71,7 +112,7 @@
           <div style="padding:18px;border-radius:12px;background:#FEF2F2;border:1px solid #FECACA;color:#991B1B;font-size:0.88rem;">
             <strong>Order not found:</strong> ${SkyApp.escapeHtml(res.message)}
             <div style="margin-top:10px;">
-              <a class="btn btn-whatsapp" href="${SkyAPI.buildWhatsAppUrl('Hello Sky Gadgets! Please help me track order ID: ' + orderId)}" target="_blank" rel="noopener">
+              <a class="btn btn-whatsapp" href="${SkyAPI.buildWhatsAppUrl('Hello Sky Gadgets! Please help me track order token: ' + orderId)}" target="_blank" rel="noopener">
                 Ask Dispatch on WhatsApp
               </a>
             </div>
@@ -83,12 +124,13 @@
       const o = res.order;
       const step = o.stepIndex || 1;
       const steps = ['Order Confirmed', '24-Point QA Check', 'Out for Delivery', 'Delivered'];
+      const channelLabel = o.channel === 'whatsapp' ? 'WhatsApp Express Order' : 'Online Store Order';
 
       result.innerHTML = `
         <div style="border:1.5px solid #BAE6FD;border-radius:16px;padding:20px;background:#F0F9FF;">
           <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center;border-bottom:1px solid #BAE6FD;padding-bottom:12px;">
             <div>
-              <div style="font-size:0.72rem;font-weight:800;color:#0369A1;">TRACKING ID</div>
+              <div style="font-size:0.72rem;font-weight:800;color:#0369A1;">TRACKING TOKEN (${channelLabel.toUpperCase()})</div>
               <div style="font-size:1.3rem;font-weight:900;color:#0B132B;">${SkyApp.escapeHtml(o.orderId)}</div>
             </div>
             <span class="pill-stock" style="font-size:0.8rem;padding:6px 12px;">Status: ${SkyApp.escapeHtml(o.status)}</span>
@@ -105,18 +147,20 @@
 
           <div style="background:#fff;border-radius:12px;padding:14px;border:1px solid #E2E8F0;font-size:0.85rem;">
             <div style="margin-bottom:6px;"><strong>Recipient:</strong> ${SkyApp.escapeHtml(o.customerName || 'Valued Customer')}</div>
-            <div style="margin-bottom:10px;"><strong>Destination:</strong> ${SkyApp.escapeHtml(o.deliveryLocation || 'Port Harcourt / Nationwide')}</div>
+            <div style="margin-bottom:10px;"><strong>Destination:</strong> ${SkyApp.escapeHtml(o.deliveryLocation || 'Shop AA14, Everyday Supermarket, Choba, Port Harcourt')}</div>
             <div style="border-top:1px solid #F1F5F9;padding-top:8px;">
               ${(o.items || []).map(i => `
-                <div style="display:flex;justify-content:space-between;padding:4px 0;">
-                  <span>${SkyApp.escapeHtml(i.title)} × ${i.qty}</span>
-                  <strong>${SkyAPI.formatNaira(i.price * i.qty)}</strong>
+                <div style="display:flex;justify-content:space-between;padding:4px 0;gap:10px;">
+                  <span>${SkyApp.escapeHtml(i.title)} × ${i.qty || 1}</span>
+                  <strong>${Number(i.price || 0) > 0 ? SkyAPI.formatNaira(i.price * (i.qty || 1)) : 'Confirm on WhatsApp'}</strong>
                 </div>
               `).join('')}
-              <div style="display:flex;justify-content:space-between;border-top:1px solid #E2E8F0;margin-top:8px;padding-top:8px;font-size:0.98rem;">
-                <strong>Total</strong>
-                <strong style="color:#0369A1;">${SkyAPI.formatNaira(o.total)}</strong>
-              </div>
+              ${Number(o.total || 0) > 0 ? `
+                <div style="display:flex;justify-content:space-between;border-top:1px solid #E2E8F0;margin-top:8px;padding-top:8px;font-size:0.98rem;">
+                  <strong>Total</strong>
+                  <strong style="color:#0369A1;">${SkyAPI.formatNaira(o.total)}</strong>
+                </div>
+              ` : ''}
             </div>
           </div>
         </div>
@@ -129,6 +173,35 @@
       if (val) runTrack(val);
     });
 
+    document.getElementById('wa-token-gen-form')?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const customerName = (fd.get('customerName') || '').trim();
+      const itemTitle = (fd.get('itemTitle') || '').trim();
+      if (!customerName || !itemTitle) return;
+
+      const res = await SkyAPI.createWhatsAppOrderToken({
+        customerName,
+        items: [{ id: 'custom-wa', title: itemTitle, qty: 1, price: 0 }],
+        total: 0,
+        note: 'Custom WhatsApp Order Request'
+      });
+
+      document.getElementById('wa-token-created').innerHTML = `
+        <div class="auth-alert auth-alert-success">
+          Tracking Token <strong>${SkyApp.escapeHtml(res.token)}</strong> generated and saved!
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn btn-whatsapp" style="font-size:0.8rem;padding:8px 14px;" href="${res.whatsappUrl}" target="_blank" rel="noopener">Open WhatsApp with Token</a>
+            <button type="button" class="btn btn-outline-sky" style="font-size:0.8rem;padding:8px 14px;" onclick="runTrack('${SkyApp.escapeHtml(res.token)}')">Track Now</button>
+          </div>
+        </div>
+      `;
+      renderRecentTokens();
+      runTrack(res.token);
+      window.open(res.whatsappUrl, '_blank', 'noopener');
+    });
+
+    renderRecentTokens();
     const initialId = new URLSearchParams(location.search).get('id');
     if (initialId) runTrack(initialId);
   </script>

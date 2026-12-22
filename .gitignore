@@ -1,5 +1,6 @@
-# Runtime PHP storage data (keep folder structure, ignore live customer PII)
+# Runtime PHP storage data & local deployment archives
 storage/*.json
+*.zip
 .DS_Store
 Thumbs.db
 *.log

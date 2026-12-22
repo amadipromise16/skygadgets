@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 80" width="160" height="80">
+  <rect width="160" height="80" rx="16" fill="#F8FAFC"/>
+  <text x="80" y="45" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="30" font-weight="700" letter-spacing="5" fill="#0B132B">SONY</text>
+  <rect x="34" y="54" width="92" height="4" rx="2" fill="#003791"/>
+</svg>

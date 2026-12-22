@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Product Details — Sky Gadgets Hub</title>
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com; connect-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com https://accounts.google.com https://www.facebook.com; connect-src 'self' https://accounts.google.com https://graph.facebook.com;">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Sky Gadgets Hub — Genuine Tech Store (Choba, PH)">
   <meta property="og:description" content="Shop AA14, Everyday Supermarket, Choba, Port Harcourt. Call/WhatsApp 0812 080 6046.">
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
 </head>
 <body>
   <div id="sky-header-mount"></div>
@@ -55,9 +55,10 @@
 
   <div id="sky-footer-mount"></div>
 
-  <script src="assets/js/api.js?v=3"></script>
-  <script src="assets/js/auth.js?v=3"></script>
-  <script src="assets/js/app.js?v=3"></script>
+  <script src="assets/js/api.js?v=4"></script>
+  <script src="assets/js/oauth-config.js?v=4"></script>
+  <script src="assets/js/auth.js?v=4"></script>
+  <script src="assets/js/app.js?v=4"></script>
   <script>
     (async () => {
       const params = new URLSearchParams(location.search);
@@ -238,9 +239,9 @@
                 <button type="button" class="btn btn-primary" id="pdp-buy-now-btn" style="padding:13px 16px;">Buy Now</button>
                 <button type="button" class="btn btn-outline-sky" id="pdp-add-cart-btn" style="padding:13px 16px;">${SkyApp.ICONS.cartSm} Add to Cart</button>
               </div>
-              <a class="btn btn-whatsapp" style="width:100%;padding:13px 16px;" href="${SkyAPI.buildWhatsAppUrl(waMsg)}" target="_blank" rel="noopener">
-                ${SkyApp.WA_SVG} Order via WhatsApp (Instant Response)
-              </a>
+              <button type="button" class="btn btn-whatsapp" id="pdp-wa-order-btn" style="width:100%;padding:13px 16px;">
+                ${SkyApp.WA_SVG} Order via WhatsApp (Generates Tracking Token)
+              </button>
             </div>
 
             <!-- Delivery & Warranty Info -->
@@ -289,6 +290,19 @@
 
         document.getElementById('pdp-add-cart-btn')?.addEventListener('click', () => {
           SkyApp.addToCart(product, { ...buildOrderMeta(), openDrawer: true });
+        });
+
+        document.getElementById('pdp-wa-order-btn')?.addEventListener('click', () => {
+          const m = buildOrderMeta();
+          SkyApp.launchWhatsAppOrder([{
+            id: product.id,
+            title: product.shortTitle || product.title,
+            storage: m.storage,
+            color: m.color,
+            condition: m.condition,
+            price: m.price,
+            qty: m.qty
+          }]);
         });
 
         document.getElementById('pdp-buy-now-btn')?.addEventListener('click', () => {
@@ -358,9 +372,9 @@
               <div style="font-size:0.8rem;font-weight:700;color:#475569;">Selected Bundle (${1 + checkedExtras.length} items)</div>
               <div style="font-size:1.5rem;font-weight:900;color:#0B132B;">${SkyAPI.formatNaira(bundleTotal)}</div>
               <button type="button" class="btn btn-primary" id="add-bundle-btn">Add All Selected to Cart</button>
-              <a class="btn btn-whatsapp" href="${SkyAPI.buildWhatsAppUrl(waBundleMsg)}" target="_blank" rel="noopener">
-                ${SkyApp.WA_SVG} Order Bundle on WhatsApp
-              </a>
+              <button type="button" class="btn btn-whatsapp" id="order-bundle-wa-btn">
+                ${SkyApp.WA_SVG} Order Bundle on WhatsApp (Tracking Token)
+              </button>
             </div>
           </div>
         `;
@@ -377,6 +391,15 @@
           SkyApp.addToCart(product, buildOrderMeta());
           checkedExtras.forEach(b => SkyApp.addToCart(b));
           SkyApp.openCartDrawer();
+        });
+
+        document.getElementById('order-bundle-wa-btn')?.addEventListener('click', () => {
+          const m = buildOrderMeta();
+          const bundleItems = [
+            { id: product.id, title: product.shortTitle, storage: m.storage, color: m.color, condition: m.condition, price: m.price, qty: 1 },
+            ...checkedExtras.map(b => ({ id: b.id, title: b.shortTitle, storage: 'Standard', color: 'Default', condition: b.condition, price: b.price, qty: 1 }))
+          ];
+          SkyApp.launchWhatsAppOrder(bundleItems, 'Frequently Bought Together Bundle');
         });
       }
 

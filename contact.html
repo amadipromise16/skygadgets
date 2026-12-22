@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us — Sky Gadgets Hub</title>
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com; connect-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com https://accounts.google.com https://www.facebook.com; connect-src 'self' https://accounts.google.com https://graph.facebook.com;">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Contact Sky Gadgets Hub — Shop AA14, Everyday Supermarket, Choba PH">
   <meta property="og:description" content="Visit Shop AA14, Everyday Supermarket, Choba, Port Harcourt or reach us on 0812 080 6046 / Skygadgetshub@gmail.com.">
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
 </head>
 <body>
   <div id="sky-header-mount"></div>
@@ -32,7 +32,7 @@
         </nav>
         <h1 class="page-hero-title">Contact Sky Gadgets Hub</h1>
         <div class="page-hero-accent-line"></div>
-        <p class="page-hero-subtitle">Have a question about a MacBook spec, iPhone swap, bulk laptop order, or Port Harcourt delivery? Reach us immediately.</p>
+        <p class="page-hero-subtitle">Have a question about a MacBook spec, iPhone or Pixel swap, bulk laptop order, or Port Harcourt delivery? Reach us immediately.</p>
       </div>
     </section>
 
@@ -68,16 +68,16 @@
           </div>
           <div class="form-field">
             <label for="ct-msg">Message *</label>
-            <textarea id="ct-msg" name="message" rows="4" required placeholder="Tell us the exact MacBook, iPhone, Samsung, iPad, AirPods, or PS5 model you want..."></textarea>
+            <textarea id="ct-msg" name="message" rows="4" required placeholder="Tell us the exact MacBook, iPhone, Google Pixel, Samsung, iPad, AirPods, or PS5 model you want..."></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;">Send Message</button>
         </form>
         <div id="contact-status" style="margin-top:14px;"></div>
       </section>
 
-      <!-- Direct Channels (No Opening Hours / No Emojis) -->
-      <section class="info-card" style="display:flex;flex-direction:column;gap:16px;">
-        <h2 style="font-size:1.25rem;font-weight:800;">Direct Channels</h2>
+      <!-- Direct Channels & Social Accounts -->
+      <section class="info-card" style="display:flex;flex-direction:column;gap:14px;">
+        <h2 style="font-size:1.25rem;font-weight:800;">Direct Channels &amp; Socials</h2>
 
         <div style="padding:14px;border-radius:12px;background:#F0FDF4;border:1px solid #BBF7D0;">
           <div style="font-size:0.74rem;font-weight:800;color:#15803D;">FASTEST RESPONSE (WHATSAPP &amp; CALLS)</div>
@@ -94,6 +94,14 @@
         </div>
 
         <div style="padding:14px;border-radius:12px;background:#F8FAFC;border:1px solid #E2E8F0;">
+          <div style="font-size:0.74rem;font-weight:800;color:#475569;margin-bottom:8px;">OFFICIAL SOCIAL MEDIA (@sky_gadgets_hub)</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <a href="https://www.instagram.com/sky_gadgets_hub?gwpx=Y2sxYnd6c2hmdmI3&utm_source=qr" target="_blank" rel="noopener" class="btn btn-outline-sky" style="font-size:0.82rem;padding:10px 12px;">Follow on Instagram</a>
+            <a href="https://www.tiktok.com/@sky_gadgets_hub?_r=1&_t=ZS-9CPJINShnNg" target="_blank" rel="noopener" class="btn btn-outline-sky" style="font-size:0.82rem;padding:10px 12px;">Follow on TikTok</a>
+          </div>
+        </div>
+
+        <div style="padding:14px;border-radius:12px;background:#F8FAFC;border:1px solid #E2E8F0;">
           <div style="font-size:0.74rem;font-weight:800;color:#475569;">PHYSICAL SHOP ADDRESS</div>
           <p style="font-size:0.92rem;font-weight:800;color:#0F172A;margin-top:4px;">Shop AA14, Everyday Supermarket, Choba, Port Harcourt</p>
           <p style="font-size:0.82rem;color:#475569;margin-top:4px;">Walk in for live inspection, same-day Port Harcourt rider delivery, or insured nationwide waybill to all states.</p>
@@ -106,9 +114,10 @@
 
   <div id="sky-footer-mount"></div>
 
-  <script src="assets/js/api.js?v=3"></script>
-  <script src="assets/js/auth.js?v=3"></script>
-  <script src="assets/js/app.js?v=3"></script>
+  <script src="assets/js/api.js?v=4"></script>
+  <script src="assets/js/oauth-config.js?v=4"></script>
+  <script src="assets/js/auth.js?v=4"></script>
+  <script src="assets/js/app.js?v=4"></script>
   <script>
     SkyApp.renderChrome('contact');
     SkyApp.renderStoreMapCard('contact-store-map');

@@ -16,6 +16,8 @@ const SkyAPI = (() => {
     location: 'Shop AA14, Everyday Supermarket, Choba, Port Harcourt',
     mapQuery: 'Everyday Supermarket, Choba, Port Harcourt, Rivers State, Nigeria',
     shopCoords: Object.freeze({ lat: 4.8965, lng: 6.9125 }),
+    tiktokUrl: 'https://www.tiktok.com/@sky_gadgets_hub?_r=1&_t=ZS-9CPJINShnNg',
+    instagramUrl: 'https://www.instagram.com/sky_gadgets_hub?gwpx=Y2sxYnd6c2hmdmI3&utm_source=qr',
     agencyCredit: 'digimadi.media'
   });
 
@@ -174,8 +176,61 @@ const SkyAPI = (() => {
   function saveOrderLocally(order) {
     if (!order || !order.orderId) return;
     const existing = JSON.parse(localStorage.getItem('sky_orders') || '[]');
-    existing.unshift(order);
-    localStorage.setItem('sky_orders', JSON.stringify(existing.slice(0, 30)));
+    const filtered = existing.filter(o => o.orderId !== order.orderId);
+    filtered.unshift(order);
+    localStorage.setItem('sky_orders', JSON.stringify(filtered.slice(0, 40)));
+  }
+
+  function getRecentOrders() {
+    try { return JSON.parse(localStorage.getItem('sky_orders') || '[]'); } catch { return []; }
+  }
+
+  async function createWhatsAppOrderToken({ items, total, customerName = 'WhatsApp Customer', note = '' }) {
+    const cleanItems = Array.isArray(items) ? items : [];
+    const computedTotal = Number(total || cleanItems.reduce((s, i) => s + (Number(i.price || 0) * Number(i.qty || 1)), 0));
+    const user = typeof SkyAuth !== 'undefined' ? SkyAuth.getCurrentUser() : null;
+
+    const payload = {
+      customerName: user?.name || customerName,
+      phone: user?.phone || STORE_CONFIG.whatsappRaw,
+      email: user?.email || '',
+      deliveryMethod: 'WhatsApp Express Order',
+      deliveryLocation: 'Confirmed via WhatsApp (Port Harcourt / Nationwide)',
+      paymentMethod: 'Confirm & Pay via WhatsApp',
+      channel: 'whatsapp',
+      items: cleanItems,
+      total: computedTotal
+    };
+
+    const res = await createOrder(payload);
+    const order = res.order;
+    const baseUrl = location.origin && location.origin !== 'null'
+      ? `${location.origin}${location.pathname.replace(/[^/]*$/, '')}`
+      : 'https://amadipromise16.github.io/skygadgets/';
+    const trackUrl = `${baseUrl}track-order.html?id=${encodeURIComponent(order.orderId)}`;
+
+    const lines = cleanItems.map((i, idx) => {
+      const opts = [i.storage, i.color, i.condition].filter(Boolean).join(', ');
+      return `${idx + 1}. ${i.title}${opts ? ` (${opts})` : ''} x${i.qty || 1} — ${formatNaira(Number(i.price || 0) * Number(i.qty || 1))}`;
+    }).join('\n');
+
+    const msg = [
+      `Hello Sky Gadgets Hub! I want to place an order:`,
+      '',
+      lines,
+      '',
+      `Total: ${formatNaira(computedTotal)}`,
+      `Order Tracking Token: ${order.orderId}`,
+      `Track Order: ${trackUrl}`,
+      note ? `\nNote: ${note}` : ''
+    ].filter(Boolean).join('\n');
+
+    return {
+      order,
+      token: order.orderId,
+      trackUrl,
+      whatsappUrl: buildWhatsAppUrl(msg)
+    };
   }
 
   async function trackOrder(orderId) {
@@ -288,6 +343,25 @@ const SkyAPI = (() => {
     return { success: true, review: saved };
   }
 
+  async function getReviews(productId) {
+    const local = getLocalReviews(productId);
+    const isPhp = await detectPhpBackend();
+    if (isPhp) {
+      try {
+        const res = await fetch(`api/reviews.php?productId=${encodeURIComponent(productId)}`);
+        if (res.ok) {
+          const data = await res.json();
+          if (data && Array.isArray(data.reviews)) {
+            return data.reviews;
+          }
+        }
+      } catch {
+        // fallback to local
+      }
+    }
+    return local;
+  }
+
   function getLocalReviews(productId) {
     const store = JSON.parse(localStorage.getItem('sky_reviews') || '{}');
     return store[productId] || [];
@@ -308,10 +382,13 @@ const SkyAPI = (() => {
     getProductById,
     getBrands,
     createOrder,
+    createWhatsAppOrderToken,
+    getRecentOrders,
     trackOrder,
     submitContact,
     subscribeNewsletter,
     submitReview,
+    getReviews,
     getLocalReviews,
     formatNaira,
     buildWhatsAppUrl

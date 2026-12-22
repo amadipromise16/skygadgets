@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Sky Gadgets — Shop AA14, Everyday Supermarket, Choba, PH</title>
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com; connect-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://maps.google.com https://www.google.com https://accounts.google.com https://www.facebook.com; connect-src 'self' https://accounts.google.com https://graph.facebook.com;">
   <meta property="og:type" content="website">
   <meta property="og:title" content="About Sky Gadgets Hub — Choba, Port Harcourt">
-  <meta property="og:description" content="Visit Shop AA14, Everyday Supermarket, Choba, Port Harcourt for verified laptops, iPhones, Samsung Ultra, Apple iPads, AirPods &amp; PS5.">
+  <meta property="og:description" content="Visit Shop AA14, Everyday Supermarket, Choba, Port Harcourt for verified laptops, iPhones, Google Pixel, Samsung Ultra, Apple iPads, AirPods &amp; PS5.">
   <meta property="og:url" content="https://amadipromise16.github.io/skygadgets/about.html">
   <meta property="og:image" content="https://amadipromise16.github.io/skygadgets/assets/images/og-logo.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
 </head>
 <body>
   <div id="sky-header-mount"></div>
@@ -32,7 +32,7 @@
         </nav>
         <h1 class="page-hero-title">About Sky Gadgets Hub</h1>
         <div class="page-hero-accent-line"></div>
-        <p class="page-hero-subtitle">Trusted Port Harcourt (Choba) and nationwide plug for genuine MacBooks, iPhones, Samsung Ultra, Apple iPads, AirPods, business laptops &amp; PS5 consoles.</p>
+        <p class="page-hero-subtitle">Trusted Port Harcourt (Choba) and nationwide plug for genuine MacBooks, iPhones, Google Pixel, Samsung Ultra, Apple iPads, AirPods, business laptops &amp; PS5 consoles.</p>
       </div>
     </section>
 
@@ -45,11 +45,13 @@
             <strong>Sky Gadgets Hub</strong> is located at <strong>Shop AA14, Everyday Supermarket, Choba, Port Harcourt</strong> with one simple mission: make buying premium UK Used and Brand New tech stress-free, transparent, and trustworthy for students, developers, creators, and professionals across Nigeria.
           </p>
           <p style="font-size:0.92rem;color:#334155;line-height:1.75;margin-bottom:16px;">
-            Unlike generic marketplaces flooded with clones, low-grade gadgets, and boosted iPhone batteries, Sky Gadgets focuses strictly on high-demand, verified hardware: <strong>Apple MacBooks, clean iPhones, Samsung Galaxy Ultra, Apple iPads, AirPods, HP/Dell/Lenovo laptops, and Sony PlayStation 5 consoles</strong>.
+            Unlike generic marketplaces flooded with clones, low-grade gadgets, and boosted batteries, Sky Gadgets focuses strictly on high-demand, verified hardware: <strong>Apple MacBooks, clean iPhones, Google Pixel, Samsung Galaxy Ultra, Apple iPads, AirPods, HP/Dell/Lenovo laptops, and Sony PlayStation 5 consoles</strong>.
           </p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
             <a href="shop.html" class="btn btn-primary">Explore Store →</a>
-            <a href="https://wa.me/2348120806046?text=Hello%20Sky%20Gadgets!%20I%20would%20like%20to%20know%20more%20about%20your%20store%20in%20Choba%2C%20Port%20Harcourt." target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp</a>
+            <a href="https://wa.me/2348120806046?text=Hello%20Sky%20Gadgets!%20I%20would%20like%20to%20know%20more%20about%20your%20store%20at%20Shop%20AA14%2C%20Everyday%20Supermarket%2C%20Choba." target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp</a>
+            <a href="https://www.instagram.com/sky_gadgets_hub?gwpx=Y2sxYnd6c2hmdmI3&utm_source=qr" target="_blank" rel="noopener" class="btn btn-outline-sky">Instagram</a>
+            <a href="https://www.tiktok.com/@sky_gadgets_hub?_r=1&_t=ZS-9CPJINShnNg" target="_blank" rel="noopener" class="btn btn-outline-sky">TikTok</a>
           </div>
         </div>
         <div>
@@ -80,17 +82,130 @@
         <p>Every gadget comes with clear warranty coverage and responsive human support directly on 0812 080 6046 or Skygadgetshub@gmail.com.</p>
       </div>
     </section>
+
+    <!-- Customer Reviews & Write a Review Section (Dedicated on About Page) -->
+    <section class="info-card" id="reviews">
+      <div class="section-header" style="margin-bottom:18px;">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <div>
+            <div class="section-eyebrow">VERIFIED FEEDBACK</div>
+            <h2 class="section-heading">Customer Reviews (<span id="store-reviews-count">3</span>)</h2>
+            <p class="section-subtext">Read what buyers say about Sky Gadgets Hub or share your own experience below.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="store-reviews-grid">
+        <div id="store-reviews-list"></div>
+
+        <form id="about-review-form" class="form-grid" style="background:#F8FAFC;padding:20px;border-radius:16px;border:1px solid #E2E8F0;">
+          <h3 style="font-size:1.02rem;font-weight:800;color:#0B132B;">Write a Review</h3>
+          <p style="font-size:0.8rem;color:#64748B;">Bought a MacBook, iPhone, Pixel, Samsung, iPad, AirPods, or PS5 from us? Tell others about your experience.</p>
+          <div class="form-field">
+            <label for="rev-name">Your Name *</label>
+            <input id="rev-name" name="name" required placeholder="e.g. David O. (Choba, PH)">
+          </div>
+          <div class="form-field">
+            <label for="rev-rating">Rating *</label>
+            <select id="rev-rating" name="rating">
+              <option value="5">5 Stars — Excellent</option>
+              <option value="4">4 Stars — Very Good</option>
+              <option value="3">3 Stars — Good</option>
+              <option value="2">2 Stars — Fair</option>
+              <option value="1">1 Star — Needs Improvement</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="rev-comment">Your Review *</label>
+            <textarea id="rev-comment" name="comment" rows="4" required placeholder="How was the gadget quality, pricing, and delivery from Sky Gadgets Hub?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Post Review</button>
+          <div id="about-review-status"></div>
+        </form>
+      </div>
+    </section>
+
     <div id="about-store-map"></div>
   </main>
 
   <div id="sky-footer-mount"></div>
 
-  <script src="assets/js/api.js?v=3"></script>
-  <script src="assets/js/auth.js?v=3"></script>
-  <script src="assets/js/app.js?v=3"></script>
+  <script src="assets/js/api.js?v=4"></script>
+  <script src="assets/js/oauth-config.js?v=4"></script>
+  <script src="assets/js/auth.js?v=4"></script>
+  <script src="assets/js/app.js?v=4"></script>
   <script>
-    SkyApp.renderChrome('about');
-    SkyApp.renderStoreMapCard('about-store-map');
+    (async () => {
+      SkyApp.renderChrome('about');
+      SkyApp.renderStoreMapCard('about-store-map');
+
+      const DEFAULT_STORE_REVIEWS = [
+        {
+          name: 'Chinedu Okafor (Choba, PH)',
+          rating: 5,
+          date: 'Verified Pickup',
+          comment: 'Walked into Shop AA14 at Everyday Supermarket Choba to pick up my UK Used MacBook Air M1. Clean aluminum body, genuine battery cycle count, and zero hidden faults.'
+        },
+        {
+          name: 'Precious Eze (New GRA, Port Harcourt)',
+          rating: 5,
+          date: 'Verified Buyer',
+          comment: 'Ordered an iPhone 16 Pro Max and AirPods Pro 3 via WhatsApp. They sent a live inspection video before rider dispatch and delivered within an hour.'
+        },
+        {
+          name: 'Damilola Adeyemi (Abuja)',
+          rating: 5,
+          date: 'Nationwide Waybill',
+          comment: 'Got my Google Pixel 9 Pro XL shipped to Abuja with a tracking token from Sky Gadgets Hub. Serial verified genuine and packaging was sealed tight.'
+        }
+      ];
+
+      async function renderStoreReviews() {
+        const submitted = await SkyAPI.getReviews('store-general');
+        const all = [...submitted, ...DEFAULT_STORE_REVIEWS];
+        const countEl = document.getElementById('store-reviews-count');
+        const listEl = document.getElementById('store-reviews-list');
+        if (countEl) countEl.textContent = all.length;
+        if (listEl) {
+          listEl.innerHTML = all.map(r => {
+            const stars = '★'.repeat(Math.max(1, Math.min(5, Number(r.rating || 5)))) + '☆'.repeat(5 - Math.max(1, Math.min(5, Number(r.rating || 5))));
+            return `
+              <article class="review-card-item">
+                <div class="review-card-head">
+                  <span class="review-author-name">${SkyApp.escapeHtml(r.name)}</span>
+                  <span class="review-meta-date">${SkyApp.escapeHtml(r.date || 'Verified Buyer')}</span>
+                </div>
+                <div class="stars" style="margin-bottom:6px;font-size:0.9rem;">${stars}</div>
+                <p style="font-size:0.86rem;color:#334155;line-height:1.6;">${SkyApp.escapeHtml(r.comment)}</p>
+              </article>
+            `;
+          }).join('');
+        }
+      }
+
+      document.getElementById('about-review-form')?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const fd = new FormData(e.target);
+        const name = (fd.get('name') || '').trim();
+        const rating = Number(fd.get('rating') || 5);
+        const comment = (fd.get('comment') || '').trim();
+        if (!name || !comment) return;
+
+        const res = await SkyAPI.submitReview('store-general', { name, rating, comment });
+        if (res && res.success) {
+          SkyApp.showToast('Thank you! Your review has been published.');
+          const status = document.getElementById('about-review-status');
+          if (status) {
+            status.innerHTML = '<div class="auth-alert auth-alert-success" style="margin-top:8px;margin-bottom:0;">Your review has been saved and published!</div>';
+          }
+          e.target.reset();
+          await renderStoreReviews();
+        }
+      });
+
+      await renderStoreReviews();
+    })();
   </script>
 </body>
 </html>

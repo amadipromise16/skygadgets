@@ -4,11 +4,100 @@
    ========================================================================== */
 
 const SkyAuth = (() => {
-  // Optional: Add your own registered OAuth IDs when deploying live Google/Facebook OAuth
+  // Reads official OAuth IDs from assets/js/oauth-config.js when configured
   const OAUTH_CONFIG = Object.freeze({
-    GOOGLE_CLIENT_ID: '',
-    FACEBOOK_APP_ID: ''
+    GOOGLE_CLIENT_ID: (window.SKY_OAUTH_CONFIG && window.SKY_OAUTH_CONFIG.GOOGLE_CLIENT_ID) || '',
+    FACEBOOK_APP_ID: (window.SKY_OAUTH_CONFIG && window.SKY_OAUTH_CONFIG.FACEBOOK_APP_ID) || ''
   });
+
+  function loadExternalScript(src, id) {
+    return new Promise((resolve, reject) => {
+      if (document.getElementById(id)) return resolve();
+      const s = document.createElement('script');
+      s.id = id;
+      s.src = src;
+      s.async = true;
+      s.defer = true;
+      s.onload = () => resolve();
+      s.onerror = () => reject(new Error('Failed to load ' + src));
+      document.head.appendChild(s);
+    });
+  }
+
+  function decodeJwtPayload(jwt) {
+    try {
+      const part = jwt.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+      return JSON.parse(decodeURIComponent(escape(atob(part))));
+    } catch {
+      return null;
+    }
+  }
+
+  async function launchOfficialOAuth(provider) {
+    if (provider === 'google' && OAUTH_CONFIG.GOOGLE_CLIENT_ID) {
+      try {
+        await loadExternalScript('https://accounts.google.com/gsi/client', 'sky-gis-sdk');
+        if (window.google && window.google.accounts && window.google.accounts.id) {
+          window.google.accounts.id.initialize({
+            client_id: OAUTH_CONFIG.GOOGLE_CLIENT_ID,
+            callback: async (response) => {
+              const info = decodeJwtPayload(response.credential);
+              if (info && info.email) {
+                const res = await socialLogin({
+                  provider: 'google',
+                  name: info.name || info.email.split('@')[0],
+                  email: info.email
+                });
+                if (res.success) {
+                  closeModal();
+                  if (typeof SkyApp !== 'undefined') SkyApp.showToast(`Signed in with Google as ${res.user.name}`);
+                }
+              }
+            }
+          });
+          window.google.accounts.id.prompt();
+          return true;
+        }
+      } catch {
+        // Fall through to clean modal chooser
+      }
+    }
+
+    if (provider === 'facebook' && OAUTH_CONFIG.FACEBOOK_APP_ID) {
+      try {
+        await loadExternalScript('https://connect.facebook.net/en_US/sdk.js', 'sky-fb-sdk');
+        if (window.FB) {
+          window.FB.init({ appId: OAUTH_CONFIG.FACEBOOK_APP_ID, cookie: true, xfbml: false, version: 'v19.0' });
+          window.FB.login((resp) => {
+            if (resp && resp.authResponse) {
+              window.FB.api('/me', { fields: 'name,email' }, async (profile) => {
+                if (profile && profile.name) {
+                  const res = await socialLogin({
+                    provider: 'facebook',
+                    name: profile.name,
+                    email: profile.email || `${profile.id}@facebook.skygadgets.user`
+                  });
+                  if (res.success) {
+                    closeModal();
+                    if (typeof SkyApp !== 'undefined') SkyApp.showToast(`Signed in with Facebook as ${res.user.name}`);
+                  }
+                }
+              });
+            }
+          }, { scope: 'public_profile,email' });
+          return true;
+        }
+      } catch {
+        // Fall through to clean modal chooser
+      }
+    }
+    return false;
+  }
+
+  async function triggerSocialAuth(provider) {
+    const launched = await launchOfficialOAuth(provider);
+    if (!launched) renderSocialView(provider);
+  }
 
   const USERS_KEY = 'sky_users_v1';
   const SESSION_KEY = 'sky_session_v1';
@@ -424,8 +513,8 @@ const SkyAuth = (() => {
       const em = document.getElementById('auth-email')?.value || '';
       renderForgotView({ email: em });
     });
-    document.getElementById('btn-social-google')?.addEventListener('click', () => renderSocialView('google'));
-    document.getElementById('btn-social-facebook')?.addEventListener('click', () => renderSocialView('facebook'));
+    document.getElementById('btn-social-google')?.addEventListener('click', () => triggerSocialAuth('google'));
+    document.getElementById('btn-social-facebook')?.addEventListener('click', () => triggerSocialAuth('facebook'));
     document.getElementById('go-terms-btn')?.addEventListener('click', () => renderLegalView('terms'));
     document.getElementById('go-privacy-btn')?.addEventListener('click', () => renderLegalView('privacy'));
 
@@ -509,8 +598,8 @@ const SkyAuth = (() => {
     bindCommonModalEvents();
 
     document.getElementById('go-signin-btn')?.addEventListener('click', () => renderSignInView());
-    document.getElementById('btn-social-google')?.addEventListener('click', () => renderSocialView('google'));
-    document.getElementById('btn-social-facebook')?.addEventListener('click', () => renderSocialView('facebook'));
+    document.getElementById('btn-social-google')?.addEventListener('click', () => triggerSocialAuth('google'));
+    document.getElementById('btn-social-facebook')?.addEventListener('click', () => triggerSocialAuth('facebook'));
     document.getElementById('go-terms-btn')?.addEventListener('click', () => renderLegalView('terms'));
     document.getElementById('go-privacy-btn')?.addEventListener('click', () => renderLegalView('privacy'));
 
@@ -809,15 +898,25 @@ const SkyAuth = (() => {
 
   function updateAccountButton() {
     const btn = document.getElementById('open-account-btn');
-    if (!btn) return;
+    const navBtn = document.getElementById('nav-auth-trigger');
     const user = getCurrentUser();
-    if (user) {
-      const initials = (user.name || 'SG').split(/\s+/).map(s => s[0]).join('').slice(0, 2).toUpperCase();
-      btn.innerHTML = `<span class="header-user-avatar" title="Signed in as ${SkyApp.escapeHtml(user.name)}">${SkyApp.escapeHtml(initials)}</span>`;
-      btn.setAttribute('aria-label', `Account (${user.name})`);
-    } else {
-      btn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`;
-      btn.setAttribute('aria-label', 'Sign in to your account');
+    if (btn) {
+      if (user) {
+        const initials = (user.name || 'SG').split(/\s+/).map(s => s[0]).join('').slice(0, 2).toUpperCase();
+        btn.innerHTML = `<span class="header-user-avatar" title="Signed in as ${SkyApp.escapeHtml(user.name)}">${SkyApp.escapeHtml(initials)}</span>`;
+        btn.setAttribute('aria-label', `Account (${user.name})`);
+      } else {
+        btn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`;
+        btn.setAttribute('aria-label', 'Sign in to your account');
+      }
+    }
+    if (navBtn) {
+      if (user) {
+        const first = (user.name || 'Member').split(/\s+/)[0];
+        navBtn.textContent = `My Account (${first})`;
+      } else {
+        navBtn.textContent = 'Sign In / Create Account';
+      }
     }
   }
 
