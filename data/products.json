@@ -203,9 +203,9 @@
     "categoryLabel": "IPHONES & PHONES",
     "subcategory": "iphones",
     "condition": "Brand New Sealed",
-    "price": 4576416,
-    "oldPrice": 4817280,
-    "discount": 5,
+    "price": 3300000,
+    "oldPrice": 4000000,
+    "discount": 18,
     "rating": 4.9,
     "reviewsCount": 12,
     "badge": "BEST SELLER",
@@ -236,15 +236,15 @@
         },
         {
           "label": "12GB 512GB",
-          "priceDelta": 415948
+          "priceDelta": 350000
         },
         {
           "label": "12GB 1TB",
-          "priceDelta": 1351584
+          "priceDelta": 1050000
         },
         {
           "label": "12GB 2TB",
-          "priceDelta": 2391948
+          "priceDelta": 2020000
         }
       ],
       "colors": [
@@ -441,14 +441,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Apple hardware verified by Sky Gadgets Hub",
-      "Thoroughly inspected before pickup or nationwide dispatch",
-      "Available for Choba, Port Harcourt pickup & nationwide waybill",
-      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+      "Brand: Apple",
+      "Model: iPhone 17 Pro",
+      "Display: 6.3-inch Super Retina XDR OLED display",
+      "Processor: Apple A19 Pro chip",
+      "Network: 5G connectivity",
+      "SIM Type: eSIM and physical SIM, depending on regional variant"
     ],
-    "description": "$43",
+    "description": "Key Features: Apple iPhone 17 Pro\nBrand: Apple\nModel: iPhone 17 Pro\nDisplay: 6.3-inch Super Retina XDR OLED display\nProcessor: Apple A19 Pro chip\nNetwork: 5G connectivity\nSIM Type: eSIM and physical SIM, depending on regional variant\nStorage Options: Multiple capacities available, including 256GB, 512GB, and 1TB\nRAM: 12GB\nBattery Capacity: Listed as 3998mAh; capacity may vary by source or regional model\nCamera: Advanced Pro camera system for detailed photography and high-quality video recording\nOperating System: iOS\nCharging Port: USB-C\nSecurity: Face ID facial recognition\nBuild: Premium design with durable materials\nIdeal For: Business, gaming, photography, video creation, entertainment, and everyday multitasking",
     "specs": {
       "Brand": "Apple",
+      "Model": "iPhone 17 Pro",
+      "Display": "6.3-inch Super Retina XDR OLED display",
+      "Processor": "Apple A19 Pro chip",
+      "Network": "5G connectivity",
+      "SIM Type": "eSIM and physical SIM, depending on regional variant",
+      "Storage Options": "Multiple capacities available, including 256GB, 512GB, and 1TB",
+      "RAM": "12GB",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [
@@ -544,6 +553,102 @@
       "SIM": "Dual eSIM support, no physical SIM slot",
       "Network": "5G connectivity",
       "Rear Camera": "48MP Fusion camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-17-physical-esim",
+    "sku": "SKY-APPLEIPHONE1",
+    "title": "Apple iPhone 17 8GB RAM 256GB Storage, 6.3 Inch Physical+eSIM 3692mAh Battery",
+    "shortTitle": "Apple iPhone 17 8GB RAM 256GB Storage, 6.3 Inch...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1426880,
+    "oldPrice": 1456000,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "NEW ARRIVAL",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-17-physical-esim-1.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-physical-esim-0.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-physical-esim-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-17-physical-esim-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Mist Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Sage",
+          "hex": "#84A98C"
+        },
+        {
+          "name": "Lavender",
+          "hex": "#C4B5FD"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Storage: 256GB internal storage",
+      "RAM: 8GB",
+      "Display: 6.3 inch Super Retina XDR OLED",
+      "Processor: Apple A19 chip",
+      "Battery: 3692mAh",
+      "SIM: physical + eSIM only"
+    ],
+    "description": "Key Features: Apple iPhone 17\nStorage: 256GB internal storage\nRAM: 8GB\nDisplay: 6.3 inch Super Retina XDR OLED\nProcessor: Apple A19 chip\nBattery: 3692mAh\nSIM: physical + eSIM only\nNetwork: 5G connectivity\nRear Camera: 48MP Dual Fusion camera system\nFront Camera: 18MP Center Stage camera\nVideo: 4K Dolby Vision video recording\nSecurity: Face ID facial recognition\nCharging: USB C, fast charging and wireless charging",
+    "specs": {
+      "Storage": "256GB internal storage",
+      "RAM": "8GB",
+      "Display": "6.3 inch Super Retina XDR OLED",
+      "Processor": "Apple A19 chip",
+      "Battery": "3692mAh",
+      "SIM": "physical + eSIM only",
+      "Network": "5G connectivity",
+      "Rear Camera": "48MP Dual Fusion camera system",
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -744,6 +849,98 @@
       "SIM": "Physical SIM + eSIM",
       "Network": "5G connectivity",
       "Rear Camera": "Advanced Pro triple camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-16-pro-max-esim",
+    "sku": "SKY-APPLEIPHONE1",
+    "title": "Apple iPhone 16 Pro Max 8GB RAM 256GB / 512GB eSIM Only 6.9 Inch 4685mAh Battery",
+    "shortTitle": "Apple iPhone 16 Pro Max 8GB RAM 256GB / 512GB eSIM Only 6.9...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1743378,
+    "oldPrice": 1777230,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": false,
+    "isTopRated": true,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-max-esim-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-max-esim-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-pro-max-esim-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "256GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "512GB",
+          "priceDelta": 264319
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black Titanium",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White Titanium",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Natural Titanium",
+          "hex": "#9CA3AF"
+        },
+        {
+          "name": "Desert Titanium",
+          "hex": "#C2A58A"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.9 inch Super Retina XDR OLED",
+      "Processor: Apple A18 Pro chip",
+      "RAM: 8GB",
+      "Storage Options: 256GB and 512GB",
+      "Battery: 4685mAh",
+      "SIM: eSIM only"
+    ],
+    "description": "Key Features: Apple iPhone 16 Pro Max\nDisplay: 6.9 inch Super Retina XDR OLED\nProcessor: Apple A18 Pro chip\nRAM: 8GB\nStorage Options: 256GB and 512GB\nBattery: 4685mAh\nSIM: eSIM only\nNetwork: 5G connectivity\nRear Cameras: Pro camera system with 48MP Fusion, 48MP Ultra Wide and 12MP 5x Telephoto cameras\nFront Camera: 12MP TrueDepth camera\nPhotography: Apple ProRAW, macro photography and Night Mode\nVideo Recording: 4K Dolby Vision HDR, including up to 120fps recording\nFeatures: Apple Intelligence, Camera Control, Face ID, USB C and MagSafe wireless charging",
+    "specs": {
+      "Display": "6.9 inch Super Retina XDR OLED",
+      "Processor": "Apple A18 Pro chip",
+      "RAM": "8GB",
+      "Storage Options": "256GB and 512GB",
+      "Battery": "4685mAh",
+      "SIM": "eSIM only",
+      "Network": "5G connectivity",
+      "Rear Cameras": "Pro camera system with 48MP Fusion, 48MP Ultra Wide and 12MP 5x Telephoto cameras",
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -1030,6 +1227,102 @@
     "reviews": []
   },
   {
+    "id": "apple-iphone-16-esim",
+    "sku": "SKY-APPLEIPHONE1",
+    "title": "Apple iPhone 16 8GB RAM 128GB / 256GB Storage, 6.1 Inch eSIM Only, 3561mAh",
+    "shortTitle": "Apple iPhone 16 8GB RAM 128GB / 256GB Storage, 6.1 Inch eSIM...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New Sealed",
+    "price": 1046027,
+    "oldPrice": 1066338,
+    "discount": 2,
+    "rating": 4.9,
+    "reviewsCount": 12,
+    "badge": "BEST SELLER",
+    "isFlashDeal": true,
+    "isBudgetPick": false,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 8,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-16-esim-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-esim-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-16-esim-2.jpg",
+        "label": "Side & Detail View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 191209
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "White",
+          "hex": "#F8FAFC"
+        },
+        {
+          "name": "Pink",
+          "hex": "#EC4899"
+        },
+        {
+          "name": "Teal",
+          "hex": "#0D9488"
+        },
+        {
+          "name": "Ultramarine",
+          "hex": "#4F46E5"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Storage: 128GB and 256GB options",
+      "RAM: 8GB",
+      "Display: 6.1 inch Super Retina XDR OLED",
+      "Processor: Apple A18 chip",
+      "Battery: 3561mAh",
+      "SIM: eSIM only"
+    ],
+    "description": "Key Features: Apple iPhone 16 \nStorage: 128GB and 256GB options\nRAM: 8GB\nDisplay: 6.1 inch Super Retina XDR OLED\nProcessor: Apple A18 chip\nBattery: 3561mAh\nSIM: eSIM only\nNetwork: 5G connectivity\nRear Camera: Advanced dual camera system\nVideo: 4K video recording with Dolby Vision\nSecurity: Face ID facial recognition\nCharging: USB C and MagSafe wireless charging",
+    "specs": {
+      "Storage": "128GB and 256GB options",
+      "RAM": "8GB",
+      "Display": "6.1 inch Super Retina XDR OLED",
+      "Processor": "Apple A18 chip",
+      "Battery": "3561mAh",
+      "SIM": "eSIM only",
+      "Network": "5G connectivity",
+      "Rear Camera": "Advanced dual camera system",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
     "id": "apple-iphone-15-pro-max",
     "sku": "SKY-APPLEIPHON",
     "title": "Apple iPhone 15 Pro Max 8GB RAM Physical SIM + eSIM 4441mAh - Multiple Storage Options",
@@ -1199,13 +1492,119 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Apple hardware verified by Sky Gadgets Hub",
-      "Thoroughly inspected before pickup or nationwide dispatch",
-      "Available for Choba, Port Harcourt pickup & nationwide waybill",
-      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+      "Storage: 128GB / 256GB",
+      "RAM: 8GB",
+      "Display: 6.1-inch Super Retina XDR OLED, ProMotion up to 120Hz",
+      "Processor: Apple A17 Pro chip",
+      "Operating System: iOS 17 at launch",
+      "Design: Grade 5 titanium frame with Ceramic Shield front"
     ],
-    "description": "$43",
+    "description": "Key Features: Apple iPhone 15 Pro\nStorage: 128GB / 256GB\nRAM: 8GB\nDisplay: 6.1-inch Super Retina XDR OLED, ProMotion up to 120Hz\nProcessor: Apple A17 Pro chip\nOperating System: iOS 17 at launch\nDesign: Grade 5 titanium frame with Ceramic Shield front\nBattery Capacity: 3274mAh\nRear Cameras: 48MP main + 12MP ultra-wide + 12MP telephoto, with 3x optical zoom\nFront Camera: 12MP TrueDepth\nVideo and Photography: Apple ProRAW, ProRes, Cinematic Mode and Action Mode\nCharging: USB-C, MagSafe wireless charging and fast charging support\nConnectivity and Security: 5G, Wi-Fi 6E, Bluetooth 5.3, NFC, GPS, Ultra Wideband and Face ID",
     "specs": {
+      "Storage": "128GB / 256GB",
+      "RAM": "8GB",
+      "Display": "6.1-inch Super Retina XDR OLED, ProMotion up to 120Hz",
+      "Processor": "Apple A17 Pro chip",
+      "Operating System": "iOS 17 at launch",
+      "Design": "Grade 5 titanium frame with Ceramic Shield front",
+      "Battery Capacity": "3274mAh",
+      "Rear Cameras": "48MP main + 12MP ultra-wide + 12MP telephoto, with 3x optical zoom",
+      "Brand": "Apple",
+      "Warranty": "Sky Gadgets Hub Verified Guarantee"
+    },
+    "bundleIds": [
+      "anker-20w-usbc-charger",
+      "apple-airpods-4-anc"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "apple-iphone-15-plus",
+    "sku": "SKY-APPLEIPHON",
+    "title": "Apple iPhone 15 Plus 6GB RAM 128GB / 256GB 6.7 Inch Physical SIM + eSIM 4383mAh",
+    "shortTitle": "Apple iPhone 15 Plus 6GB RAM 128GB / 256GB 6.7 Inch Physical...",
+    "brand": "Apple",
+    "category": "iphones",
+    "categoryLabel": "IPHONES & PHONES",
+    "subcategory": "iphones",
+    "condition": "Brand New / Clean",
+    "price": 998400,
+    "oldPrice": 1040000,
+    "discount": 4,
+    "rating": 4.9,
+    "reviewsCount": 11,
+    "badge": "BEST SELLER",
+    "isFlashDeal": false,
+    "isBudgetPick": true,
+    "isTopRated": false,
+    "inStock": true,
+    "stockCount": 7,
+    "images": [
+      {
+        "src": "assets/images/catalog/apple-iphone-15-plus-0.jpg",
+        "label": "Main View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-plus-1.jpg",
+        "label": "Angle / Color View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-plus-2.jpg",
+        "label": "Side & Detail View"
+      },
+      {
+        "src": "assets/images/catalog/apple-iphone-15-plus-3.jpg",
+        "label": "Alternate View"
+      }
+    ],
+    "variants": {
+      "storage": [
+        {
+          "label": "128GB",
+          "priceDelta": 0
+        },
+        {
+          "label": "256GB",
+          "priceDelta": 145600
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Blue",
+          "hex": "#2563EB"
+        },
+        {
+          "name": "Green",
+          "hex": "#15803D"
+        },
+        {
+          "name": "Yellow",
+          "hex": "#475569"
+        }
+      ]
+    },
+    "keyFeatures": [
+      "Display: 6.7 inch Super Retina XDR OLED",
+      "Processor: Apple A16 Bionic chip",
+      "RAM: 6GB",
+      "Storage Options: 128GB and 256GB",
+      "Battery: 4383mAh",
+      "SIM: Physical Nano SIM + eSIM"
+    ],
+    "description": "Key Features: Apple iPhone 15 Plus\nDisplay: 6.7 inch Super Retina XDR OLED\nProcessor: Apple A16 Bionic chip\nRAM: 6GB\nStorage Options: 128GB and 256GB\nBattery: 4383mAh\nSIM: Physical Nano SIM + eSIM\nNetwork: 5G connectivity\nRear Cameras: Dual camera system with 48MP Main and 12MP Ultra Wide cameras\nFront Camera: 12MP TrueDepth camera\nPhotography: Night Mode, Portrait Mode and 2x optical quality zoom\nVideo Recording: 4K Dolby Vision HDR and Cinematic Mode\nFeatures: Dynamic Island, Face ID, USB C and wireless charging",
+    "specs": {
+      "Display": "6.7 inch Super Retina XDR OLED",
+      "Processor": "Apple A16 Bionic chip",
+      "RAM": "6GB",
+      "Storage Options": "128GB and 256GB",
+      "Battery": "4383mAh",
+      "SIM": "Physical Nano SIM + eSIM",
+      "Network": "5G connectivity",
+      "Rear Cameras": "Dual camera system with 48MP Main and 12MP Ultra Wide cameras",
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -1725,9 +2124,9 @@
     "categoryLabel": "IPHONES & PHONES",
     "subcategory": "iphones",
     "condition": "Brand New / UK Used",
-    "price": 478400,
+    "price": 465000,
     "oldPrice": 499200,
-    "discount": 4,
+    "discount": 7,
     "rating": 5.0,
     "reviewsCount": 12,
     "badge": "HOT DEAL",
@@ -1762,7 +2161,7 @@
         },
         {
           "label": "256GB",
-          "priceDelta": 10400
+          "priceDelta": 23800
         }
       ],
       "colors": [
@@ -1894,7 +2293,7 @@
       "Available for Choba, Port Harcourt pickup & nationwide waybill",
       "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "$43",
+    "description": "FeatureSamsung Galaxy S25 UltraDisplay6.9-inch Dynamic AMOLED 2XProcessorSnapdragon 8 Elite for GalaxyMain Camera200MPBattery5,000mAhStorage256GB,512GB S PenBuilt-inNetwork5GOperating SystemAndroid with Samsung One UIColorsTitanium Black, Titanium Gray, Titanium Silverblue, Titanium Whitesilver & selected exclusive colorsChargingFast wired charging, wireless charging & Wireless PowerShare",
     "specs": {
       "Brand": "Samsung",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
@@ -1979,12 +2378,14 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Samsung hardware verified by Sky Gadgets Hub",
-      "Thoroughly inspected before pickup or nationwide dispatch",
-      "Available for Choba, Port Harcourt pickup & nationwide waybill",
-      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+      "12GB RAM + 256GB Internal Storage",
+      "6.8-inch QHD+ Dynamic AMOLED 2X Display",
+      "Adaptive 120Hz Refresh Rate",
+      "Snapdragon 8 Gen 3 for Galaxy Processor",
+      "Android 14 with One UI",
+      "200MP Main Camera"
     ],
-    "description": "$43",
+    "description": "Outstanding Key Features\n12GB RAM + 256GB Internal Storage\n6.8-inch QHD+ Dynamic AMOLED 2X Display\nAdaptive 120Hz Refresh Rate\nSnapdragon 8 Gen 3 for Galaxy Processor\nAndroid 14 with One UI\n200MP Main Camera\n50MP Telephoto Camera\n10MP Telephoto Camera\n12MP Ultra-Wide Camera\n12MP Front/Selfie Camera\nUp to 100x Digital Zoom\n3x and 5x Optical Zoom\n8K Video Recording\nBuilt-in S Pen Support\n5,000mAh Battery\nDual SIM Support\n5G Connectivity\nUSB Type-C\nWi-Fi and Bluetooth 5.3\nUltrasonic Fingerprint Sensor\nPremium Titanium Design\nSamsung Galaxy AI Features\nNFC and UWB Support\nPremium flagship smartphone for business, photography, gaming and entertainment\nView more",
     "specs": {
       "Brand": "Samsung",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
@@ -2073,13 +2474,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Samsung hardware verified by Sky Gadgets Hub",
-      "Thoroughly inspected before pickup or nationwide dispatch",
-      "Available for Choba, Port Harcourt pickup & nationwide waybill",
-      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+      "256GB Internal Storage: Provides generous space for photos, videos, applications, games, documents, music, and other digital content.",
+      "6.8-Inch Large Display: Enjoy an immersive viewing experience for movies, gaming, browsing, photography, reading, and productivity.",
+      "Android 13: Provides a modern and intuitive smartphone experience with access to a wide range of applications, features, and customization options.",
+      "5000mAh Battery: Offers substantial battery capacity for everyday activities such as calls, browsing, streaming, photography, gaming, and social media.",
+      "Advanced Camera System: Capture detailed photos and high-quality videos with Samsung's powerful flagship camera setup, designed for a variety of shooting conditions.",
+      "Powerful Zoom Capabilities: Get closer to distant subjects and capture detailed images using the phone's advanced zoom technology."
     ],
-    "description": "$43",
+    "description": "Key Features Of Samsung Galaxy S23 Ultra\n256GB Internal Storage: Provides generous space for photos, videos, applications, games, documents, music, and other digital content.\n6.8-Inch Large Display: Enjoy an immersive viewing experience for movies, gaming, browsing, photography, reading, and productivity.\nAndroid 13: Provides a modern and intuitive smartphone experience with access to a wide range of applications, features, and customization options.\n5000mAh Battery: Offers substantial battery capacity for everyday activities such as calls, browsing, streaming, photography, gaming, and social media.\nAdvanced Camera System: Capture detailed photos and high-quality videos with Samsung's powerful flagship camera setup, designed for a variety of shooting conditions.\nPowerful Zoom Capabilities: Get closer to distant subjects and capture...",
     "specs": {
+      "256GB Internal Storage": "Provides generous space for photos, videos, applications, games, documents, music, and other digital content.",
+      "6.8-Inch Large Display": "Enjoy an immersive viewing experience for movies, gaming, browsing, photography, reading, and productivity.",
+      "Android 13": "Provides a modern and intuitive smartphone experience with access to a wide range of applications, features, a",
+      "5000mAh Battery": "Offers substantial battery capacity for everyday activities such as calls, browsing, streaming, photography, g",
+      "Advanced Camera System": "Capture detailed photos and high-quality videos with Samsung's powerful flagship camera setup, designed for a",
+      "Powerful Zoom Capabilities": "Get closer to distant subjects and capture detailed images using the phone's advanced zoom technology.",
+      "Built-In S Pen": "Write notes, draw, annotate documents, edit content, and interact precisely with the display using the integra",
+      "Dual SIM Support": "Use two compatible SIM connections on one device, making it convenient for separating work and personal commun",
       "Brand": "Samsung",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -2254,13 +2665,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Samsung hardware verified by Sky Gadgets Hub",
-      "Thoroughly inspected before pickup or nationwide dispatch",
-      "Available for Choba, Port Harcourt pickup & nationwide waybill",
-      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+      "Display: 6.2-inch Dynamic AMOLED 2X display",
+      "Resolution: Full HD+ (2400 × 1080)",
+      "Refresh Rate: 120Hz",
+      "Processor: Exynos 2100 or Qualcomm Snapdragon 888, depending on region",
+      "RAM: 4GB",
+      "Internal Storage: 128GB"
     ],
-    "description": "$43",
+    "description": "Key Features: Samsung Galaxy S21\nDisplay: 6.2-inch Dynamic AMOLED 2X display\nResolution: Full HD+ (2400 × 1080)\nRefresh Rate: 120Hz\nProcessor: Exynos 2100 or Qualcomm Snapdragon 888, depending on region\nRAM: 4GB \nInternal Storage: 128GB\nRear Camera: 12MP Ultra Wide + 12MP Wide + 64MP Telephoto\nFront Camera: 10MP selfie camera\nVideo Recording: Up to 8K\nBattery Capacity: 4,000mAh\nNetwork: 5G and 4G LTE\nSIM: Single SIM\nOperating System: Android 11 \nCharging: Fast charging, wireless charging and Wireless PowerShare\nSecurity: Ultrasonic in-display fingerprint sensor and facial recognition\nProtection: IP68 water and dust resistance\nConnectivity: Wi-Fi, Bluetooth, NFC and USB Type-C",
     "specs": {
+      "Display": "6.2-inch Dynamic AMOLED 2X display",
+      "Resolution": "Full HD+ (2400 × 1080)",
+      "Refresh Rate": "120Hz",
+      "Processor": "Exynos 2100 or Qualcomm Snapdragon 888, depending on region",
+      "RAM": "4GB",
+      "Internal Storage": "128GB",
+      "Rear Camera": "12MP Ultra Wide + 12MP Wide + 64MP Telephoto",
+      "Front Camera": "10MP selfie camera",
       "Brand": "Samsung",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -2337,8 +2758,16 @@
       "Available for Choba, Port Harcourt pickup & nationwide waybill",
       "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "$42",
+    "description": "Key Features: Uk Used Macbook Air 2020 M1 8gb Ram 256gb Ssd 13 Inches\nApple M1 Chip: Delivers fast processing, efficient performance and smooth everyday computing.\n8GB Unified Memory: Supports responsive multitasking and seamless switching between applications.\n256GB SSD Storage: Provides fast boot times, quick file access and reliable storage for your essential files.\n13.3-Inch Retina Display: Enjoy sharp details, vibrant colours and clear visuals for work and entertainment.\nLightweight and Portable Design: Easy to carry between the office, school, home and business meetings.\nMagic Keyboard: Offers a comfortable and responsive typing experience.\nForce Touch Trackpad: Provides precise cursor control and convenient gesture navigation.\nFanless Operation: Enjoy quiet performance without the noise of a cooling fan.\nLong Battery...",
     "specs": {
+      "Apple M1 Chip": "Delivers fast processing, efficient performance and smooth everyday computing.",
+      "8GB Unified Memory": "Supports responsive multitasking and seamless switching between applications.",
+      "256GB SSD Storage": "Provides fast boot times, quick file access and reliable storage for your essential files.",
+      "13.3-Inch Retina Display": "Enjoy sharp details, vibrant colours and clear visuals for work and entertainment.",
+      "Lightweight and Portable Design": "Easy to carry between the office, school, home and business meetings.",
+      "Magic Keyboard": "Offers a comfortable and responsive typing experience.",
+      "Force Touch Trackpad": "Provides precise cursor control and convenient gesture navigation.",
+      "Fanless Operation": "Enjoy quiet performance without the noise of a cooling fan.",
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -2419,8 +2848,16 @@
       "Available for Choba, Port Harcourt pickup & nationwide waybill",
       "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "$43",
+    "description": "Key Features: Uk Used Macbook Pro 2020 M1 8gb Ram 256gb Ssd 13 Inches\nProcessor: Apple M1 chip with 8-core CPU for fast and efficient performance.\nMemory: 8GB unified memory for smooth multitasking.\nStorage: 256GB SSD for fast boot times, quick file access and application loading.\nDisplay: 13.3-inch Retina display with True Tone technology.\nGraphics: 8-core integrated Apple GPU for smooth graphics performance.\nOperating System: macOS for an intuitive and seamless computing experience.\nTouch Bar: Interactive Touch Bar for convenient shortcuts and controls.\nKeyboard: Backlit Magic Keyboard for comfortable typing.\nAudio: High-quality stereo speakers with wide stereo sound.\nCamera: 720p FaceTime HD camera for video calls and virtual meetings.\nConnectivity: Thunderbolt 3 / USB 4 ports for fast data transfer and external device...",
     "specs": {
+      "Processor": "Apple M1 chip with 8-core CPU for fast and",
+      "Memory": "8GB unified memory for smooth multitasking.",
+      "Storage": "256GB SSD for fast boot times, quick file access and application loading.",
+      "Display": "13.3-inch Retina display with True Tone technology.",
+      "Graphics": "8-core integrated Apple GPU for smooth graphics performance.",
+      "Operating System": "macOS for an intuitive and seamless computing experience.",
+      "Touch Bar": "Interactive Touch Bar for convenient shortcuts and controls.",
+      "Keyboard": "Backlit Magic Keyboard for comfortable typing.",
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -2559,13 +2996,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Apple hardware verified by Sky Gadgets Hub",
-      "Thoroughly inspected before pickup or nationwide dispatch",
-      "Available for Choba, Port Harcourt pickup & nationwide waybill",
-      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+      "Processor: Apple M1 Pro chip delivering exceptional processing speed and power efficiency.",
+      "Memory: 16GB unified memory for seamless multitasking and demanding applications.",
+      "Storage: 512GB SSD for fast boot times, quick file transfers and ample storage.",
+      "Display: 14.2-inch Liquid Retina XDR display with exceptional brightness, contrast and colour accuracy.",
+      "Graphics: Integrated Apple M1 Pro GPU for professional graphics processing and creative workloads.",
+      "Refresh Rate: ProMotion technology with adaptive refresh rates up to 120Hz."
     ],
-    "description": "$43",
+    "description": "Key Features: Uk Used Macbook Pro 2021 M1 Pro 16gb Ram 512gb Ssd 14 Inches\nProcessor: Apple M1 Pro chip delivering exceptional processing speed and power efficiency.\nMemory: 16GB unified memory for seamless multitasking and demanding applications.\nStorage: 512GB SSD for fast boot times, quick file transfers and ample storage.\nDisplay: 14.2-inch Liquid Retina XDR display with exceptional brightness, contrast and colour accuracy.\nGraphics: Integrated Apple M1 Pro GPU for professional graphics processing and creative workloads.\nRefresh Rate: ProMotion technology with adaptive refresh rates up to 120Hz.\nCamera: 1080p FaceTime HD camera for clearer video calls and online meetings.\nAudio: Six-speaker sound system with force-cancelling woofers for immersive audio.\nKeyboard: Backlit Magic Keyboard with a large Force Touch trackpad.\nSecurity:...",
     "specs": {
+      "Processor": "Apple M1 Pro chip delivering exceptional processing speed and power efficiency.",
+      "Memory": "16GB unified memory for seamless multitasking and demanding applications.",
+      "Storage": "512GB SSD for fast boot times, quick file transfers and ample storage.",
+      "Display": "14.2-inch Liquid Retina XDR display with exceptional brightness, contrast and colour accuracy.",
+      "Graphics": "Integrated Apple M1 Pro GPU for professional graphics processing and creative workloads.",
+      "Refresh Rate": "ProMotion technology with adaptive refresh rates up to 120Hz.",
+      "Camera": "1080p FaceTime HD camera for clearer video calls and online meetings.",
+      "Audio": "Six-speaker sound system with force-cancelling woofers for immersive audio.",
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -2786,9 +3233,16 @@
       "Available for Choba, Port Harcourt pickup & nationwide waybill",
       "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "$43",
+    "description": "Key Features: Uk Used MacBook Air M3 chip 2023 15 Inch 8gb Ram 256g Ssd\nBrand: Apple\nModel: MacBook Air M3 (2024)\nCondition: UK Used\nDisplay: 15.3-Inch Liquid Retina Display\nResolution: 2880 × 1864 pixels\nProcessor: Apple M3 Chip\nCPU: 8-Core CPU\nGPU: 10-Core GPU\nRAM: 8GB Unified Memory\nStorage: 256GB SSD\nDisplay Technology: True Tone and P3 Wide Colour\nCamera: 1080p FaceTime HD\nKeyboard: Backlit Magic Keyboard\nSecurity: Touch ID\nWireless: Wi-Fi 6E and Bluetooth 5.3\nBattery: 66.5Wh Lithium-Polymer\nCharging: MagSafe 3\nPorts: 2 × Thunderbolt/USB 4 and 3.5mm Headphone Jack\nDesign: Slim, Lightweight Aluminium Body",
     "specs": {
       "Brand": "Apple",
+      "Model": "MacBook Air M3 (2024)",
+      "Condition": "UK Used",
+      "Display": "15.3-Inch Liquid Retina Display",
+      "Resolution": "2880 × 1864 pixels",
+      "Processor": "Apple M3 Chip",
+      "CPU": "8-Core CPU",
+      "GPU": "10-Core GPU",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [
@@ -2860,7 +3314,7 @@
       "Available for Choba, Port Harcourt pickup & nationwide waybill",
       "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "$43",
+    "description": "Key Features: Apple MacBook Pro 2024 14 inches\nApple M4 Pro Chip\nHigh-Performance Multi-Core CPU\nAdvanced Apple Integrated GPU\n16-Core Neural Engine\n24GB Unified Memory\n512GB PCIe SSD Storage\n14.2-inch Liquid Retina XDR Display\n3024 × 1964 Native Resolution\nProMotion Technology (Up to 120Hz)\nWide Color (P3)\nTrue Tone Technology\nXDR HDR Display\nSupport for 1 Billion Colors\nApple Intelligence Support\nAdvanced Media Engine\nHardware-Accelerated Ray Tracing\nActive Cooling System\n12MP Center Stage Camera\nSix-Speaker High-Fidelity Sound System\nSpatial Audio with Dolby Atmos\nStudio-Quality Three-Microphone Array\nBacklit Magic Keyboard\nForce Touch Trackpad\nTouch ID Fingerprint Security\nMagSafe 3 Charging\nThree Thunderbolt 5 (USB-C) Ports\nHDMI Port\nSDXC Card Slot\n3.5mm Headphone Jack\nWi-Fi 6E Connectivity\nBluetooth 5.3 Wireless Technology\nUp to...",
     "specs": {
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
@@ -2946,7 +3400,7 @@
       "Available for Choba, Port Harcourt pickup & nationwide waybill",
       "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "$43",
+    "description": "Key Features: Apple MacBook Air 2025 M4 24 GB 15-inch\nApple M4 Chip\n10-Core CPU\n10-Core Apple GPU\n16-Core Neural Engine\n24GB Unified Memory\n512GB PCIe SSD Storage\n15.3-inch Liquid Retina Display\n2880 × 1864 Native Resolution\nWide Color (P3)\nTrue Tone Technology\nUp to 500 Nits Brightness\nSupport for 1 Billion Colors\nApple Intelligence Support\nFanless Silent Cooling Design\nHardware-Accelerated Ray Tracing\nAdvanced Media Engine for H.264, HEVC, ProRes, ProRes RAW, AV1, and Video Encoding\n12MP Center Stage FaceTime HD Camera\nSix-Speaker Sound System\nSpatial Audio with Dolby Atmos\nStudio-Quality Three-Microphone Array\nBacklit Magic Keyboard\nLarge Force Touch Trackpad\nTouch ID Fingerprint Security\nMagSafe 3 Charging Port\nTwo Thunderbolt 4 (USB-C) Ports\nUSB4 Support\nDisplayPort Output Support\n3.5mm Headphone Jack with High-Impedance...",
     "specs": {
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
@@ -3040,8 +3494,16 @@
       "Available for Choba, Port Harcourt pickup & nationwide waybill",
       "Direct WhatsApp ordering & live verification support on 0812 080 6046"
     ],
-    "description": "$43",
+    "description": "Key Features:  Apple MacBook Air 15-inch M5 16gb Ram 512gb SSD (2026)\nModel: Apple MacBook Air 15-inch (2026)\nProcessor: Apple M5 chip\nCPU: 10-core CPU\nGPU: 10-core GPU\nMemory: 16GB Unified Memory\nStorage: 512GB SSD\nDisplay: 15.3-inch Liquid Retina Display\nResolution: 2880 × 1864 pixels\nBrightness: Up to 500 nits\nColor Support: P3 Wide Color and True Tone\nNeural Engine: 16-core Neural Engine\nConnectivity: Wi-Fi 7 and Bluetooth 6\nPorts: MagSafe 3 and two Thunderbolt 4 (USB-C) ports\nCamera: 12MP Center Stage camera\nBattery Life: Up to 18 hours of video streaming\nDesign: Thin, lightweight, and durable aluminum enclosure\nBuy MacBook Air 15-inch M5 from Sky Gadgets Hub\nUpgrade your computing experience with the Apple MacBook Air 15-inch M5 (2026). Featuring a powerful M5 chip, a large 15.3-inch Liquid Retina display, fast SSD storage,...",
     "specs": {
+      "Model": "Apple MacBook Air 15-inch (2026)",
+      "Processor": "Apple M5 chip",
+      "CPU": "10-core CPU",
+      "GPU": "10-core GPU",
+      "Memory": "16GB Unified Memory",
+      "Storage": "512GB SSD",
+      "Display": "15.3-inch Liquid Retina Display",
+      "Resolution": "2880 × 1864 pixels",
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -3617,13 +4079,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Apple hardware verified by Sky Gadgets Hub",
-      "Thoroughly inspected before pickup or nationwide dispatch",
-      "Available for Choba, Port Harcourt pickup & nationwide waybill",
-      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+      "Display: 11-inch Ultra Retina XDR OLED Display",
+      "Processor: Apple M4 Chip",
+      "Memory: 8GB RAM",
+      "Storage: 256GB-512GB-1TB-2TB ROM",
+      "Operating System: iPadOS 17.5.1",
+      "Connectivity: Wi-Fi Only"
     ],
-    "description": "$43",
+    "description": "Key Features\nDisplay: 11-inch Ultra Retina XDR OLED Display\nProcessor: Apple M4 Chip\nMemory: 8GB RAM\nStorage: 256GB-512GB-1TB-2TB ROM\nOperating System: iPadOS 17.5.1\nConnectivity: Wi-Fi Only\nBattery: 8160mAh\nRear Camera: 12MP Wide Camera\nFront Camera: 12MP Ultra Wide with Center Stage\nSecurity: Face ID\nPort: Thunderbolt / USB 4 (USB-C)\nWireless: Wi-Fi 6E, Bluetooth 5.3\nStylus Support: Apple Pencil Pro & Apple Pencil (USB-C)\nKeyboard Support: Magic Keyboard\nAudio: Quad Speakers\nBuild: Ultra-Thin Premium Aluminum Design\nLearn More.",
     "specs": {
+      "Display": "11-inch Ultra Retina XDR OLED Display",
+      "Processor": "Apple M4 Chip",
+      "Memory": "8GB RAM",
+      "Storage": "256GB-512GB-1TB-2TB ROM",
+      "Operating System": "iPadOS 17.5.1",
+      "Connectivity": "Wi-Fi Only",
+      "Battery": "8160mAh",
+      "Rear Camera": "12MP Wide Camera",
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -3943,14 +4415,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Sony hardware verified by Sky Gadgets Hub",
-      "Thoroughly inspected before pickup or nationwide dispatch",
-      "Available for Choba, Port Harcourt pickup & nationwide waybill",
-      "Direct WhatsApp ordering & live verification support on 0812 080 6046"
+      "Brand: Sony",
+      "Model: PlayStation 5 Slim",
+      "Colour: White & Black",
+      "Internal Storage: 1TB SSD",
+      "Storage Type: High-speed SSD",
+      "Processor: Custom AMD Zen 2 8-core CPU"
     ],
-    "description": "$42",
+    "description": "Key Features For Sony PlayStation 5 Slim Console 1TB – White\nBrand: Sony\nModel: PlayStation 5 Slim\nColour: White & Black\nInternal Storage: 1TB SSD\nStorage Type: High-speed SSD\nProcessor: Custom AMD Zen 2 8-core CPU\nGraphics: AMD RDNA 2-based GPU\nRay Tracing: Supported\nHDR: Supported\nResolution: Up to 4K\nFrame Rate: Up to 120Hz on compatible games/displays\nController: DualSense Wireless Controller\nController Battery: Built-in rechargeable lithium-ion battery, approximately 1,560mAh\nController Features: Haptic feedback and adaptive triggers\nConnectivity: Wi-Fi, Bluetooth & Ethernet\nVideo Output: HDMI\nStorage Expansion: Compatible M.2 NVMe SSD\nGame Compatibility: PS5 games and supported PS4 games\nDesign: Slimmer and more compact than the original PS5\nPower: AC mains powered",
     "specs": {
       "Brand": "Sony",
+      "Model": "PlayStation 5 Slim",
+      "Colour": "White & Black",
+      "Internal Storage": "1TB SSD",
+      "Storage Type": "High-speed SSD",
+      "Processor": "Custom AMD Zen 2 8-core CPU",
+      "Graphics": "AMD RDNA 2-based GPU",
+      "Ray Tracing": "Supported",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [
@@ -4508,13 +4989,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Google hardware verified by Sky Gadgets Hub",
-      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
-      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+      "Brand: Google",
+      "Model: Pixel 10 Pro XL",
+      "Display: 6.8-inch Super Actua LTPO OLED",
+      "Refresh Rate: Adaptive 1–120Hz",
+      "Processor: Google Tensor G5",
+      "Rear Camera: Advanced triple-camera system"
     ],
-    "description": "$42",
+    "description": "Key Features: Google Pixel 10 Pro XL\nBrand: Google\nModel: Pixel 10 Pro XL\nDisplay: 6.8-inch Super Actua LTPO OLED\nRefresh Rate: Adaptive 1–120Hz\nProcessor: Google Tensor G5\nRear Camera: Advanced triple-camera system\nCamera Lenses: Main, ultra-wide and telephoto\nZoom: Optical zoom\nConnectivity: 5G\nCharging: Fast wired and wireless charging\nBattery: Large all-day battery\nWater and Dust Resistance: IP68\nBuild: Premium aluminium and glass design\nOperating System: Android\nAI Features: Magic Editor, Best Take, Night Sight, Audio Magic Eraser and Circle to Search",
     "specs": {
-      "Brand": "Google Pixel",
+      "Brand": "Google",
+      "Model": "Pixel 10 Pro XL",
+      "Display": "6.8-inch Super Actua LTPO OLED",
+      "Refresh Rate": "Adaptive 1–120Hz",
+      "Processor": "Google Tensor G5",
+      "Rear Camera": "Advanced triple-camera system",
+      "Camera Lenses": "Main, ultra-wide and telephoto",
+      "Zoom": "Optical zoom",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [
@@ -4589,13 +5080,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Google hardware verified by Sky Gadgets Hub",
-      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
-      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+      "Brand: Google",
+      "Model: Pixel 10 Pro",
+      "Display: 6.3-inch Super Actua LTPO OLED",
+      "Refresh Rate: Adaptive 1–120Hz",
+      "Processor: Google Tensor G5",
+      "Rear Camera: Advanced triple-camera system"
     ],
-    "description": "$42",
+    "description": "Key Features: Google Pixel 10 Pro\nBrand: Google\nModel: Pixel 10 Pro\nDisplay: 6.3-inch Super Actua LTPO OLED\nRefresh Rate: Adaptive 1–120Hz\nProcessor: Google Tensor G5\nRear Camera: Advanced triple-camera system\nCamera Lenses: Main, ultra-wide and telephoto\nZoom: Optical zoom\nConnectivity: 5G\nCharging: Fast wired and wireless charging\nBattery: All-day battery life\nWater and Dust Resistance: IP68\nBuild: Premium aluminium and glass design\nOperating System: Android\nAI Features: Magic Editor, Best Take, Night Sight, Audio Magic Eraser and Circle to Search",
     "specs": {
-      "Brand": "Google Pixel",
+      "Brand": "Google",
+      "Model": "Pixel 10 Pro",
+      "Display": "6.3-inch Super Actua LTPO OLED",
+      "Refresh Rate": "Adaptive 1–120Hz",
+      "Processor": "Google Tensor G5",
+      "Rear Camera": "Advanced triple-camera system",
+      "Camera Lenses": "Main, ultra-wide and telephoto",
+      "Zoom": "Optical zoom",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [
@@ -4773,13 +5274,24 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Google hardware verified by Sky Gadgets Hub",
-      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
-      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+      "6.8-inch Super Actua LTPO OLED Display with 1–120Hz adaptive refresh rate",
+      "Google Tensor G4 flagship AI processor",
+      "16GB RAM for seamless multitasking",
+      "128GB / 256GB / 512GB / 1TB internal storage options",
+      "Triple Rear Camera: 50MP Wide + 48MP Ultrawide + 48MP Telephoto (5x Optical Zoom)",
+      "42MP Front Camera for premium selfies and video calls"
     ],
-    "description": "$41",
+    "description": "Key Features\n6.8-inch Super Actua LTPO OLED Display with 1–120Hz adaptive refresh rate\nGoogle Tensor G4 flagship AI processor\n16GB RAM for seamless multitasking\n128GB / 256GB / 512GB / 1TB internal storage options\nTriple Rear Camera: 50MP Wide + 48MP Ultrawide + 48MP Telephoto (5x Optical Zoom)\n42MP Front Camera for premium selfies and video calls\n5G Connectivity for ultra-fast downloads and streaming\n5,060mAh Battery with fast wired and wireless charging\nAndroid OS with 7 years of software and security updates\nAI Features including Gemini, Magic Editor, Best Take, Call Notes, and Pixel Studio\nIP68 Water & Dust Resistance\nWi-Fi 7, Bluetooth 5.4, NFC, and USB-C\nUltrasonic In-display Fingerprint Sensor\nPremium Gorilla Glass Victus 2 protection and polished aluminum frame\nView more",
     "specs": {
-      "Brand": "Google Pixel",
+      "Google Tensor G4": "flagship AI processor",
+      "16GB RAM": "for seamless multitasking",
+      "128GB / 256GB / 512GB / 1TB": "internal storage options",
+      "Triple Rear Camera": "50MP Wide + 48MP Ultrawide + 48MP Telephoto (5x Optical Zoom)",
+      "42MP Front Camera": "for premium selfies and video calls",
+      "5G Connectivity": "for ultra-fast downloads and streaming",
+      "5,060mAh Battery": "with fast wired and wireless charging",
+      "Android OS": "with 7 years of software and security updates",
+      "Brand": "Google",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [
@@ -5093,13 +5605,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Google hardware verified by Sky Gadgets Hub",
-      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
-      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+      "Brand: Google",
+      "Model: Pixel 7 Pro",
+      "Network: 5G",
+      "Display: 6.7-inch QHD+ LTPO OLED",
+      "Refresh Rate: Adaptive 120Hz",
+      "Processor: Google Tensor G2 Octa-Core"
     ],
-    "description": "$43",
+    "description": "Key Features: Google Pixel 7 Pro\nBrand: Google\nModel: Pixel 7 Pro\nNetwork: 5G\nDisplay: 6.7-inch QHD+ LTPO OLED\nRefresh Rate: Adaptive 120Hz\nProcessor: Google Tensor G2 Octa-Core\nRear Camera: 50MP wide + 48MP telephoto + 12MP ultrawide\nFront Camera: 10.8MP\nZoom: Super Res Zoom\nCamera Features: Night Sight, Magic Eraser, Real Tone, Photo Unblur and Macro Focus\nVideo Recording: 4K\nStorage Options: 128GB / 256GB\nCharging: Fast charging and wireless charging\nBattery: All-day battery life\nSecurity: Titan M2 security chip\nBiometrics: In-display fingerprint sensor and Face Unlock\nOperating System: Android",
     "specs": {
-      "Brand": "Google Pixel",
+      "Brand": "Google",
+      "Model": "Pixel 7 Pro",
+      "Network": "5G",
+      "Display": "6.7-inch QHD+ LTPO OLED",
+      "Refresh Rate": "Adaptive 120Hz",
+      "Processor": "Google Tensor G2 Octa-Core",
+      "Rear Camera": "50MP wide + 48MP telephoto + 12MP ultrawide",
+      "Front Camera": "10.8MP",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [
@@ -5290,7 +5812,7 @@
       "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
       "Same-day Port Harcourt dispatch & insured nationwide delivery"
     ],
-    "description": "$42",
+    "description": "FeatureSpecificationBrandSamsungModelGalaxy S26 PlusNetwork5GRAM12GBInternal Storage256GBDisplay Size6.7 InchesOperating SystemAndroid 16Battery Capacity4900mAhDisplay TypePremium Samsung DisplayUsageBusiness, Entertainment, Gaming, Photography, Communication",
     "specs": {
       "Brand": "Samsung",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
@@ -5531,12 +6053,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Samsung hardware verified by Sky Gadgets Hub",
-      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
-      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+      "Processor: Samsung Exynos 2500",
+      "RAM: 12GB",
+      "Storage: 512GB",
+      "Main Display: 6.9-inch Dynamic AMOLED 2X",
+      "Cover Display: 4.1-inch Super AMOLED FlexWindow",
+      "Refresh Rate: Up to 120Hz"
     ],
-    "description": "$42",
+    "description": "Key Features: Samsung Galaxy Z Flip 7\nProcessor: Samsung Exynos 2500\nRAM: 12GB\nStorage: 512GB\nMain Display: 6.9-inch Dynamic AMOLED 2X\nCover Display: 4.1-inch Super AMOLED FlexWindow\nRefresh Rate: Up to 120Hz\nRear Cameras: 50MP + 12MP\nFront Camera: 10MP\nBattery: 4,300mAh\nNetwork: 5G connectivity\nSIM: Dual SIM support\nOperating System: Android 16 with One UI 8\nFeatures: Galaxy AI, fingerprint sensor and face recognition\nConnectivity: Wi-Fi 7, Bluetooth 5.4, NFC and USB Type-C\nCharging: Fast wired charging, wireless charging and Wireless PowerShare",
     "specs": {
+      "Processor": "Samsung Exynos 2500",
+      "RAM": "12GB",
+      "Storage": "512GB",
+      "Main Display": "6.9-inch Dynamic AMOLED 2X",
+      "Cover Display": "4.1-inch Super AMOLED FlexWindow",
+      "Refresh Rate": "Up to 120Hz",
+      "Rear Cameras": "50MP + 12MP",
+      "Front Camera": "10MP",
       "Brand": "Samsung",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -5724,105 +6257,9 @@
       "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
       "Same-day Port Harcourt dispatch & insured nationwide delivery"
     ],
-    "description": "$42",
+    "description": "FeatureSamsung Galaxy S24 PlusRAM12GBInternal Storage512GBDisplay6.7-inch Dynamic AMOLED 2XOperating SystemAndroid 14Battery Capacity4900mAhSIMDual SIMNetwork5GCameraAdvanced multi-camera systemChargingFast Charging & Wireless ChargingInterfaceSamsung One UI",
     "specs": {
       "Brand": "Samsung",
-      "Warranty": "Sky Gadgets Hub Verified Guarantee"
-    },
-    "bundleIds": [
-      "anker-20w-usbc-charger",
-      "apple-airpods-4-anc"
-    ],
-    "reviews": []
-  },
-  {
-    "id": "apple-iphone-15-plus",
-    "sku": "SKY-APPLEIPHON",
-    "title": "Apple iPhone 15 Plus 6GB RAM 128GB / 256GB 6.7 Inch Physical SIM + eSIM 4383mAh",
-    "shortTitle": "Apple iPhone 15 Plus 6GB RAM 128GB / 256GB 6.7 Inch Physical...",
-    "brand": "Apple",
-    "category": "iphones",
-    "categoryLabel": "IPHONES & PHONES",
-    "subcategory": "iphones",
-    "condition": "Brand New / Clean",
-    "price": 998400,
-    "oldPrice": 1040000,
-    "discount": 4,
-    "rating": 4.9,
-    "reviewsCount": 11,
-    "badge": "BEST SELLER",
-    "isFlashDeal": false,
-    "isBudgetPick": true,
-    "isTopRated": false,
-    "inStock": true,
-    "stockCount": 7,
-    "images": [
-      {
-        "src": "assets/images/catalog/apple-iphone-15-plus-0.jpg",
-        "label": "Main View"
-      },
-      {
-        "src": "assets/images/catalog/apple-iphone-15-plus-1.jpg",
-        "label": "Angle / Color View"
-      },
-      {
-        "src": "assets/images/catalog/apple-iphone-15-plus-2.jpg",
-        "label": "Side & Detail View"
-      },
-      {
-        "src": "assets/images/catalog/apple-iphone-15-plus-3.jpg",
-        "label": "Alternate View"
-      }
-    ],
-    "variants": {
-      "storage": [
-        {
-          "label": "128GB",
-          "priceDelta": 0
-        },
-        {
-          "label": "256GB",
-          "priceDelta": 145600
-        }
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "#18181B"
-        },
-        {
-          "name": "Blue",
-          "hex": "#2563EB"
-        },
-        {
-          "name": "Green",
-          "hex": "#15803D"
-        },
-        {
-          "name": "Yellow",
-          "hex": "#475569"
-        }
-      ]
-    },
-    "keyFeatures": [
-      "Display: 6.7 inch Super Retina XDR OLED",
-      "Processor: Apple A16 Bionic chip",
-      "RAM: 6GB",
-      "Storage Options: 128GB and 256GB",
-      "Battery: 4383mAh",
-      "SIM: Physical Nano SIM + eSIM"
-    ],
-    "description": "Key Features: Apple iPhone 15 Plus\nDisplay: 6.7 inch Super Retina XDR OLED\nProcessor: Apple A16 Bionic chip\nRAM: 6GB\nStorage Options: 128GB and 256GB\nBattery: 4383mAh\nSIM: Physical Nano SIM + eSIM\nNetwork: 5G connectivity\nRear Cameras: Dual camera system with 48MP Main and 12MP Ultra Wide cameras\nFront Camera: 12MP TrueDepth camera\nPhotography: Night Mode, Portrait Mode and 2x optical quality zoom\nVideo Recording: 4K Dolby Vision HDR and Cinematic Mode\nFeatures: Dynamic Island, Face ID, USB C and wireless charging",
-    "specs": {
-      "Display": "6.7 inch Super Retina XDR OLED",
-      "Processor": "Apple A16 Bionic chip",
-      "RAM": "6GB",
-      "Storage Options": "128GB and 256GB",
-      "Battery": "4383mAh",
-      "SIM": "Physical Nano SIM + eSIM",
-      "Network": "5G connectivity",
-      "Rear Cameras": "Dual camera system with 48MP Main and 12MP Ultra Wide cameras",
-      "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [
@@ -5893,8 +6330,16 @@
       "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
       "Same-day Port Harcourt dispatch & insured nationwide delivery"
     ],
-    "description": "$43",
+    "description": "Key Features: Uk used Macbook Pro 2021 M1 Pro 16gb Ram 512gb Ssd 16 Inches\nProcessor: Apple M1 Pro chip delivering powerful processing performance and exceptional energy efficiency.\nMemory: 16GB unified memory for smooth multitasking and demanding professional applications.\nStorage: 512GB SSD for fast boot times, quick file transfers and efficient data storage.\nDisplay: 16.2-inch Liquid Retina XDR display with outstanding brightness, contrast and colour accuracy.\nGraphics: Integrated Apple M1 Pro GPU for advanced graphics processing and creative workloads.\nRefresh Rate: ProMotion technology with adaptive refresh rates up to 120Hz.\nCamera: 1080p FaceTime HD camera for clear video calls and virtual meetings.\nAudio: Six-speaker sound system with force-cancelling woofers for immersive audio.\nKeyboard: Backlit Magic Keyboard for...",
     "specs": {
+      "Processor": "Apple M1 Pro chip delivering powerful processing performance and exceptional energy efficiency.",
+      "Memory": "16GB unified memory for smooth multitasking and demanding professional applications.",
+      "Storage": "512GB SSD for fast boot times, quick file transfers and efficient data storage.",
+      "Display": "16.2-inch Liquid Retina XDR display with outstanding brightness, contrast and colour accuracy.",
+      "Graphics": "Integrated Apple M1 Pro GPU for advanced graphics processing and creative workloads.",
+      "Refresh Rate": "ProMotion technology with adaptive refresh rates up to 120Hz.",
+      "Camera": "1080p FaceTime HD camera for clear video calls and virtual meetings.",
+      "Audio": "Six-speaker sound system with force-cancelling woofers for immersive audio.",
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
@@ -6026,13 +6471,23 @@
       ]
     },
     "keyFeatures": [
-      "Genuine Apple hardware verified by Sky Gadgets Hub",
-      "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
-      "Same-day Port Harcourt dispatch & insured nationwide delivery"
+      "Brand: Apple",
+      "Model: MacBook Air M4 (2025)",
+      "Condition: UK Used",
+      "Display: 13.6-Inch Liquid Retina Display",
+      "Resolution: 2560 × 1664 pixels",
+      "Processor: Apple M4 Chip"
     ],
-    "description": "$42",
+    "description": "Key Features: Uk Used Macbook Air  2025 M4 Chip 13 Inch 16gb Ram 512gb Ssd\nBrand: Apple\nModel: MacBook Air M4 (2025)\nCondition: UK Used\nDisplay: 13.6-Inch Liquid Retina Display\nResolution: 2560 × 1664 pixels\nProcessor: Apple M4 Chip\nCPU: 10-Core CPU\nRAM: 16GB Unified Memory\nStorage: 512GB SSD\nNeural Engine: 16-Core\nDisplay Technology: True Tone and P3 Wide Colour\nCamera: 12MP Centre Stage Camera\nKeyboard: Backlit Magic Keyboard\nSecurity: Touch ID\nAudio: Four-Speaker Sound System with Spatial Audio\nWireless: Wi-Fi 6E and Bluetooth 5.3\nBattery: 53.8Wh\nCharging: MagSafe 3\nPorts: 2 × Thunderbolt 4 USB-C and 3.5mm Headphone Jack\nDesign: Slim and Lightweight Aluminium Body",
     "specs": {
       "Brand": "Apple",
+      "Model": "MacBook Air M4 (2025)",
+      "Condition": "UK Used",
+      "Display": "13.6-Inch Liquid Retina Display",
+      "Resolution": "2560 × 1664 pixels",
+      "Processor": "Apple M4 Chip",
+      "CPU": "10-Core CPU",
+      "RAM": "16GB Unified Memory",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"
     },
     "bundleIds": [
@@ -6107,7 +6562,7 @@
       "Available at Shop AA14, Everyday Supermarket, Choba, Port Harcourt",
       "Same-day Port Harcourt dispatch & insured nationwide delivery"
     ],
-    "description": "$43",
+    "description": "Key Features: Apple MacBook Pro 2025 M5 14 inches \nApple M5 Chip\n10-Core CPU\nAdvanced Apple GPU\n16-Core Neural Engine\n16GB Unified Memory\n512GB / 1TB PCIe SSD Storage\n14.2-inch Liquid Retina XDR Display\n3024 × 1964 Native Resolution\nProMotion Technology (Up to 120Hz)\nWide Color (P3)\nTrue Tone Technology\nXDR HDR Display\nApple Intelligence Ready\nHardware-Accelerated Ray Tracing\nAdvanced Media Engine (H.264, HEVC, ProRes & ProRes RAW)\nActive Cooling System\n12MP Center Stage Camera\nSix-Speaker High-Fidelity Sound System\nSpatial Audio with Dolby Atmos\nStudio-Quality Three-Microphone Array\nBacklit Magic Keyboard\nForce Touch Trackpad\nTouch ID Fingerprint Security\nMagSafe 3 Charging\nThree Thunderbolt 5 (USB-C) Ports\nHDMI Port\nSDXC Card Slot\n3.5mm Headphone Jack\nWi-Fi 7 Connectivity\nBluetooth 5.4 Wireless Technology\nUp to 24 Hours Battery...",
     "specs": {
       "Brand": "Apple",
       "Warranty": "Sky Gadgets Hub Verified Guarantee"

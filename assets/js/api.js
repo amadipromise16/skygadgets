@@ -73,7 +73,7 @@ const SkyAPI = (() => {
     }
 
     if (!cachedProducts) {
-      const res = await fetch('data/products.json');
+      const res = await fetch('data/products.json?v=5');
       cachedProducts = await res.json();
     }
 
